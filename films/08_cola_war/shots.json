@@ -1,0 +1,398 @@
+{
+  "duration": 865.0,
+  "stamp": [
+    "ATLANTA",
+    "1886"
+  ],
+  "epic_from": 544.0,
+  "shots": [
+    {
+      "type": "desk",
+      "start": 0.0,
+      "prints": [
+        "coke_world_1",
+        "coke_bottle",
+        "pepsi_sign_lic",
+        "mj_1984",
+        "john_pemberton",
+        "pepsi_hq"
+      ],
+      "target": "coke_world_1",
+      "year": {
+        "text": "1985",
+        "at": 1.1
+      },
+      "sub": "April 23, 1985 \u00b7 New York"
+    },
+    {
+      "type": "living",
+      "start": 6.5,
+      "in": "cut",
+      "image": "coke_world_1",
+      "label": "Atlanta, Georgia \u2014 A Century-Old Icon",
+      "label_at": 7.0,
+      "zoom": 1.08,
+      "pan": 24,
+      "dark": 0.06
+    },
+    {
+      "type": "postcard",
+      "start": 18.0,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "coke_bottle",
+          "label": "Contour bottle (1915)"
+        },
+        {
+          "img": "coke_tower",
+          "label": "Coca-Cola HQ, Atlanta"
+        }
+      ],
+      "lines": [
+        {
+          "text": "April 23, 1985",
+          "at": 22.0
+        },
+        {
+          "text": "Secret formula retired",
+          "at": 44.0
+        },
+        {
+          "text": "New Coke unveiled",
+          "at": 48.7
+        }
+      ],
+      "foot": "The biggest marketing blunder of the century"
+    },
+    {
+      "type": "living",
+      "start": 64.0,
+      "in": "cut",
+      "image": "pepsi_sign_2",
+      "label": "Cornered by a Blind Taste Test",
+      "label_at": 82.5,
+      "zoom": 1.08,
+      "pan": 22,
+      "dark": 0.08
+    },
+    {
+      "type": "title",
+      "start": 87.0,
+      "in": "bfly",
+      "title": "THE COLA WAR",
+      "sub": "Coca-Cola vs. Pepsi",
+      "at": 87.3,
+      "sub_at": 89.0
+    },
+    {
+      "type": "plates",
+      "start": 96.0,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "john_pemberton",
+          "ring_at": 96.9
+        },
+        {
+          "img": "pemberton_candler_1888",
+          "ring_at": 97.5
+        },
+        {
+          "img": "asa_candler",
+          "ring_at": 98.1
+        }
+      ],
+      "card": {
+        "head": "COCA-COLA BORN",
+        "at": 96.5,
+        "lines": [
+          "1886: Brass kettle syrup",
+          "1888: Sold for $2,300",
+          "Script logo & contour bottle"
+        ]
+      }
+    },
+    {
+      "type": "year",
+      "start": 149.0,
+      "in": "cut",
+      "image": "asa_candler_2",
+      "year": {
+        "text": "1915",
+        "at": 169.5,
+        "side": "right",
+        "info": "The iconic contour glass bottle"
+      },
+      "foot": "Asa Candler builds a national empire"
+    },
+    {
+      "type": "plates",
+      "start": 176.0,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "coke_ad_1912",
+          "ring_at": 176.9
+        },
+        {
+          "img": "coke_ad_1920",
+          "ring_at": 177.5
+        },
+        {
+          "img": "coke_ad_1923",
+          "ring_at": 178.1
+        }
+      ],
+      "card": {
+        "head": "SELLING AMERICA",
+        "at": 176.8,
+        "lines": [
+          "Relentless billboards",
+          "1915 contour glass bottle",
+          "A nationwide icon"
+        ]
+      }
+    },
+    {
+      "type": "postcard",
+      "start": 196.0,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "pepsi_bottle_1",
+          "label": "Early Pepsi-Cola bottle"
+        },
+        {
+          "img": "caleb_bradham",
+          "label": "Caleb Bradham (1893)"
+        }
+      ],
+      "lines": [
+        {
+          "text": "New Bern, NC",
+          "at": 198.0
+        },
+        {
+          "text": "Renamed Pepsi in 1898",
+          "at": 217.5
+        },
+        {
+          "text": "Bankrupt in 1923 & 1931",
+          "at": 244.5
+        }
+      ],
+      "foot": "Coca-Cola laughed Pepsi out of the room"
+    },
+    {
+      "type": "plates",
+      "start": 270.0,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "pepsi_bottle_2",
+          "ring_at": 270.9
+        },
+        {
+          "img": "coke_ad_1930s",
+          "ring_at": 271.5
+        },
+        {
+          "img": "coke_ad_1943",
+          "ring_at": 272.1
+        }
+      ],
+      "card": {
+        "head": "1934 COMEBACK",
+        "at": 270.8,
+        "lines": [
+          "12 oz bottle for 5 cents",
+          "Twice as much for a nickel",
+          "WWII: Coke follows troops"
+        ]
+      }
+    },
+    {
+      "type": "living",
+      "start": 330.0,
+      "in": "cut",
+      "image": "coke_bottling_truck",
+      "label": "1941 \u2014 Five Cents for Every Soldier",
+      "label_at": 332.8,
+      "zoom": 1.08,
+      "pan": 22,
+      "dark": 0.06
+    },
+    {
+      "type": "year",
+      "start": 380.0,
+      "in": "cut",
+      "image": "pepsi_fountain",
+      "year": {
+        "text": "1950",
+        "at": 381.0,
+        "side": "left",
+        "info": "Alfred Steele & The Pepsi Generation"
+      },
+      "foot": "Pepsi aims straight at the youth market"
+    },
+    {
+      "type": "postcard",
+      "start": 438.0,
+      "in": "blurwash",
+      "layout": "hero_center",
+      "photos": [
+        {
+          "img": "pepsi_challenge",
+          "label": "Pepsi Challenge table"
+        },
+        {
+          "img": "pepsi_can",
+          "label": "Cup M vs. Cup Q"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Dallas, Texas - 1975",
+          "at": 441.5
+        },
+        {
+          "text": "Blind taste tests",
+          "at": 477.5
+        },
+        {
+          "text": "Sweeter sip wins",
+          "at": 510.0
+        }
+      ],
+      "foot": "Pepsi passes Coke in supermarkets"
+    },
+    {
+      "type": "living",
+      "start": 522.0,
+      "in": "cut",
+      "image": "pepsi_hq",
+      "label": "Purchase, New York \u2014 PepsiCo HQ",
+      "label_at": 524.0,
+      "zoom": 1.07,
+      "pan": 22,
+      "dark": 0.06
+    },
+    {
+      "type": "postcard",
+      "start": 544.0,
+      "in": "blurwash",
+      "layout": "hero_center",
+      "photos": [
+        {
+          "img": "mj_1984",
+          "label": "Michael Jackson (1984)"
+        },
+        {
+          "img": "mj_1984_pub",
+          "label": "Pepsi Generation"
+        }
+      ],
+      "lines": [
+        {
+          "text": "1984 MTV blitz",
+          "at": 548.5
+        },
+        {
+          "text": "$5M Jackson deal",
+          "at": 558.0
+        },
+        {
+          "text": "200k Coke taste tests",
+          "at": 618.5
+        }
+      ],
+      "foot": "Project Kansas prepares a sweeter Coke"
+    },
+    {
+      "type": "year",
+      "start": 643.5,
+      "in": "cut",
+      "image": "coke_world_2",
+      "year": {
+        "text": "1985",
+        "at": 644.5,
+        "side": "right",
+        "info": "April 23 \u2014 New Coke launches"
+      },
+      "foot": "The original formula disappears"
+    },
+    {
+      "type": "plates",
+      "start": 660.0,
+      "in": "grid",
+      "plates": [
+        {
+          "img": "coke_hq",
+          "ring_at": 660.9
+        },
+        {
+          "img": "coke_bottle_2",
+          "ring_at": 661.5
+        },
+        {
+          "img": "coke_world_3",
+          "ring_at": 662.1
+        }
+      ],
+      "card": {
+        "head": "79 DAYS OF FURY",
+        "at": 661.0,
+        "lines": [
+          "8,000+ hotline calls daily",
+          "Old Coke Drinkers protest",
+          "Pepsi gives staff day off"
+        ]
+      }
+    },
+    {
+      "type": "living",
+      "start": 742.0,
+      "in": "cut",
+      "image": "coke_world_3",
+      "label": "July 11, 1985 \u2014 Coca-Cola Classic Returns",
+      "label_at": 743.5,
+      "zoom": 1.08,
+      "pan": 20,
+      "dark": 0.06
+    },
+    {
+      "type": "year",
+      "start": 785.0,
+      "in": "cut",
+      "image": "coke_truck",
+      "year": {
+        "text": "1985",
+        "at": 798.5,
+        "side": "left",
+        "info": "Classic reclaims the crown"
+      },
+      "foot": "People aren't buying soda - they're buying memory"
+    },
+    {
+      "type": "living",
+      "start": 812.0,
+      "in": "cut",
+      "image": "pepsi_sign_lic",
+      "label": "Atlanta vs. Purchase \u2014 Red vs. Blue",
+      "label_at": 844.0,
+      "zoom": 1.08,
+      "pan": 20,
+      "dark": 0.06
+    },
+    {
+      "type": "endcard",
+      "start": 858.0,
+      "in": "tvoff",
+      "title": "THE COLA WAR",
+      "sub": "Coca-Cola vs. Pepsi \u00b7 Atlanta & Purchase"
+    }
+  ]
+}

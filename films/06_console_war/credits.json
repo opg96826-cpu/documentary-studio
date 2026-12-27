@@ -1,0 +1,472 @@
+{
+ "atari_2600": {
+  "file": "Atari-2600-Console.jpg",
+  "licence": "Public domain",
+  "author": "Evan-Amos",
+  "source": "https://commons.wikimedia.org/wiki/File:Atari-2600-Console.jpg",
+  "size": [
+   1280,
+   1142
+  ]
+ },
+ "atari_wood": {
+  "file": "Atari-2600-Wood-4Sw-Set.jpg",
+  "licence": "Public domain",
+  "author": "Evan-Amos",
+  "source": "https://commons.wikimedia.org/wiki/File:Atari-2600-Wood-4Sw-Set.jpg",
+  "size": [
+   1280,
+   747
+  ]
+ },
+ "gameboy_orig": {
+  "file": "Game-Boy-Original.jpg",
+  "licence": "Public domain",
+  "author": "Evan-Amos",
+  "source": "https://commons.wikimedia.org/wiki/File:Game-Boy-Original.jpg",
+  "size": [
+   1280,
+   2048
+  ]
+ },
+ "nintendo_hq_kyoto": {
+  "file": "Headquarters of Nintendo Co., Ltd.jpg",
+  "licence": "CC BY-SA 4.0",
+  "author": "Tokumeigakarinoaoshima",
+  "source": "https://commons.wikimedia.org/wiki/File:Headquarters_of_Nintendo_Co.,_Ltd.jpg",
+  "size": [
+   1280,
+   974
+  ]
+ },
+ "sega_cd_32x": {
+  "file": "Mega Drive II (PAL) + Sega CD II (US NTSC) + 32X (PAL).jpg",
+  "licence": "CC BY-SA 3.0",
+  "author": "32X",
+  "source": "https://commons.wikimedia.org/wiki/File:Mega_Drive_II_(PAL)_%2B_Sega_CD_II_(US_NTSC)_%2B_32X_(PAL).jpg",
+  "size": [
+   836,
+   700
+  ]
+ },
+ "nes_set": {
+  "file": "NES-Console-Set.jpg",
+  "licence": "Public domain",
+  "author": "Evan-Amos",
+  "source": "https://commons.wikimedia.org/wiki/File:NES-Console-Set.jpg",
+  "size": [
+   1280,
+   695
+  ]
+ },
+ "n64_controller": {
+  "file": "Nintendo-64-wController-L.jpg",
+  "licence": "Public domain",
+  "author": "Evan-Amos",
+  "source": "https://commons.wikimedia.org/wiki/File:Nintendo-64-wController-L.jpg",
+  "size": [
+   1280,
+   586
+  ]
+ },
+ "super_gameboy": {
+  "file": "Nintendo-Super-Game-Boy.jpg",
+  "licence": "Public domain",
+  "author": "Evan-Amos",
+  "source": "https://commons.wikimedia.org/wiki/File:Nintendo-Super-Game-Boy.jpg",
+  "size": [
+   1280,
+   1159
+  ]
+ },
+ "snes_console": {
+  "file": "Nintendo-Super-NES-Console-BR.jpg",
+  "licence": "Public domain",
+  "author": "Evan-Amos",
+  "source": "https://commons.wikimedia.org/wiki/File:Nintendo-Super-NES-Console-BR.jpg",
+  "size": [
+   1280,
+   943
+  ]
+ },
+ "switch_docked": {
+  "file": "Nintendo-Switch-Console-Docked-wJoyConRB.jpg",
+  "licence": "Public domain",
+  "author": "Evan-Amos",
+  "source": "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Console-Docked-wJoyConRB.jpg",
+  "size": [
+   1280,
+   731
+  ]
+ },
+ "nintendo_1889": {
+  "file": "Nintendo 1889.jpg",
+  "licence": "Public domain",
+  "author": "Haiko Honten Co., Ltd. License",
+  "source": "https://commons.wikimedia.org/wiki/File:Nintendo_1889.jpg",
+  "size": [
+   1280,
+   957
+  ]
+ },
+ "nintendo_former_hq": {
+  "file": "Nintendo Former Headquarters Building.jpg",
+  "licence": "CC BY-SA 4.0",
+  "author": "Tokumeigakarinoaoshima",
+  "source": "https://commons.wikimedia.org/wiki/File:Nintendo_Former_Headquarters_Building.jpg",
+  "size": [
+   1280,
+   1119
+  ]
+ },
+ "nintendo_plate": {
+  "file": "Nintendo former headquarter plate Kyoto.jpg",
+  "licence": "CC BY 2.5",
+  "author": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Nintendo_former_headquarter_plate_Kyoto.jpg",
+  "size": [
+   1280,
+   1007
+  ]
+ },
+ "nintendo_office": {
+  "file": "Nintendo office.jpg",
+  "licence": "CC BY-SA 3.0",
+  "author": "No machine-readable author provided. Moja~commonswiki assumed (based on copyrigh",
+  "source": "https://commons.wikimedia.org/wiki/File:Nintendo_office.jpg",
+  "size": [
+   1280,
+   897
+  ]
+ },
+ "sega_hq_osaki": {
+  "file": "Osaki Garden Tower.jpg",
+  "licence": "CC BY-SA 4.0",
+  "author": "Akonnchiroll",
+  "source": "https://commons.wikimedia.org/wiki/File:Osaki_Garden_Tower.jpg",
+  "size": [
+   1280,
+   1024
+  ]
+ },
+ "sega_dreamcast": {
+  "file": "Sega-Dreamcast-Console-BL.jpg",
+  "licence": "Public domain",
+  "author": "Evan-Amos",
+  "source": "https://commons.wikimedia.org/wiki/File:Sega-Dreamcast-Console-BL.jpg",
+  "size": [
+   1280,
+   939
+  ]
+ },
+ "sega_genesis_32x": {
+  "file": "Sega-Genesis-Model2-32X.jpg",
+  "licence": "Public domain",
+  "author": "Evan-Amos",
+  "source": "https://commons.wikimedia.org/wiki/File:Sega-Genesis-Model2-32X.jpg",
+  "size": [
+   1280,
+   1017
+  ]
+ },
+ "sega_master_set": {
+  "file": "Sega-Master-System-Set.jpg",
+  "licence": "Public domain",
+  "author": "Evan-Amos",
+  "source": "https://commons.wikimedia.org/wiki/File:Sega-Master-System-Set.jpg",
+  "size": [
+   1280,
+   704
+  ]
+ },
+ "sega_genesis_ctrl": {
+  "file": "Sega Genesis (7973381854).jpg",
+  "licence": "CC BY 2.0",
+  "author": "Digital Game Museum",
+  "source": "https://commons.wikimedia.org/wiki/File:Sega_Genesis_(7973381854).jpg",
+  "size": [
+   1280,
+   717
+  ]
+ },
+ "sega_hq_1": {
+  "file": "Sega HQ 2018 1.jpg",
+  "licence": "CC BY-SA 4.0",
+  "author": "TarkusAB",
+  "source": "https://commons.wikimedia.org/wiki/File:Sega_HQ_2018_1.jpg",
+  "size": [
+   1280,
+   2276
+  ]
+ },
+ "sega_hq_4": {
+  "file": "Sega HQ 2018 4.jpg",
+  "licence": "CC BY-SA 4.0",
+  "author": "TarkusAB",
+  "source": "https://commons.wikimedia.org/wiki/File:Sega_HQ_2018_4.jpg",
+  "size": [
+   1280,
+   2276
+  ]
+ },
+ "sega_saturn": {
+  "file": "Sega saturn.jpg",
+  "licence": "Public domain",
+  "author": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Sega_saturn.jpg",
+  "size": [
+   640,
+   411
+  ]
+ },
+ "miyamoto_2015": {
+  "file": "Shigeru Miyamoto 20150610 (cropped 4).jpg",
+  "licence": "CC BY 4.0",
+  "author": "Minister's Secretariat Personnel Division",
+  "source": "https://commons.wikimedia.org/wiki/File:Shigeru_Miyamoto_20150610_(cropped_4).jpg",
+  "size": [
+   1250,
+   1626
+  ]
+ },
+ "miyamoto_gdc07": {
+  "file": "Shigeru Miyamoto GDC 2007.jpg",
+  "licence": "CC BY-SA 2.0",
+  "author": "Vincent Diamante",
+  "source": "https://commons.wikimedia.org/wiki/File:Shigeru_Miyamoto_GDC_2007.jpg",
+  "size": [
+   519,
+   725
+  ]
+ },
+ "wii_console": {
+  "file": "Wii-console.jpg",
+  "licence": "Public domain",
+  "author": "Evan-Amos",
+  "source": "https://commons.wikimedia.org/wiki/File:Wii-console.jpg",
+  "size": [
+   1280,
+   1280
+  ]
+ },
+ "kyoto_station": {
+  "file": "130609 Kyoto Station Kyoto Japan03s3.jpg",
+  "licence": "CC BY-SA 4.0",
+  "author": "663highland",
+  "source": "https://commons.wikimedia.org/wiki/File:130609_Kyoto_Station_Kyoto_Japan03s3.jpg",
+  "size": [
+   1280,
+   851
+  ]
+ },
+ "console_psx": {
+  "file": "Console psx.jpg",
+  "licence": "Public domain",
+  "author": "Me",
+  "source": "https://commons.wikimedia.org/wiki/File:Console_psx.jpg",
+  "size": [
+   640,
+   427
+  ]
+ },
+ "donkey_kong_arcade": {
+  "file": "Donkey Kong arcade - zapwizard 34102189.jpg",
+  "licence": "CC BY-SA 2.0",
+  "author": "Joshua Driggs (ZapWizard) from Austin, Texas",
+  "source": "https://commons.wikimedia.org/wiki/File:Donkey_Kong_arcade_-_zapwizard_34102189.jpg",
+  "size": [
+   960,
+   1280
+  ]
+ },
+ "dreamcast_saturn": {
+  "file": "Dreamcast y Sega Saturn (8568485078).jpg",
+  "licence": "CC BY 2.0",
+  "author": "Chapuisat from España",
+  "source": "https://commons.wikimedia.org/wiki/File:Dreamcast_y_Sega_Saturn_(8568485078).jpg",
+  "size": [
+   1280,
+   960
+  ]
+ },
+ "e3_2013": {
+  "file": "E3 2013 (9023200262).jpg",
+  "licence": "CC BY-SA 2.0",
+  "author": "Sergey Galyonkin from Raleigh, USA",
+  "source": "https://commons.wikimedia.org/wiki/File:E3_2013_(9023200262).jpg",
+  "size": [
+   1280,
+   960
+  ]
+ },
+ "gaming_consoles": {
+  "file": "Gaming consoles.JPG",
+  "licence": "CC BY-SA 3.0",
+  "author": "No machine-readable author provided. Grillo assumed (based on copyright claims).",
+  "source": "https://commons.wikimedia.org/wiki/File:Gaming_consoles.JPG",
+  "size": [
+   1280,
+   960
+  ]
+ },
+ "kyoto_street": {
+  "file": "Kyoto, Japan (32055172965).jpg",
+  "licence": "CC BY-SA 2.0",
+  "author": "Pedro Szekely from Los Angeles, USA",
+  "source": "https://commons.wikimedia.org/wiki/File:Kyoto,_Japan_(32055172965).jpg",
+  "size": [
+   1280,
+   855
+  ]
+ },
+ "nintendo_ps_e3": {
+  "file": "Nintendo and PlayStation at E3 2018.jpg",
+  "licence": "CC BY-SA 2.0",
+  "author": "Sergey Galyonkin from Raleigh, USA",
+  "source": "https://commons.wikimedia.org/wiki/File:Nintendo_and_PlayStation_at_E3_2018.jpg",
+  "size": [
+   1280,
+   761
+  ]
+ },
+ "psone_set": {
+  "file": "PSone-Console-Set-NoLCD.jpg",
+  "licence": "CC BY-SA 3.0",
+  "author": "Evan-Amos",
+  "source": "https://commons.wikimedia.org/wiki/File:PSone-Console-Set-NoLCD.jpg",
+  "size": [
+   1280,
+   497
+  ]
+ },
+ "sega_dreamcast_blk": {
+  "file": "Sega-Dreamcast-Sports-Black-Console.jpg",
+  "licence": "CC0",
+  "author": "Evan-Amos",
+  "source": "https://commons.wikimedia.org/wiki/File:Sega-Dreamcast-Sports-Black-Console.jpg",
+  "size": [
+   1280,
+   965
+  ]
+ },
+ "miyamoto_star": {
+  "file": "Shigeru Miyamoto star, Walk of Game.JPG",
+  "licence": "CC BY-SA 3.0",
+  "author": "BrokenSphere",
+  "source": "https://commons.wikimedia.org/wiki/File:Shigeru_Miyamoto_star,_Walk_of_Game.JPG",
+  "size": [
+   1280,
+   960
+  ]
+ },
+ "atari_et_dig": {
+  "file": "Atari E.T. Dig- Alamogordo, New Mexico (14039327125).jpg",
+  "licence": "CC BY 2.0",
+  "author": "taylorhatmaker",
+  "source": "https://commons.wikimedia.org/wiki/File:Atari_E.T._Dig-_Alamogordo,_New_Mexico_(14039327125).jpg",
+  "size": [
+   1280,
+   851
+  ]
+ },
+ "joe_lieberman": {
+  "file": "Joe Lieberman official portrait 2 (cropped 2).jpg",
+  "licence": "Public domain",
+  "author": "Unknown authorUnknown author",
+  "source": "https://commons.wikimedia.org/wiki/File:Joe_Lieberman_official_portrait_2_(cropped_2).jpg",
+  "size": [
+   1280,
+   1514
+  ]
+ },
+ "mega_drive_ja": {
+  "file": "Mega Drive ja.jpg",
+  "licence": "CC BY-SA 3.0",
+  "author": "Muband at Japanese Wikipedia",
+  "source": "https://commons.wikimedia.org/wiki/File:Mega_Drive_ja.jpg",
+  "size": [
+   500,
+   375
+  ]
+ },
+ "super_famicom": {
+  "file": "Nintendo-Super-Famicom-Set-FL.jpg",
+  "licence": "Public domain",
+  "author": "Evan-Amos",
+  "source": "https://commons.wikimedia.org/wiki/File:Nintendo-Super-Famicom-Set-FL.jpg",
+  "size": [
+   1280,
+   665
+  ]
+ },
+ "nintendo_hanafuda": {
+  "file": "Nintendo Hanafuda.jpg",
+  "licence": "CC BY 2.0",
+  "author": "fuzzcat",
+  "source": "https://commons.wikimedia.org/wiki/File:Nintendo_Hanafuda.jpg",
+  "size": [
+   1280,
+   960
+  ]
+ },
+ "nintendo_rob": {
+  "file": "Nintendo ROB (1).jpg",
+  "licence": "CC BY-SA 4.0",
+  "author": "Sintegrity",
+  "source": "https://commons.wikimedia.org/wiki/File:Nintendo_ROB_(1).jpg",
+  "size": [
+   1280,
+   854
+  ]
+ },
+ "ps2_fat": {
+  "file": "Sony-PlayStation-2-30001-Console-FR.jpg",
+  "licence": "Public domain",
+  "author": "Evan-Amos",
+  "source": "https://commons.wikimedia.org/wiki/File:Sony-PlayStation-2-30001-Console-FR.jpg",
+  "size": [
+   1280,
+   771
+  ]
+ },
+ "tom_kalinske": {
+  "file": "Tom Kalinske by Gage Skidmore.jpg",
+  "licence": "CC BY-SA 3.0",
+  "author": "Gage Skidmore",
+  "source": "https://commons.wikimedia.org/wiki/File:Tom_Kalinske_by_Gage_Skidmore.jpg",
+  "size": [
+   1280,
+   1672
+  ]
+ },
+ "mortal_kombat_arcade": {
+  "file": "Ultimatemortalkombat3arcade.jpg",
+  "licence": "CC BY-SA 4.0",
+  "author": "Emptywords",
+  "source": "https://commons.wikimedia.org/wiki/File:Ultimatemortalkombat3arcade.jpg",
+  "size": [
+   1280,
+   1707
+  ]
+ },
+ "us_capitol": {
+  "file": "United States Capitol west front edit2.jpg",
+  "licence": "Public domain",
+  "author": "United_States_Capitol_-_west_front.jpg: Architect of the Capitol\nderivative work",
+  "source": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg",
+  "size": [
+   1280,
+   663
+  ]
+ },
+ "yuji_naka": {
+  "file": "Yuji Naka - Magic - Monaco - 2015-03-21- P1030036.jpg",
+  "licence": "CC BY-SA 3.0",
+  "author": "Yves Tennevin",
+  "source": "https://commons.wikimedia.org/wiki/File:Yuji_Naka_-_Magic_-_Monaco_-_2015-03-21-_P1030036.jpg",
+  "size": [
+   1280,
+   1707
+  ]
+ }
+}

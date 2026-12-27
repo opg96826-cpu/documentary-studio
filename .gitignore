@@ -1,0 +1,10 @@
+out/
+out_*/
+*.mp4
+*.zip
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+*_images_sheet.jpg
+preview_*.jpg

@@ -1,0 +1,540 @@
+{
+  "duration": 1056.0,
+  "stamp": [
+    "MARANELLO",
+    "1963"
+  ],
+  "epic_from": 695.0,
+  "shots": [
+    {
+      "type": "desk",
+      "start": 0.0,
+      "prints": [
+        "ferrari_factory_11",
+        "enzo_ferrari_1920",
+        "gt40_1966_miles",
+        "river_rouge_1200",
+        "ferrari_250_gto",
+        "lemans_start"
+      ],
+      "target": "ferrari_factory_11",
+      "year": {
+        "text": "1963",
+        "at": 1.1
+      },
+      "sub": "Modena \u00b7 Italy"
+    },
+    {
+      "type": "living",
+      "start": 6.5,
+      "in": "cut",
+      "image": "ferrari_factory_11",
+      "label": "Maranello, Italy \u2014 Spring 1963",
+      "label_at": 7.0,
+      "zoom": 1.08,
+      "pan": 24,
+      "dark": 0.06
+    },
+    {
+      "type": "postcard",
+      "start": 18.0,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "ferrari_250_gto",
+          "label": "Ferrari 250 GTO"
+        },
+        {
+          "img": "enzo_ferrari_1920",
+          "label": "Enzo Ferrari"
+        }
+      ],
+      "lines": [
+        {
+          "text": "$16M buyout deal",
+          "at": 24.0
+        },
+        {
+          "text": "Racing budget clause",
+          "at": 41.0
+        },
+        {
+          "text": "Enzo throws the pen",
+          "at": 52.5
+        }
+      ],
+      "foot": "One clause ended the deal in Modena"
+    },
+    {
+      "type": "year",
+      "start": 62.0,
+      "in": "cut",
+      "image": "ford_hq",
+      "year": {
+        "text": "1963",
+        "at": 63.0,
+        "side": "left",
+        "info": "Go beat him at Le Mans"
+      },
+      "foot": "Henry Ford II answers the insult in Dearborn"
+    },
+    {
+      "type": "title",
+      "start": 92.5,
+      "in": "bfly",
+      "title": "THE CAR WAR",
+      "sub": "Ford vs. Ferrari",
+      "at": 92.8,
+      "sub_at": 94.6
+    },
+    {
+      "type": "living",
+      "start": 102.0,
+      "in": "cut",
+      "image": "river_rouge_aerial",
+      "label": "Dearborn, Michigan \u2014 River Rouge Complex",
+      "label_at": 111.5,
+      "zoom": 1.08,
+      "pan": 26,
+      "dark": 0.06
+    },
+    {
+      "type": "postcard",
+      "start": 134.0,
+      "in": "blurwash",
+      "layout": "hero_center",
+      "photos": [
+        {
+          "img": "henry_ford_ii_real",
+          "label": "Henry Ford II & team"
+        },
+        {
+          "img": "ford_mustang_1965",
+          "label": "1965 Ford Mustang"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Losing youth market",
+          "at": 136.0
+        },
+        {
+          "text": "Iacocca pitches Mustang",
+          "at": 153.0
+        },
+        {
+          "text": "Need racing triumph",
+          "at": 160.0
+        }
+      ],
+      "foot": "Dearborn turns to speed"
+    },
+    {
+      "type": "living",
+      "start": 169.0,
+      "in": "cut",
+      "image": "museo_enzo_31",
+      "label": "Maranello \u2014 The House of Enzo Ferrari",
+      "label_at": 170.5,
+      "zoom": 1.08,
+      "pan": 24,
+      "dark": 0.07
+    },
+    {
+      "type": "year",
+      "start": 174.5,
+      "in": "cut",
+      "image": "ford_assembly_line",
+      "year": {
+        "text": "1898",
+        "at": 175.0,
+        "side": "right",
+        "info": "Born in Modena \u2014 Scuderia Ferrari"
+      },
+      "foot": "From Alfa Romeo driver to emperor of Maranello"
+    },
+    {
+      "type": "plates",
+      "start": 209.0,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "ferrari_250_gto",
+          "ring_at": 209.9
+        },
+        {
+          "img": "museo_enzo_31",
+          "ring_at": 210.5
+        },
+        {
+          "img": "ferrari_factory_11",
+          "ring_at": 211.1
+        }
+      ],
+      "card": {
+        "head": "MARANELLO 1947",
+        "at": 209.5,
+        "lines": [
+          "Fewer than 600 cars a year",
+          "Purple ink & dark sunglasses",
+          "Built solely to win races"
+        ]
+      }
+    },
+    {
+      "type": "living",
+      "start": 252.0,
+      "in": "cut",
+      "image": "lemans_start",
+      "label": "24 Hours of Le Mans \u2014 France",
+      "label_at": 254.0,
+      "zoom": 1.08,
+      "pan": 22,
+      "dark": 0.06
+    },
+    {
+      "type": "year",
+      "start": 285.0,
+      "in": "cut",
+      "image": "lemans_chicanes",
+      "year": {
+        "text": "1960-65",
+        "at": 286.0,
+        "side": "right",
+        "info": "Six straight Ferrari crowns"
+      },
+      "foot": "Circuit de la Sarthe \u2014 Mulsanne Straight"
+    },
+    {
+      "type": "living",
+      "start": 315.0,
+      "in": "cut",
+      "image": "ford_dearborn_aerial",
+      "label": "Ford Advanced Vehicles \u2014 Slough, England",
+      "label_at": 319.5,
+      "zoom": 1.07,
+      "pan": 24,
+      "dark": 0.06
+    },
+    {
+      "type": "plates",
+      "start": 355.0,
+      "in": "grid",
+      "plates": [
+        {
+          "img": "gt40_goodwood",
+          "ring_at": 355.9
+        },
+        {
+          "img": "gt40_1966_mki",
+          "ring_at": 356.5
+        },
+        {
+          "img": "ford_dearborn_aerial",
+          "ring_at": 357.1
+        }
+      ],
+      "card": {
+        "head": "1964 DEBUT",
+        "at": 356.0,
+        "lines": [
+          "40 inches tall \u2014 GT40",
+          "Brakes glowed cherry red",
+          "Every Ford dropped out"
+        ]
+      }
+    },
+    {
+      "type": "year",
+      "start": 378.5,
+      "in": "cut",
+      "image": "ferrari_250_lm",
+      "year": {
+        "text": "1964",
+        "at": 379.5,
+        "side": "left",
+        "info": "Ferrari sweeps 1-2-3 at Le Mans"
+      },
+      "foot": "Guichet & Vaccarella lead the crimson podium"
+    },
+    {
+      "type": "postcard",
+      "start": 446.0,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "shelby_cobra_427",
+          "label": "Shelby Cobra 427"
+        },
+        {
+          "img": "carroll_shelby",
+          "label": "Carroll Shelby"
+        }
+      ],
+      "lines": [
+        {
+          "text": "1959 Le Mans winner",
+          "at": 458.0
+        },
+        {
+          "text": "Cobra giant-killer",
+          "at": 473.5
+        },
+        {
+          "text": "Keys to the GT40",
+          "at": 452.0
+        }
+      ],
+      "foot": "Venice, California \u2014 Shelby American"
+    },
+    {
+      "type": "plates",
+      "start": 490.0,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "shelby_entrance",
+          "ring_at": 490.9
+        },
+        {
+          "img": "shelby_cobra_1965",
+          "ring_at": 491.5
+        },
+        {
+          "img": "shelby_terlingua",
+          "ring_at": 492.1
+        }
+      ],
+      "card": {
+        "head": "SHELBY & MILES",
+        "at": 491.0,
+        "lines": [
+          "7-liter NASCAR 427 V8",
+          "Quick-swap brake rotors",
+          "Willow Springs desert tests"
+        ]
+      }
+    },
+    {
+      "type": "living",
+      "start": 530.0,
+      "in": "cut",
+      "image": "river_rouge_1200",
+      "label": "Kar Kraft & Dearborn Dyno Labs",
+      "label_at": 533.0,
+      "zoom": 1.07,
+      "pan": 24,
+      "dark": 0.08
+    },
+    {
+      "type": "year",
+      "start": 575.0,
+      "in": "cut",
+      "image": "gt40_1965_a",
+      "year": {
+        "text": "1965",
+        "at": 577.5,
+        "side": "left",
+        "info": "Sixth straight Ferrari crown"
+      },
+      "foot": "Clutches snap, head gaskets blow before dawn"
+    },
+    {
+      "type": "living",
+      "start": 622.0,
+      "in": "cut",
+      "image": "gt40_1965_b",
+      "label": "Leo Beebe \u2014 \"You Better Win\"",
+      "label_at": 630.5,
+      "zoom": 1.08,
+      "pan": 22,
+      "dark": 0.08
+    },
+    {
+      "type": "plates",
+      "start": 658.0,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "gt40_1966_sarthe",
+          "ring_at": 658.9
+        },
+        {
+          "img": "gt40_1966_1",
+          "ring_at": 659.5
+        },
+        {
+          "img": "ferrari_330_p3",
+          "ring_at": 660.1
+        }
+      ],
+      "card": {
+        "head": "1966 TRIPLE CROWN",
+        "at": 659.0,
+        "lines": [
+          "Feb: Daytona 1-2-3 sweep",
+          "Mar: Sebring victory",
+          "Next: 24 Hours of Le Mans"
+        ]
+      }
+    },
+    {
+      "type": "postcard",
+      "start": 695.0,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "ferrari_330_p3",
+          "label": "Ferrari 330 P3"
+        },
+        {
+          "img": "lorenzo_bandini",
+          "label": "Lorenzo Bandini"
+        }
+      ],
+      "lines": [
+        {
+          "text": "June 18, 1966 - rain",
+          "at": 713.5
+        },
+        {
+          "text": "300,000 spectators",
+          "at": 720.0
+        },
+        {
+          "text": "200 mph night duel",
+          "at": 745.0
+        }
+      ],
+      "foot": "Midnight fog and screaming V12s"
+    },
+    {
+      "type": "living",
+      "start": 762.0,
+      "in": "cut",
+      "image": "gt40_1966_miles",
+      "label": "Sunday \u2014 Three GT40s Lead the Field",
+      "label_at": 785.0,
+      "zoom": 1.08,
+      "pan": 20,
+      "dark": 0.06
+    },
+    {
+      "type": "postcard",
+      "start": 806.0,
+      "in": "blurwash",
+      "layout": "hero_center",
+      "photos": [
+        {
+          "img": "gt40_1966_4",
+          "label": "GT40 side by side"
+        },
+        {
+          "img": "bruce_mclaren",
+          "label": "Bruce McLaren"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Order: dead heat",
+          "at": 819.5
+        },
+        {
+          "text": "Miles lifts throttle",
+          "at": 836.0
+        },
+        {
+          "text": "Robbed by 20 feet",
+          "at": 880.0
+        }
+      ],
+      "foot": "The most controversial finish line in racing"
+    },
+    {
+      "type": "living",
+      "start": 860.0,
+      "in": "cut",
+      "image": "lemans_race_control",
+      "label": "Official Rulings Decided by 20 Feet",
+      "label_at": 862.5,
+      "zoom": 1.07,
+      "pan": 22,
+      "dark": 0.06
+    },
+    {
+      "type": "year",
+      "start": 895.0,
+      "in": "cut",
+      "image": "gt40_1966_6",
+      "year": {
+        "text": "1966",
+        "at": 896.5,
+        "side": "right",
+        "info": "Aug 17 \u2014 Ken Miles dies at Riverside"
+      },
+      "foot": "He never stood on the top step at Le Mans"
+    },
+    {
+      "type": "plates",
+      "start": 916.0,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "ferrari_330_p4",
+          "ring_at": 916.9
+        },
+        {
+          "img": "ferrari_330_p34",
+          "ring_at": 917.5
+        },
+        {
+          "img": "gt40_mkiv_1967",
+          "ring_at": 918.1
+        }
+      ],
+      "card": {
+        "head": "1967 \u2014 1969",
+        "at": 917.5,
+        "lines": [
+          "Feb 67: Ferrari Daytona 1-2-3",
+          "Jun 67: Gurney & Foyt Mk IV",
+          "1969: Ickx wins by 120 yards"
+        ]
+      }
+    },
+    {
+      "type": "living",
+      "start": 960.0,
+      "in": "cut",
+      "image": "gt40_mkiv_museum",
+      "label": "Ford GT40 Mark IV \u2014 Four Straight Le Mans Wins",
+      "label_at": 965.0,
+      "zoom": 1.08,
+      "pan": 20,
+      "dark": 0.06
+    },
+    {
+      "type": "year",
+      "start": 1015.0,
+      "in": "cut",
+      "image": "ferrari_330_p4",
+      "year": {
+        "text": "1969",
+        "at": 1018.0,
+        "side": "left",
+        "info": "Henry Ford's Trophy \u2014 Enzo's Soul"
+      },
+      "foot": "Ford got the trophy. Ferrari kept his soul."
+    },
+    {
+      "type": "endcard",
+      "start": 1048.5,
+      "in": "tvoff",
+      "title": "THE CAR WAR",
+      "sub": "Ford vs. Ferrari \u00b7 1963\u20131969"
+    }
+  ]
+}

@@ -1,0 +1,504 @@
+{
+  "duration": 860.0,
+  "stamp": [
+    "BAIKONUR",
+    "1957"
+  ],
+  "epic_from": 595.0,
+  "shots": [
+    {
+      "type": "desk",
+      "start": 0.0,
+      "prints": [
+        "sputnik_asm",
+        "gagarin_1961",
+        "jfk_rice_alt",
+        "apollo11_liftoff",
+        "aldrin_apollo11",
+        "apollo11_bootprint"
+      ],
+      "target": "sputnik_model",
+      "year": {
+        "text": "1957",
+        "at": 1.1
+      },
+      "sub": "October 4, 1957"
+    },
+    {
+      "type": "living",
+      "start": 6.5,
+      "in": "cut",
+      "image": "sputnik_model",
+      "label": "Beep. Beep. Beep.",
+      "label_at": 13.5,
+      "zoom": 1.1,
+      "pan": 24,
+      "dark": 0.1
+    },
+    {
+      "type": "postcard",
+      "start": 19.0,
+      "in": "blurwash",
+      "layout": "hero_left",
+      "photos": [
+        {
+          "img": "sputnik_1",
+          "label": "Sputnik 1 (1957)"
+        }
+      ],
+      "lines": [
+        {
+          "text": "184-lb aluminum sphere",
+          "at": 24.0
+        },
+        {
+          "text": "18,000 mph in orbit",
+          "at": 30.0
+        },
+        {
+          "text": "First artificial satellite",
+          "at": 42.0
+        }
+      ],
+      "foot": "USSR \u00b7 October 4, 1957"
+    },
+    {
+      "type": "year",
+      "start": 48.0,
+      "in": "cut",
+      "image": "sputnik_replica",
+      "year": {
+        "text": "1957",
+        "at": 49.0,
+        "side": "right",
+        "info": "The starting gun of the Space Race"
+      }
+    },
+    {
+      "type": "title",
+      "start": 59.5,
+      "in": "bfly",
+      "title": "THE SPACE WAR",
+      "sub": "NASA vs. Soviet Space Program",
+      "at": 59.8,
+      "sub_at": 61.5
+    },
+    {
+      "type": "living",
+      "start": 67.0,
+      "in": "cut",
+      "image": "korolev_cockpit",
+      "label": "Sergei Korolev \u2014 The Chief Designer",
+      "label_at": 77.5,
+      "zoom": 1.08,
+      "pan": 26,
+      "dark": 0.08
+    },
+    {
+      "type": "postcard",
+      "start": 92.0,
+      "in": "blurwash",
+      "layout": "hero_center",
+      "photos": [
+        {
+          "img": "vostok_rocket",
+          "label": "R-7 / Vostok Rocket"
+        },
+        {
+          "img": "von_braun_1960",
+          "label": "Wernher von Braun"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Korolev: Gulag to R-7",
+          "at": 100.0
+        },
+        {
+          "text": "State secret until 1966",
+          "at": 120.0
+        },
+        {
+          "text": "Von Braun: V-2 to NASA",
+          "at": 143.0
+        }
+      ],
+      "foot": "Baikonur vs. Huntsville, Alabama"
+    },
+    {
+      "type": "plates",
+      "start": 172.0,
+      "in": "grid",
+      "plates": [
+        {
+          "img": "von_braun_1970",
+          "ring_at": 172.9
+        },
+        {
+          "img": "laika_replica",
+          "ring_at": 173.5
+        },
+        {
+          "img": "sputnik_1",
+          "ring_at": 174.1
+        }
+      ],
+      "card": {
+        "head": "OPERATION PAPERCLIP",
+        "at": 173.0,
+        "lines": [
+          "German engineers to Huntsville",
+          "Nov 1957: Laika in orbit",
+          "Early Soviet dominance"
+        ]
+      }
+    },
+    {
+      "type": "year",
+      "start": 205.0,
+      "in": "cut",
+      "image": "sputnik_asm",
+      "year": {
+        "text": "1958",
+        "at": 255.0,
+        "side": "right",
+        "info": "Explorer 1 & the birth of NASA"
+      },
+      "foot": "After Vanguard explodes on live TV"
+    },
+    {
+      "type": "living",
+      "start": 266.0,
+      "in": "cut",
+      "image": "soviet_cosmonauts",
+      "label": "Star City \u2014 The Cosmonaut Corps",
+      "label_at": 268.0,
+      "zoom": 1.08,
+      "pan": 22,
+      "dark": 0.06
+    },
+    {
+      "type": "postcard",
+      "start": 286.0,
+      "in": "blurwash",
+      "layout": "hero_center",
+      "photos": [
+        {
+          "img": "gagarin_1961",
+          "label": "Yuri Gagarin"
+        },
+        {
+          "img": "gagarin_headline",
+          "label": "Huntsville Times, 1961"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Apr 12, 1961: Vostok 1",
+          "at": 288.5
+        },
+        {
+          "text": "Poyekhali! Let's go!",
+          "at": 310.0
+        },
+        {
+          "text": "108 minutes in orbit",
+          "at": 320.0
+        }
+      ],
+      "foot": "First Human in Space"
+    },
+    {
+      "type": "plates",
+      "start": 344.0,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "tereshkova_1963",
+          "ring_at": 344.9
+        },
+        {
+          "img": "leonov_stamp",
+          "ring_at": 345.5
+        },
+        {
+          "img": "leonov_suit",
+          "ring_at": 346.1
+        }
+      ],
+      "card": {
+        "head": "SOVIET FIRSTS",
+        "at": 345.0,
+        "lines": [
+          "1963: Valentina Tereshkova",
+          "1965: Alexei Leonov",
+          "First human spacewalk"
+        ]
+      }
+    },
+    {
+      "type": "year",
+      "start": 390.0,
+      "in": "cut",
+      "image": "jfk_rice_podium",
+      "year": {
+        "text": "1962",
+        "at": 408.5,
+        "side": "left",
+        "info": "September 12 \u2014 Rice University"
+      },
+      "foot": "We choose to go to the Moon in this decade"
+    },
+    {
+      "type": "living",
+      "start": 416.0,
+      "in": "cut",
+      "image": "jfk_rice_alt",
+      "label": "We Choose to Go to the Moon",
+      "label_at": 420.0,
+      "zoom": 1.07,
+      "pan": 24,
+      "dark": 0.08
+    },
+    {
+      "type": "postcard",
+      "start": 462.0,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "jfk_rice_wide",
+          "label": "JFK at Rice Stadium"
+        },
+        {
+          "img": "saturn_v_pad39a",
+          "label": "Saturn V \u00b7 Pad 39A"
+        }
+      ],
+      "lines": [
+        {
+          "text": "240,000 mi to Moon",
+          "at": 464.0
+        },
+        {
+          "text": "36-story skyscraper",
+          "at": 493.5
+        },
+        {
+          "text": "7.5M lbs of thrust",
+          "at": 510.0
+        }
+      ],
+      "foot": "400,000 workers \u00b7 $25 billion"
+    },
+    {
+      "type": "plates",
+      "start": 524.0,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "saturn_v_closeup",
+          "ring_at": 524.9
+        },
+        {
+          "img": "apollo11_launch2",
+          "ring_at": 525.5
+        },
+        {
+          "img": "apollo11_liftoff",
+          "ring_at": 526.1
+        }
+      ],
+      "card": {
+        "head": "APOLLO 1 TRAGEDY",
+        "at": 525.0,
+        "lines": [
+          "Jan 27, 1967 flash fire",
+          "Complete cabin redesign",
+          "Never lose faith in Moon"
+        ]
+      }
+    },
+    {
+      "type": "living",
+      "start": 554.0,
+      "in": "cut",
+      "image": "apollo11_mocr_traj",
+      "label": "January 14, 1966 \u2014 The Chief Designer Dies",
+      "label_at": 555.5,
+      "zoom": 1.07,
+      "pan": 20,
+      "dark": 0.08
+    },
+    {
+      "type": "postcard",
+      "start": 595.0,
+      "in": "grid",
+      "layout": "hero_left",
+      "photos": [
+        {
+          "img": "n1_mockup_1967",
+          "label": "Soviet N1 Moon Rocket"
+        }
+      ],
+      "lines": [
+        {
+          "text": "30 engines at base",
+          "at": 603.0
+        },
+        {
+          "text": "4 tries, 4 explosions",
+          "at": 618.0
+        },
+        {
+          "text": "July 3, 1969: Pad lost",
+          "at": 628.7
+        }
+      ],
+      "foot": "Baikonur Cosmodrome \u00b7 1969"
+    },
+    {
+      "type": "living",
+      "start": 672.0,
+      "in": "cut",
+      "image": "apollo11_crew",
+      "label": "Apollo 11 \u2014 Armstrong, Collins, Aldrin",
+      "label_at": 689.5,
+      "zoom": 1.07,
+      "pan": 22,
+      "dark": 0.06
+    },
+    {
+      "type": "postcard",
+      "start": 695.0,
+      "in": "blurwash",
+      "layout": "hero_center",
+      "photos": [
+        {
+          "img": "apollo11_launch",
+          "label": "July 16, 1969 Liftoff"
+        },
+        {
+          "img": "apollo11_high_angle",
+          "label": "Saturn V Ignition"
+        }
+      ],
+      "lines": [
+        {
+          "text": "9:32 AM liftoff",
+          "at": 695.7
+        },
+        {
+          "text": "Earth shook for miles",
+          "at": 701.5
+        },
+        {
+          "text": "Bound for the Moon",
+          "at": 715.0
+        }
+      ],
+      "foot": "Kennedy Space Center \u00b7 Pad 39A"
+    },
+    {
+      "type": "living",
+      "start": 718.0,
+      "in": "cut",
+      "image": "apollo11_eagle_orbit",
+      "label": "Lunar Module Eagle \u2014 1202 Alarm",
+      "label_at": 736.0,
+      "zoom": 1.08,
+      "pan": 20,
+      "dark": 0.04
+    },
+    {
+      "type": "year",
+      "start": 761.0,
+      "in": "cut",
+      "image": "apollo11_mocr_end",
+      "year": {
+        "text": "1969",
+        "at": 779.0,
+        "side": "left",
+        "info": "The Eagle has landed."
+      },
+      "foot": "Less than 25 seconds of hover fuel left"
+    },
+    {
+      "type": "postcard",
+      "start": 789.5,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "aldrin_apollo11",
+          "label": "Buzz Aldrin \u00b7 Moonwalk"
+        },
+        {
+          "img": "apollo11_bootprint",
+          "label": "One Giant Leap"
+        }
+      ],
+      "lines": [
+        {
+          "text": "600M watching live",
+          "at": 794.5
+        },
+        {
+          "text": "Silent gray dust",
+          "at": 801.5
+        },
+        {
+          "text": "One giant leap",
+          "at": 807.5
+        }
+      ],
+      "foot": "Sea of Tranquility \u00b7 July 20, 1969"
+    },
+    {
+      "type": "plates",
+      "start": 810.0,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "leonov_suit",
+          "ring_at": 810.9
+        },
+        {
+          "img": "sputnik_1",
+          "ring_at": 811.5
+        },
+        {
+          "img": "apollo11_lm",
+          "ring_at": 812.1
+        }
+      ],
+      "card": {
+        "head": "THE FINAL SCOREBOARD",
+        "at": 811.0,
+        "lines": [
+          "USSR: First satellite, man, EVA",
+          "USA: First on the Moon",
+          "Humanity left its cradle"
+        ]
+      }
+    },
+    {
+      "type": "living",
+      "start": 835.0,
+      "in": "cut",
+      "image": "apollo11_lm",
+      "label": "Earth Rising Over the Lunar Horizon",
+      "label_at": 845.0,
+      "zoom": 1.09,
+      "pan": 20,
+      "dark": 0.05
+    },
+    {
+      "type": "endcard",
+      "start": 853.0,
+      "in": "tvoff",
+      "title": "THE SPACE WAR",
+      "sub": "The Sky Is Never the Limit"
+    }
+  ]
+}

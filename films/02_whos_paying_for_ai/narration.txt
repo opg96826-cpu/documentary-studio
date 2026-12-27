@@ -1,0 +1,173 @@
+The company making the most money from artificial intelligence has made a very strange promise.
+
+If certain partners can't pay their bills, it may have to step in. And the most it could owe is one hundred and eighteen billion dollars.
+
+That company is Nvidia. It sells the chips. It is the winner.
+
+So why is the winner standing behind the losers' bills? And why would the seller help pay for what it sells?
+
+Pull that one thread, and you find money moving in circles. You find one of the most famous AI companies burning cash at a speed that is hard to imagine. You find a giant from the year 2000 that played a very similar game, and you'll see what happened to it.
+
+And at the end, you'll find out who is really paying for all of this. One of the names on that list might be yours.
+
+Let's start with something simple. What does AI actually cost?
+
+When you type a question into a chatbot, the answer feels free. It appears in seconds. No machines, no noise.
+
+But somewhere, a building the size of several football fields just went to work. Inside are thousands of expensive chips, running day and night, using huge amounts of electricity, and needing constant cooling.
+
+Now multiply that building by hundreds.
+
+This year, just four companies, Amazon, Google's parent Alphabet, Microsoft and Meta, plan to spend around seven hundred and thirty billion dollars on buildings, equipment and more, much of it for AI.
+
+That number is too big to feel. So break it down. It is about two billion dollars every day. By the time you finish this video, it is roughly another twenty million.
+
+And here is what makes it strange. These companies became rich because their products were cheap to copy. Write the software once, sell it a billion times. Now they are behaving like oil companies, pouring concrete and buying heavy equipment.
+
+So where does the money go?
+
+A big slice goes to Nvidia. In just three months, it brought in almost one hundred and sixteen billion dollars. That is more than double what it made a year earlier. For every dollar of sales, about seventy-five cents was left after the cost of making the product.
+
+There's an old saying: in a gold rush, sell shovels. Nvidia is selling the most wanted shovel in the world.
+
+So here's the question. If the shovels are that wanted, why would the shovel seller ever need to help people buy them?
+
+To understand it, forget AI for a minute.
+
+Imagine you own a bakery. A new café opens nearby. It wants to buy your bread, but it has no money.
+
+So you invest in the café. The café takes your money and buys your bread.
+
+Look at what just happened. Your bread sales went up. You also own part of a café that looks busy. On paper, you're winning twice.
+
+But some of those sales were paid for with your own money.
+
+Does that make it fake? No. If customers fill that café, you were brilliant. You helped create your own best buyer.
+
+But if nobody walks in, you lose the sales, and you lose the investment. At the same time.
+
+Now take the bakery, replace bread with computing power, and add nine zeros.
+
+Amazon agreed to invest up to fifty billion dollars in OpenAI, the company behind ChatGPT. OpenAI uses Amazon's computers. Microsoft owns a large stake in OpenAI. And OpenAI committed to buying an extra two hundred and fifty billion dollars of Microsoft's cloud services.
+
+Money goes out as investment. It comes back as business.
+
+The International Monetary Fund studied fourteen deals like this. It counted about three hundred billion dollars of investment and six hundred and fifty billion dollars of debt. In return came around one point four trillion dollars of promised future business.
+
+Remember that word. Promised. Not paid.
+
+So what about Nvidia's one hundred and eighteen billion?
+
+Most of it leads to one place in Ohio.
+
+There, a company called SB Energy is building an enormous data centre campus. It will be filled with Nvidia's technology. It will be leased to OpenAI for twenty years. And Nvidia has agreed to back it, for up to one hundred and five billion dollars.
+
+Read the chain slowly. Nvidia supports the building. The building runs on Nvidia. The tenant is one of the world's biggest users of Nvidia's machines.
+
+To be fair, this is not a cheque Nvidia has written. It is a safety net. It switches on in stages, as buildings are finished, years from now. So far, Nvidia has paid nothing under it.
+
+But it isn't the only help. Nvidia has also agreed, under certain conditions, to buy up to thirty-two billion dollars of computing from smaller cloud companies, the same kind that buy its chips. And some big, financially strong customers can take up to a year to pay.
+
+None of this is secret. It's in Nvidia's own filings. And suppliers help customers all the time.
+
+So the problem isn't that help exists. The problem is a question nobody can fully answer: how many of these sales would happen without it?
+
+The answer depends on one thing. Can the customers eventually pay on their own?
+
+So let's open the books of the biggest one.
+
+OpenAI may be the most famous AI company on the planet. Hundreds of millions of people use its products.
+
+Surely it is making a fortune?
+
+According to reporting by The Information, OpenAI expects about thirty-five billion dollars of revenue this year. That is a huge business.
+
+It also expects to burn around forty-five billion dollars in cash.
+
+Burn means money that goes out and is not covered by what comes in. That works out to more than a hundred and twenty million dollars. Every day.
+
+So how does a company survive that? It raises money from investors. And it makes a bet that tomorrow will be far bigger than today. It reportedly expects revenue of about one hundred and five billion dollars next year. Three times as much, in twelve months.
+
+Could it happen? Maybe. This industry has already done things that sounded impossible.
+
+But think about who is now counting on that maybe. The cloud companies expecting its orders. The developer building its campus. The lenders funding the developer. And the chipmaker standing behind the lease.
+
+The IMF has a name for this: wrong-way risk. In plain words, your investment loses value at the exact moment your customer stops buying. Both sides of your bet fail together.
+
+And OpenAI isn't the only AI lab living on outside money. Its rivals, including Anthropic, depend on big outside financing too.
+
+Which raises an obvious question. If everyone can see the risk, why doesn't someone stop?
+
+Put yourself in the chair of a tech boss.
+
+Your rivals are building. If AI becomes as powerful as they believe, whoever has the most computers could win the customers, the developers and the next ten years.
+
+You have two choices. Spend heavily, and maybe waste billions. Or hold back, and maybe become irrelevant.
+
+If you spend too much, you lose money. If you spend too little, you might lose the company.
+
+Which would you choose?
+
+That is the trap. Every single decision can make sense. Added together, they can still build far more than the world is ready to pay for.
+
+And there is a second opponent in this race, one that almost nobody watches: time.
+
+A bridge can serve for generations. A cutting-edge AI chip doesn't stay cutting-edge for long. Faster ones keep arriving. The old ones still work, but what people will pay to use them can fall.
+
+Companies spread the cost of these chips over several years in their accounts. Stretch those years, and today's profit looks better. Shorten them, and it shrinks. Critics, including the investor Michael Burry, argue the assumptions are too generous. That argument isn't settled.
+
+But a lease can last twenty years. The machines inside may need replacing long before it ends.
+
+The bill stays. The technology moves.
+
+So can any industry win a race like this? Let's go back and look at one that tried.
+
+It's 1999. A new technology is about to change everything. It's called the internet, and the believers are completely right.
+
+A company called Lucent is a giant. It sells the equipment that carries phone calls and internet traffic. Demand looks endless.
+
+Some of its customers are young companies with big dreams and very little money. So Lucent helps finance them, and they buy Lucent's equipment.
+
+Sounds like a bakery, doesn't it?
+
+By early 2000, Lucent had committed about eight point four billion dollars to financing customers.
+
+Then investors pulled back. The young companies ran out of money. Many failed. Lucent lost hundreds of millions on that lending, and its sales collapsed, from about thirty-eight billion dollars in 1999 to under twelve billion in 2002.
+
+The twist is this. The internet won. It changed the world exactly as promised. But being right about the technology did not save the people who paid too early to build it.
+
+So is AI about to repeat it?
+
+Not so fast. There's a powerful case on the other side.
+
+Today's biggest spenders aren't fragile start-ups. Amazon, Microsoft, Google and Meta make enormous profits from businesses that already work. Nvidia is hugely profitable. And people and businesses really are paying for AI, more every year.
+
+If that keeps up, these circles will look like genius. Companies built their own market, and the market arrived.
+
+If it slows, the same circles spin backwards. And Nvidia's safety net, one hundred and eighteen billion at most, is more than twice the fifty-three and a half billion it held in cash and debt investments at the end of October. It wouldn't all come due at once. But it is a very big promise.
+
+Here's the answer.
+
+First, the tech giants, using profits from search, shopping, software and ads.
+
+Second, lenders, who expect every dollar back, with interest.
+
+Third, investors and suppliers, who are betting that tomorrow's customers will cover today's bills.
+
+And fourth, possibly you. If your savings or retirement money follows the big American stock market, you may own a small piece of these companies, and a small piece of this bet.
+
+But all four are only paying for now. The one who is supposed to pay in the end is the customer. Someone has to get enough value from AI, and pay enough for it, to cover all of this.
+
+That hasn't been proven. It hasn't been disproven either.
+
+So if you want to know how this story ends before the headlines tell you, watch one gap: the distance between what AI earns and what AI costs.
+
+If that gap closes, this was the boldest investment of our lifetime.
+
+If it keeps growing, remember the bakery.
+
+The machines are real. The buildings are real. The technology is real.
+
+The only question left is whether the money will be.
+
+So what do you think, boom or bubble? Tell me in the comments, and tell me what would change your mind.

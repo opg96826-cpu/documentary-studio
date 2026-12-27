@@ -1,0 +1,905 @@
+{
+  "title": "THE CHIP WAR",
+  "voiceover": "voiceover.mp3",
+  "duration": 825.0,
+  "stamp": [
+    "SANTA CLARA",
+    "1968"
+  ],
+  "music": {
+    "epic_from": 565.36,
+    "silence": [
+      [
+        67.25,
+        67.88
+      ],
+      [
+        316.2,
+        316.84
+      ],
+      [
+        449.3,
+        449.96
+      ],
+      [
+        564.7,
+        565.36
+      ],
+      [
+        630.3,
+        630.92
+      ]
+    ]
+  },
+  "music_db": -16,
+  "shots": [
+    {
+      "type": "desk",
+      "start": 0.0,
+      "prints": [
+        "transistor_inventors_1948",
+        "intel_4004_ad",
+        "amd_386",
+        "intel_hq_sc",
+        "amd_hq_sunnyvale",
+        "wafer_12in"
+      ],
+      "target": "amd_hq_sunnyvale",
+      "year": {
+        "text": "2014",
+        "at": 1.2
+      },
+      "sub": "Sunnyvale \u00b7 California",
+      "end": 5.76
+    },
+    {
+      "type": "living",
+      "start": 5.76,
+      "in": "cut",
+      "image": "amd_hq_sunnyvale",
+      "label": "AMD Headquarters, Sunnyvale \u2014 Oct 2014",
+      "label_at": 6.3,
+      "zoom": 1.09,
+      "pan": 34,
+      "dark": 0.06,
+      "end": 10.0
+    },
+    {
+      "type": "postcard",
+      "start": 10.0,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "amd_hq_santaclara",
+          "label": "AMD near bankruptcy"
+        },
+        {
+          "img": "lisa_su_crop",
+          "label": "Lisa Su, CEO (MIT PhD)"
+        }
+      ],
+      "lines": [
+        {
+          "text": "OCTOBER 2014",
+          "at": 10.6
+        },
+        {
+          "text": "Stock below $2",
+          "at": 19.6
+        },
+        {
+          "text": "Near zero server share",
+          "at": 29.0
+        }
+      ],
+      "foot": "Every analyst asked how many months AMD had left",
+      "end": 33.94
+    },
+    {
+      "type": "plates",
+      "start": 33.94,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "intel_hq_sc",
+          "ring_at": 34.84
+        },
+        {
+          "img": "intel_fabs_12_32",
+          "ring_at": 35.44
+        }
+      ],
+      "card": {
+        "head": "THE EMPEROR OF SILICON",
+        "at": 34.34,
+        "lines": [
+          "Intel was 10x larger, collecting over 90%",
+          "of the profits in PC and server processors."
+        ]
+      },
+      "end": 54.64
+    },
+    {
+      "type": "year",
+      "start": 54.64,
+      "in": "blurwash",
+      "image": "intel_core_wafer",
+      "year": {
+        "text": "2022",
+        "at": 55.2,
+        "side": "right",
+        "info": [
+          "THE IMPOSSIBLE COMEBACK",
+          "$2 to overtaking Intel"
+        ]
+      },
+      "end": 67.88
+    },
+    {
+      "type": "title",
+      "start": 67.88,
+      "in": "bfly",
+      "title": "THE CHIP WAR",
+      "sub": "Intel  vs.  AMD",
+      "at": 68.1,
+      "sub_at": 69.4,
+      "end": 75.12
+    },
+    {
+      "type": "year",
+      "start": 75.12,
+      "in": "blurwash",
+      "image": "transistor_inventors_1948",
+      "year": {
+        "text": "1957",
+        "at": 79.0,
+        "side": "left",
+        "info": [
+          "FAIRCHILD SEMICONDUCTOR",
+          "The Big Bang of Silicon Valley"
+        ]
+      },
+      "end": 89.92
+    },
+    {
+      "type": "postcard",
+      "start": 89.92,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "shockley_lecture_1959",
+          "label": "William Shockley's lab"
+        },
+        {
+          "img": "shockley_1956",
+          "label": "The Traitorous Eight"
+        }
+      ],
+      "lines": [
+        {
+          "text": "MOUNTAIN VIEW",
+          "at": 90.5
+        },
+        {
+          "text": "Practical microchip",
+          "at": 94.5
+        },
+        {
+          "text": "Birth of Silicon Valley",
+          "at": 103.5
+        }
+      ],
+      "foot": "Eight scientists rebelled and invented the microchip",
+      "end": 107.84
+    },
+    {
+      "type": "plates",
+      "start": 107.84,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "noyce_moore_1970",
+          "ring_at": 108.74
+        },
+        {
+          "img": "intel_founders_1978",
+          "ring_at": 109.34
+        }
+      ],
+      "card": {
+        "head": "1968 \u2014 INTEL FOUNDED",
+        "at": 108.24,
+        "lines": [
+          "Robert Noyce, Gordon Moore, and Andy Grove",
+          "built the engineer's fortress in Santa Clara."
+        ]
+      },
+      "end": 136.5
+    },
+    {
+      "type": "living",
+      "start": 136.5,
+      "in": "blurwash",
+      "image": "shockley_lab_marker",
+      "label": "May 1969 \u2014 Jerry Sanders Founds AMD",
+      "label_at": 137.2,
+      "zoom": 1.08,
+      "pan": -30,
+      "dark": 0.08,
+      "end": 164.54
+    },
+    {
+      "type": "postcard",
+      "start": 164.54,
+      "in": "blurwash",
+      "layout": "hero_left",
+      "photos": [
+        {
+          "img": "intel_4004_layout",
+          "label": "Intel 4004 layout (1971)"
+        },
+        {
+          "img": "intel_4004_ad",
+          "label": "First commercial CPU"
+        }
+      ],
+      "lines": [
+        {
+          "text": "INTEL 4004",
+          "at": 185.0
+        },
+        {
+          "text": "First microprocessor",
+          "at": 188.0
+        },
+        {
+          "text": "A brain on silicon",
+          "at": 192.5
+        }
+      ],
+      "foot": "Real men have fabs \u2014 Jerry Sanders",
+      "end": 196.9
+    },
+    {
+      "type": "plates",
+      "start": 196.9,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "intel_4004_board",
+          "ring_at": 197.8
+        },
+        {
+          "img": "intel_4004_open",
+          "ring_at": 198.4
+        }
+      ],
+      "card": {
+        "head": "SECOND-SOURCE SURVIVAL",
+        "at": 197.3,
+        "lines": [
+          "AMD lived on grit, swagger, and reverse-engineering",
+          "while building its own manufacturing plants."
+        ]
+      },
+      "end": 210.0
+    },
+    {
+      "type": "year",
+      "start": 210.0,
+      "in": "blurwash",
+      "image": "intel_8088",
+      "year": {
+        "text": "1981",
+        "at": 210.8,
+        "side": "right",
+        "info": [
+          "IBM PC CHOOSES 8088",
+          "Forced to license AMD"
+        ]
+      },
+      "end": 243.38
+    },
+    {
+      "type": "living",
+      "start": 243.38,
+      "in": "blurwash",
+      "image": "gordon_moore_penang",
+      "label": "1982 \u2014 The 10-Year Tech Exchange Pact",
+      "label_at": 244.0,
+      "zoom": 1.08,
+      "pan": 28,
+      "dark": 0.08,
+      "end": 266.2
+    },
+    {
+      "type": "postcard",
+      "start": 266.2,
+      "in": "blurwash",
+      "layout": "hero_left",
+      "photos": [
+        {
+          "img": "gordon_moore_cubicle",
+          "label": "Pivot from memory to CPUs"
+        },
+        {
+          "img": "intel_386_die",
+          "label": "The Intel 386 (1985)"
+        }
+      ],
+      "lines": [
+        {
+          "text": "NO MORE AMD",
+          "at": 288.5
+        },
+        {
+          "text": "Door slammed shut",
+          "at": 289.2
+        },
+        {
+          "text": "Cleanroom war begins",
+          "at": 297.5
+        }
+      ],
+      "foot": "Andy Grove and Gordon Moore bet Intel on microprocessors",
+      "end": 301.4
+    },
+    {
+      "type": "plates",
+      "start": 301.4,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "amd_386",
+          "ring_at": 302.3
+        },
+        {
+          "img": "amd_am386dx",
+          "ring_at": 302.9
+        }
+      ],
+      "card": {
+        "head": "1991 \u2014 THE Am386",
+        "at": 301.8,
+        "lines": [
+          "AMD tore down the 386 under microscopes and",
+          "shipped its own faster, cheaper Am386."
+        ]
+      },
+      "end": 316.84
+    },
+    {
+      "type": "title",
+      "start": 316.84,
+      "in": "bfly",
+      "title": "INTEL INSIDE",
+      "sub": "Act III \u00b7 Only the Paranoid Survive",
+      "at": 317.1,
+      "sub_at": 318.3,
+      "end": 328.12
+    },
+    {
+      "type": "living",
+      "start": 328.12,
+      "in": "blurwash",
+      "image": "andy_grove_2003",
+      "label": "Andy Grove \u2014 Intel's Juggernaut",
+      "label_at": 328.7,
+      "zoom": 1.07,
+      "pan": -26,
+      "dark": 0.08,
+      "end": 349.6
+    },
+    {
+      "type": "postcard",
+      "start": 349.6,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "intel_pentium_front",
+          "label": "Pentium ruled the 1990s"
+        },
+        {
+          "img": "intel_pentium_back",
+          "label": "Clock speed war"
+        }
+      ],
+      "lines": [
+        {
+          "text": "PENTIUM ERA",
+          "at": 350.2
+        },
+        {
+          "text": "1 GHz barrier broken",
+          "at": 374.0
+        },
+        {
+          "text": "AMD Athlon, 2000",
+          "at": 368.5
+        }
+      ],
+      "foot": "AMD struck back with Athlon \u2014 first past 1 GHz",
+      "end": 367.94
+    },
+    {
+      "type": "plates",
+      "start": 367.94,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "amd_athlon_xp",
+          "ring_at": 368.84
+        },
+        {
+          "img": "intel_486_dx",
+          "ring_at": 369.44
+        }
+      ],
+      "card": {
+        "head": "1 GHz \u2014 MARCH 2000",
+        "at": 368.34,
+        "lines": [
+          "AMD beat Intel to the 1 GHz milestone,",
+          "shattering the myth of Intel invincibility."
+        ]
+      },
+      "end": 382.44
+    },
+    {
+      "type": "living",
+      "start": 382.44,
+      "in": "blurwash",
+      "image": "intel_itanium2",
+      "label": "Intel Itanium \u2014 The Costly 64-Bit Gamble",
+      "label_at": 383.0,
+      "zoom": 1.08,
+      "pan": 28,
+      "dark": 0.08,
+      "end": 404.22
+    },
+    {
+      "type": "year",
+      "start": 404.22,
+      "in": "blurwash",
+      "image": "amd_opteron_top",
+      "year": {
+        "text": "2003",
+        "at": 416.8,
+        "side": "left",
+        "info": [
+          "AMD64 & OPTERON",
+          "Intel forced to license AMD's 64-bit"
+        ]
+      },
+      "foot": "Every Windows PC and server still runs AMD64",
+      "end": 449.96
+    },
+    {
+      "type": "title",
+      "start": 449.96,
+      "in": "bfly",
+      "title": "THE RECKONING",
+      "sub": "Act IV \u00b7 Antitrust & Near-Death",
+      "at": 450.2,
+      "sub_at": 451.4,
+      "end": 458.0
+    },
+    {
+      "type": "living",
+      "start": 458.0,
+      "in": "blurwash",
+      "image": "eu_berlaymont_1",
+      "label": "European Commission \u2014 Brussels",
+      "label_at": 458.6,
+      "zoom": 1.08,
+      "pan": -30,
+      "dark": 0.08,
+      "end": 479.0
+    },
+    {
+      "type": "year",
+      "start": 479.0,
+      "in": "blurwash",
+      "image": "eu_berlaymont_2",
+      "year": {
+        "text": "2009",
+        "at": 479.5,
+        "side": "right",
+        "info": [
+          "RECORD 1.06B EURO FINE",
+          "Intel paid $1.25B to settle AMD suit"
+        ]
+      },
+      "end": 501.4
+    },
+    {
+      "type": "postcard",
+      "start": 501.4,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "intel_ceos_group",
+          "label": "Intel Core fought back"
+        },
+        {
+          "img": "intel_386_pins",
+          "label": "Bulldozer blunder, 2011"
+        }
+      ],
+      "lines": [
+        {
+          "text": "CRUSHING DEBT",
+          "at": 506.0
+        },
+        {
+          "text": "$5.4B ATI deal (2006)",
+          "at": 502.0
+        },
+        {
+          "text": "2008 financial crash",
+          "at": 509.0
+        }
+      ],
+      "foot": "AMD spun off its fabs to form GlobalFoundries in 2009",
+      "end": 530.62
+    },
+    {
+      "type": "plates",
+      "start": 530.62,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "intel_pentium4",
+          "ring_at": 531.52
+        },
+        {
+          "img": "intel_486_museum",
+          "ring_at": 532.12
+        }
+      ],
+      "card": {
+        "head": "FABLESS SURVIVAL",
+        "at": 531.02,
+        "lines": [
+          "Abandoning 'Real men have fabs', AMD spun off",
+          "GlobalFoundries and dropped below $2 a share."
+        ]
+      },
+      "end": 565.36
+    },
+    {
+      "type": "title",
+      "start": 565.36,
+      "in": "bfly",
+      "title": "PROJECT ZEN",
+      "sub": "Act V \u00b7 The Greatest Comeback",
+      "at": 565.6,
+      "sub_at": 566.8,
+      "end": 571.56
+    },
+    {
+      "type": "plates",
+      "start": 571.56,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "lisa_su_full",
+          "ring_at": 572.46
+        }
+      ],
+      "card": {
+        "head": "LISA SU'S BET",
+        "at": 571.96,
+        "lines": [
+          "One single architecture: high-performance computing.",
+          "Jim Keller's team started from a blank sheet."
+        ]
+      },
+      "end": 598.7
+    },
+    {
+      "type": "living",
+      "start": 598.7,
+      "in": "blurwash",
+      "image": "wafer_486",
+      "label": "Chiplets \u2014 Slicing Silicon Into Tiles",
+      "label_at": 599.3,
+      "zoom": 1.07,
+      "pan": 28,
+      "dark": 0.08,
+      "end": 615.12
+    },
+    {
+      "type": "postcard",
+      "start": 615.12,
+      "in": "blurwash",
+      "layout": "hero_left",
+      "photos": [
+        {
+          "img": "tsmc_fab12b",
+          "label": "TSMC foundry alliance"
+        },
+        {
+          "img": "wafer_color",
+          "label": "More chips per wafer"
+        }
+      ],
+      "lines": [
+        {
+          "text": "CHIPLETS + TSMC",
+          "at": 615.7
+        },
+        {
+          "text": "64-core server scale",
+          "at": 621.0
+        },
+        {
+          "text": "Slash wafer costs",
+          "at": 617.8
+        }
+      ],
+      "foot": "Putting AMD's future in the hands of Taiwan's TSMC",
+      "end": 630.92
+    },
+    {
+      "type": "living",
+      "start": 630.92,
+      "in": "grid",
+      "image": "amd_ryzen_5800x",
+      "label": "March 2017 \u2014 AMD Ryzen Launch",
+      "label_at": 631.5,
+      "zoom": 1.07,
+      "pan": 22,
+      "dark": 0.06,
+      "end": 645.9
+    },
+    {
+      "type": "plates",
+      "start": 645.9,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "amd_epyc_bottom",
+          "ring_at": 646.8
+        }
+      ],
+      "card": {
+        "head": "AMD EPYC \u2014 DATA CENTER",
+        "at": 646.3,
+        "lines": [
+          "Zen chiplets took aim straight at Intel's",
+          "most lucrative server cash cow."
+        ]
+      },
+      "end": 659.88
+    },
+    {
+      "type": "postcard",
+      "start": 659.88,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "nasa_cleanroom",
+          "label": "Intel stuck on 10 nm"
+        },
+        {
+          "img": "obama_intel_fab42",
+          "label": "2016 to 2020 delays"
+        }
+      ],
+      "lines": [
+        {
+          "text": "STUCK AT 10 nm",
+          "at": 665.0
+        },
+        {
+          "text": "TSMC hit 7, 5, 3 nm",
+          "at": 679.0
+        },
+        {
+          "text": "Hunter became hunted",
+          "at": 684.6
+        }
+      ],
+      "foot": "Intel's worst manufacturing crisis in 50 years",
+      "end": 687.04
+    },
+    {
+      "type": "year",
+      "start": 687.04,
+      "in": "blurwash",
+      "image": "dc_google_tony",
+      "year": {
+        "text": "2022",
+        "at": 708.5,
+        "side": "left",
+        "info": [
+          "$49B XILINX ACQUISITION",
+          "AMD passes Intel in market value"
+        ]
+      },
+      "foot": "Apple dumped Intel in 2020; cloud giants rushed to EPYC",
+      "end": 708.38
+    },
+    {
+      "type": "plates",
+      "start": 708.38,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "xilinx_sign",
+          "ring_at": 709.28
+        },
+        {
+          "img": "wafer_12in",
+          "ring_at": 709.88
+        }
+      ],
+      "card": {
+        "head": "2022 \u2014 THE CROSSOVER",
+        "at": 708.78,
+        "lines": [
+          "For the first time in 50 years, AMD's",
+          "market value surpassed Intel's."
+        ]
+      },
+      "end": 737.2
+    },
+    {
+      "type": "living",
+      "start": 737.2,
+      "in": "blurwash",
+      "image": "nvidia_hq",
+      "label": "The AI Revolution \u2014 Enter Nvidia",
+      "label_at": 737.8,
+      "zoom": 1.08,
+      "pan": 30,
+      "dark": 0.06,
+      "end": 748.14
+    },
+    {
+      "type": "postcard",
+      "start": 748.14,
+      "in": "blurwash",
+      "layout": "hero_left",
+      "photos": [
+        {
+          "img": "jensen_huang_sc18",
+          "label": "Jensen Huang \u2014 Nvidia"
+        },
+        {
+          "img": "nvidia_gpu_card",
+          "label": "GPUs take the AI crown"
+        }
+      ],
+      "lines": [
+        {
+          "text": "TRILLION-DOLLAR AI",
+          "at": 756.0
+        },
+        {
+          "text": "GPUs beat CPUs for AI",
+          "at": 752.8
+        },
+        {
+          "text": "A new king rises",
+          "at": 758.0
+        }
+      ],
+      "foot": "While Intel and AMD fought over CPUs, Nvidia took AI",
+      "end": 761.4
+    },
+    {
+      "type": "living",
+      "start": 761.4,
+      "in": "blurwash",
+      "image": "tsmc_fab21",
+      "label": "Intel's Foundry Gamble \u2014 New Global Fabs",
+      "label_at": 762.0,
+      "zoom": 1.07,
+      "pan": -28,
+      "dark": 0.08,
+      "end": 772.98
+    },
+    {
+      "type": "plates",
+      "start": 772.98,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "jensen_huang_computex",
+          "ring_at": 773.88
+        },
+        {
+          "img": "nvidia_chip",
+          "ring_at": 774.48
+        }
+      ],
+      "card": {
+        "head": "FIGHTING ON TWO FRONTS",
+        "at": 773.38,
+        "lines": [
+          "Intel bets billions on contract foundries.",
+          "AMD battles Intel in CPUs and Nvidia in AI."
+        ]
+      },
+      "end": 782.7
+    },
+    {
+      "type": "living",
+      "start": 782.7,
+      "in": "blurwash",
+      "image": "intel_hq_2023",
+      "label": "50 Years of Silicon Warfare",
+      "label_at": 783.3,
+      "zoom": 1.07,
+      "pan": 28,
+      "dark": 0.08,
+      "end": 795.48
+    },
+    {
+      "type": "postcard",
+      "start": 795.48,
+      "in": "blurwash",
+      "layout": "hero_left",
+      "photos": [
+        {
+          "img": "tsmc_rd",
+          "label": "No moat is permanent"
+        },
+        {
+          "img": "wafer_processing",
+          "label": "One nanometer at a time"
+        }
+      ],
+      "lines": [
+        {
+          "text": "FAIRCHILD LEGACY",
+          "at": 811.5
+        },
+        {
+          "text": "Focus & architecture",
+          "at": 801.0
+        },
+        {
+          "text": "Two sons of 1968",
+          "at": 810.5
+        }
+      ],
+      "end": 810.3
+    },
+    {
+      "type": "plates",
+      "start": 810.3,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "dc_us_infra",
+          "ring_at": 811.2
+        }
+      ],
+      "card": {
+        "head": "ONE NANOMETER AT A TIME",
+        "at": 810.7,
+        "lines": [
+          "Born from the same halls of Fairchild.",
+          "Fifty years later, the Chip War continues."
+        ]
+      },
+      "end": 821.0
+    },
+    {
+      "type": "endcard",
+      "start": 821.0,
+      "in": "tvoff",
+      "title": "THE CHIP WAR",
+      "sub": "Intel  vs.  AMD",
+      "end": 825.0
+    }
+  ]
+}

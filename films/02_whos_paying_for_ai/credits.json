@@ -1,0 +1,692 @@
+{
+  "nvidia_hq": {
+    "file": "File:NVIDIA Headquarters.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Coolcaesar",
+    "source": "https://commons.wikimedia.org/wiki/File%3ANVIDIA_Headquarters.jpg",
+    "size": [
+      2000,
+      1223
+    ]
+  },
+  "nvidia_chip": {
+    "file": "File:Nvidia maxwell-chip.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Kavish555in",
+    "source": "https://commons.wikimedia.org/wiki/File%3ANvidia_maxwell-chip.jpg",
+    "size": [
+      2000,
+      1346
+    ]
+  },
+  "nvidia_hq_2005": {
+    "file": "File:Nvidia HQ.jpg",
+    "licence": "CC BY 2.0",
+    "author": "Kevin McCarthy",
+    "source": "https://commons.wikimedia.org/wiki/File%3ANvidia_HQ.jpg",
+    "size": [
+      2000,
+      1500
+    ]
+  },
+  "nvidia_sign": {
+    "file": "File:Nvidia sign.jpg",
+    "licence": "CC BY 2.0",
+    "author": "Will Buckner",
+    "source": "https://commons.wikimedia.org/wiki/File%3ANvidia_sign.jpg",
+    "size": [
+      2000,
+      1627
+    ]
+  },
+  "nvidia_aerial": {
+    "file": "File:Nvidia campus aerial.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Dicklyon",
+    "source": "https://commons.wikimedia.org/wiki/File%3ANvidia_campus_aerial.jpg",
+    "size": [
+      825,
+      1025
+    ]
+  },
+  "wafer_color": {
+    "file": "File:Silicon Wafer 20190210.jpg",
+    "licence": "CC BY-SA 2.0",
+    "author": "Enrique Jim\u00e9nez",
+    "source": "https://commons.wikimedia.org/wiki/File%3ASilicon_Wafer_20190210.jpg",
+    "size": [
+      2000,
+      1331
+    ]
+  },
+  "wafer_close": {
+    "file": "File:Silicon wafer close view.jpg",
+    "licence": "CC BY 4.0",
+    "author": "Le hollandais volant",
+    "source": "https://commons.wikimedia.org/wiki/File%3ASilicon_wafer_close_view.jpg",
+    "size": [
+      2000,
+      1500
+    ]
+  },
+  "wafer_plain": {
+    "file": "File:Silicon wafer.jpg",
+    "licence": "Public domain",
+    "author": "Inductiveload",
+    "source": "https://commons.wikimedia.org/wiki/File%3ASilicon_wafer.jpg",
+    "size": [
+      1732,
+      1750
+    ]
+  },
+  "dc_google_dalles": {
+    "file": "File:Google Data Center, The Dalles.jpg",
+    "licence": "CC BY-SA 3.0",
+    "author": "Visitor7",
+    "source": "https://commons.wikimedia.org/wiki/File%3AGoogle_Data_Center%2C_The_Dalles.jpg",
+    "size": [
+      2000,
+      1333
+    ]
+  },
+  "dc_google_2020": {
+    "file": "File:Google data center.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Lambtron",
+    "source": "https://commons.wikimedia.org/wiki/File%3AGoogle_data_center.jpg",
+    "size": [
+      2000,
+      1461
+    ]
+  },
+  "dc_google_tony": {
+    "file": "File:Google Datacenter - The Dalles, Oregon (17832143871).jpg",
+    "licence": "CC BY 2.0",
+    "author": "Tony Webster from Minneapolis, Minnesota, United States",
+    "source": "https://commons.wikimedia.org/wiki/File%3AGoogle_Datacenter_-_The_Dalles%2C_Oregon_%2817832143871%29.jpg",
+    "size": [
+      2000,
+      1268
+    ]
+  },
+  "dc_amazon_boardman": {
+    "file": "File:Amazon Datacenter.jpg",
+    "licence": "CC BY-SA 3.0",
+    "author": "Visitor7",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAmazon_Datacenter.jpg",
+    "size": [
+      2000,
+      1333
+    ]
+  },
+  "dc_us_infra": {
+    "file": "File:Data center infrastructure in the United States.jpg",
+    "licence": "Public domain",
+    "author": "DOE/National Renewable Energy Laboratory (NREL)",
+    "source": "https://commons.wikimedia.org/wiki/File%3AData_center_infrastructure_in_the_United_States.jpg",
+    "size": [
+      2000,
+      1294
+    ]
+  },
+  "dc_google_const": {
+    "file": "File:Inside Google datacenter during construction (2007) - panoramio.jpg",
+    "licence": "CC BY-SA 3.0",
+    "author": "erwinboogert",
+    "source": "https://commons.wikimedia.org/wiki/File%3AInside_Google_datacenter_during_construction_%282007%29_-_panoramio.jpg",
+    "size": [
+      2000,
+      1328
+    ]
+  },
+  "dc_roof_cooling": {
+    "file": "File:Data center roof.jpg",
+    "licence": "CC0",
+    "author": "Rsparks3",
+    "source": "https://commons.wikimedia.org/wiki/File%3AData_center_roof.jpg",
+    "size": [
+      2000,
+      1500
+    ]
+  },
+  "rack_001": {
+    "file": "File:Rack001.jpg",
+    "licence": "CC BY-SA 3.0",
+    "author": "Jfreyre",
+    "source": "https://commons.wikimedia.org/wiki/File%3ARack001.jpg",
+    "size": [
+      1200,
+      1600
+    ]
+  },
+  "rack_amravati": {
+    "file": "File:Racks Amravati Data Center.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "PiDatacenters",
+    "source": "https://commons.wikimedia.org/wiki/File%3ARacks_Amravati_Data_Center.jpg",
+    "size": [
+      2000,
+      1334
+    ]
+  },
+  "rack_duga": {
+    "file": "File:Duga-1 radar data center inside empty server racks 2018.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Jo\u00ebl van der Loo",
+    "source": "https://commons.wikimedia.org/wiki/File%3ADuga-1_radar_data_center_inside_empty_server_racks_2018.jpg",
+    "size": [
+      2000,
+      1331
+    ]
+  },
+  "pdc_server_room": {
+    "file": "File:PDC server room.jpg",
+    "licence": "CC BY-SA 3.0",
+    "author": "Esquilo",
+    "source": "https://commons.wikimedia.org/wiki/File%3APDC_server_room.jpg",
+    "size": [
+      2000,
+      1500
+    ]
+  },
+  "vt_xserve_cluster": {
+    "file": "File:Virginia tech xserve cluster.jpg",
+    "licence": "CC BY-SA 2.0",
+    "author": "Christopher Bowns",
+    "source": "https://commons.wikimedia.org/wiki/File%3AVirginia_tech_xserve_cluster.jpg",
+    "size": [
+      2000,
+      2666
+    ]
+  },
+  "cooling_kalinin": {
+    "file": "File:Cooling towers and electrical towers Kalinin NPP - panoramio.jpg",
+    "licence": "CC BY 3.0",
+    "author": "Tatiana Bashinskaya",
+    "source": "https://commons.wikimedia.org/wiki/File%3ACooling_towers_and_electrical_towers_Kalinin_NPP_-_panoramio.jpg",
+    "size": [
+      2000,
+      1330
+    ]
+  },
+  "nyse_floor_1963": {
+    "file": "File:NY stock exchange traders floor LC-U9-10548-6.jpg",
+    "licence": "Public domain",
+    "author": "Thomas J. O'Halloran",
+    "source": "https://commons.wikimedia.org/wiki/File%3ANY_stock_exchange_traders_floor_LC-U9-10548-6.jpg",
+    "size": [
+      2000,
+      1324
+    ]
+  },
+  "nyse_floor_highsmith": {
+    "file": "File:No Known Restrictions Trading Floor, New York Stock Exchange (Highsmith LOC) (6718386525).jpg",
+    "licence": "Public domain",
+    "author": "Carol M. Highsmith",
+    "source": "https://commons.wikimedia.org/wiki/File%3ANo_Known_Restrictions_Trading_Floor%2C_New_York_Stock_Exchange_%28Highsmith_LOC%29_%286718386525%29.jpg",
+    "size": [
+      1632,
+      2048
+    ]
+  },
+  "nyse_facade_2015": {
+    "file": "File:New York Stock Exchange Facade 2015.jpg",
+    "licence": "CC BY 2.0",
+    "author": "Jeffrey Zeldman from Manhattan, USA",
+    "source": "https://commons.wikimedia.org/wiki/File%3ANew_York_Stock_Exchange_Facade_2015.jpg",
+    "size": [
+      2000,
+      3000
+    ]
+  },
+  "wall_st_7236": {
+    "file": "File:Wall Street and the New York Stock Exchange (7236994300).jpg",
+    "licence": "CC BY-SA 2.0",
+    "author": "Ken Lund from Reno, Nevada, USA",
+    "source": "https://commons.wikimedia.org/wiki/File%3AWall_Street_and_the_New_York_Stock_Exchange_%287236994300%29.jpg",
+    "size": [
+      2000,
+      1500
+    ]
+  },
+  "fiber_illum": {
+    "file": "File:Fiber optic illuminated.jpg",
+    "licence": "CC BY-SA 3.0",
+    "author": "Hustvedt",
+    "source": "https://commons.wikimedia.org/wiki/File%3AFiber_optic_illuminated.jpg",
+    "size": [
+      2000,
+      1253
+    ]
+  },
+  "fiber_install": {
+    "file": "File:202nd EIS \u201cCable Dawgs\u201d install fiber optic cable (9176586).jpg",
+    "licence": "Public domain",
+    "author": "U.S. Air Force photo by Senior Airman Grace Turpin",
+    "source": "https://commons.wikimedia.org/wiki/File%3A202nd_EIS_%E2%80%9CCable_Dawgs%E2%80%9D_install_fiber_optic_cable_%289176586%29.jpg",
+    "size": [
+      2000,
+      1330
+    ]
+  },
+  "fiber_queens": {
+    "file": "File:Layout and installation of fiber optic cable in a communication rack in Queens. (49281539746).jpg",
+    "licence": "CC BY 2.0",
+    "author": "MTA Capital Construction Mega Projects",
+    "source": "https://commons.wikimedia.org/wiki/File%3ALayout_and_installation_of_fiber_optic_cable_in_a_communication_rack_in_Queens._%2849281539746%29.jpg",
+    "size": [
+      2000,
+      1500
+    ]
+  },
+  "bell_labs_annex": {
+    "file": "File:Bell Labs annex building on Crawford Hill.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Jonathan Schilling",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABell_Labs_annex_building_on_Crawford_Hill.jpg",
+    "size": [
+      2000,
+      1500
+    ]
+  },
+  "amazon_plaza": {
+    "file": "File:Seattle - Amazon.com Campus Grand Plaza 01.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Joe Mabel",
+    "source": "https://commons.wikimedia.org/wiki/File%3ASeattle_-_Amazon.com_Campus_Grand_Plaza_01.jpg",
+    "size": [
+      2000,
+      1328
+    ]
+  },
+  "amazon_spheres": {
+    "file": "File:Amazon Spheres.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Buiobuione",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAmazon_Spheres.jpg",
+    "size": [
+      2000,
+      1333
+    ]
+  },
+  "msft_redmond_aerial": {
+    "file": "File:Microsoft Redmond Campus redevelopment aerial view, Sept. 2021.jpg",
+    "licence": "CC BY-SA 2.0",
+    "author": "Atomic Taco",
+    "source": "https://commons.wikimedia.org/wiki/File%3AMicrosoft_Redmond_Campus_redevelopment_aerial_view%2C_Sept._2021.jpg",
+    "size": [
+      2000,
+      1333
+    ]
+  },
+  "meta_hq": {
+    "file": "File:Meta Platforms Headquarters Menlo Park California.jpg",
+    "licence": "CC0",
+    "author": "LPS.1",
+    "source": "https://commons.wikimedia.org/wiki/File%3AMeta_Platforms_Headquarters_Menlo_Park_California.jpg",
+    "size": [
+      2000,
+      1333
+    ]
+  },
+  "cafe_1948": {
+    "file": "File:Harry's Cafe 1948 SLNSW FL9316669 (1).jpg",
+    "licence": "Public domain",
+    "author": "L. Bartholen",
+    "source": "https://commons.wikimedia.org/wiki/File%3AHarry%27s_Cafe_1948_SLNSW_FL9316669_%281%29.jpg",
+    "size": [
+      2000,
+      1483
+    ]
+  },
+  "dollar_100_1914": {
+    "file": "File:US-$100-FRN-1914-Fr-1074a.jpg",
+    "licence": "Public domain",
+    "author": "National Museum of American History",
+    "source": "https://commons.wikimedia.org/wiki/File%3AUS-%24100-FRN-1914-Fr-1074a.jpg",
+    "size": [
+      2000,
+      1716
+    ]
+  },
+  "dollar_100_1915": {
+    "file": "File:US-$100-FRBN-1915-PROOF (no Fr.).jpg",
+    "licence": "Public domain",
+    "author": "National Museum of American History",
+    "source": "https://commons.wikimedia.org/wiki/File%3AUS-%24100-FRBN-1915-PROOF_%28no_Fr.%29.jpg",
+    "size": [
+      2000,
+      1825
+    ]
+  },
+  "dollar_100_modern": {
+    "file": "File:Usdollar100front.jpg",
+    "licence": "Public domain",
+    "author": "",
+    "source": "https://commons.wikimedia.org/wiki/File%3AUsdollar100front.jpg",
+    "size": [
+      2000,
+      840
+    ]
+  },
+  "tower_crane": {
+    "file": "File:TowerCrane.jpg",
+    "licence": "CC BY-SA 2.0",
+    "author": "",
+    "source": "https://commons.wikimedia.org/wiki/File%3ATowerCrane.jpg",
+    "size": [
+      600,
+      800
+    ]
+  },
+  "wafer_12in": {
+    "file": "File:12-inch silicon wafer.jpg",
+    "licence": "CC BY-SA 3.0",
+    "author": "Peellden",
+    "source": "https://commons.wikimedia.org/wiki/File%3A12-inch_silicon_wafer.jpg",
+    "size": [
+      1280,
+      1280
+    ]
+  },
+  "rack_nersc": {
+    "file": "File:Rear of rack at NERSC data center - closeup.jpg",
+    "licence": "CC0",
+    "author": "Derrick Coetzee from Berkeley, CA, USA",
+    "source": "https://commons.wikimedia.org/wiki/File%3ARear_of_rack_at_NERSC_data_center_-_closeup.jpg",
+    "size": [
+      1280,
+      1926
+    ]
+  },
+  "cooling_altbach": {
+    "file": "File:Altbach Power Plant Cooling Tower.JPG",
+    "licence": "Public domain",
+    "author": "Zonk43",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAltbach_Power_Plant_Cooling_Tower.JPG",
+    "size": [
+      1280,
+      960
+    ]
+  },
+  "substation_portal": {
+    "file": "File:Abspannportal.jpg",
+    "licence": "CC BY-SA 3.0",
+    "author": "MdE",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAbspannportal.jpg",
+    "size": [
+      1280,
+      960
+    ]
+  },
+  "wall_st_nyse": {
+    "file": "File:Wall Street - New York Stock Exchange.jpg",
+    "licence": "CC BY-SA 3.0",
+    "author": "Carlos Delgado",
+    "source": "https://commons.wikimedia.org/wiki/File%3AWall_Street_-_New_York_Stock_Exchange.jpg",
+    "size": [
+      1280,
+      960
+    ]
+  },
+  "bell_labs_holmdel": {
+    "file": "File:Bell Labs Holmdel.jpg",
+    "licence": "CC BY-SA 2.0",
+    "author": "derivative work: MBisanz talk\nBell_Labs_Holmdel,_The_Oval2.png: *derivative work: MBisanz talk\nBell_Labs_Holmdel,_The_Ov",
+    "source": "https://commons.wikimedia.org/wiki/File%3ABell_Labs_Holmdel.jpg",
+    "size": [
+      1280,
+      851
+    ]
+  },
+  "ggb_bw": {
+    "file": "File:GGB LCCN2013630258 bw(C)2.jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Mliu92",
+    "source": "https://commons.wikimedia.org/wiki/File%3AGGB_LCCN2013630258_bw%28C%292.jpg",
+    "size": [
+      1280,
+      854
+    ]
+  },
+  "ggb_arch": {
+    "file": "File:Golden Gate Bridge architecture 10.jpg",
+    "licence": "CC BY 2.5",
+    "author": "Tewy",
+    "source": "https://commons.wikimedia.org/wiki/File%3AGolden_Gate_Bridge_architecture_10.jpg",
+    "size": [
+      1280,
+      1707
+    ]
+  },
+  "hoover_concrete": {
+    "file": "File:Concrete gun carriage used in placing 110 degree top-arch concrete in diversion tunnels - NARA - 293689.jpg",
+    "licence": "Public domain",
+    "author": "Unknown authorUnknown author or not provided",
+    "source": "https://commons.wikimedia.org/wiki/File%3AConcrete_gun_carriage_used_in_placing_110_degree_top-arch_concrete_in_diversion_tunnels_-_NARA_-_293689.jpg",
+    "size": [
+      1280,
+      1842
+    ]
+  },
+  "ohio_farm_aerial": {
+    "file": "File:AERIAL VIEW OF THE HALE FARM AND WESTERN RESERVE VILLAGE NEAR BATH AND AKRON, OHIO. OPERATED BY THE WESTERN RESERVE... - NARA - 558063.jpg",
+    "licence": "Public domain",
+    "author": "Frank John Aleksandrowicz",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAERIAL_VIEW_OF_THE_HALE_FARM_AND_WESTERN_RESERVE_VILLAGE_NEAR_BATH_AND_AKRON%2C_OHIO._OPERATED_BY_THE_WESTERN_RESERVE..._-_NARA_-_558063.jpg",
+    "size": [
+      1280,
+      867
+    ]
+  },
+  "ohio_sawmill": {
+    "file": "File:SAWMILL AT THE HALE FARM AND WESTERN RESERVE VILLAGE NEAR AKRON, OHIO. OPERATED ON FARM PROPERTY, IT IS USED FOR... - NARA - 557945.jpg",
+    "licence": "Public domain",
+    "author": "Frank John Aleksandrowicz",
+    "source": "https://commons.wikimedia.org/wiki/File%3ASAWMILL_AT_THE_HALE_FARM_AND_WESTERN_RESERVE_VILLAGE_NEAR_AKRON%2C_OHIO._OPERATED_ON_FARM_PROPERTY%2C_IT_IS_USED_FOR..._-_NARA_-_557945.jpg",
+    "size": [
+      1280,
+      873
+    ]
+  },
+  "wall_st_strand": {
+    "file": "Wall Street by Paul Strand, 1915.jpg",
+    "licence": "Public domain",
+    "author": "Paul Strand",
+    "source": "https://commons.wikimedia.org/wiki/File:Wall_Street_by_Paul_Strand,_1915.jpg",
+    "size": [
+      2000,
+      1574
+    ]
+  },
+  "nyc_1880_wall": {
+    "file": "Amerikanischer Photograph um 1880 - Wall Street (Zeno Fotografie).jpg",
+    "licence": "Public domain",
+    "author": "Amerikanischer Photograph um 1880",
+    "source": "https://commons.wikimedia.org/wiki/File:Amerikanischer_Photograph_um_1880_-_Wall_Street_(Zeno_Fotografie).jpg",
+    "size": [
+      2000,
+      2470
+    ]
+  },
+  "nyc_1882_wall_view": {
+    "file": "Amerikanischer Photograph um 1882 - Die Wall Street von der William Street (Zeno Fotografie).jpg",
+    "licence": "Public domain",
+    "author": "Amerikanischer Photograph um 1882",
+    "source": "https://commons.wikimedia.org/wiki/File:Amerikanischer_Photograph_um_1882_-_Die_Wall_Street_von_der_William_Street_(Zeno_Fotografie).jpg",
+    "size": [
+      2000,
+      1511
+    ]
+  },
+  "nyc_1884_broadway": {
+    "file": "Amerikanischer Photograph um 1884 - Fifth Avenue und Broadway an der 23rd Street (Zeno Fotografie).jpg",
+    "licence": "Public domain",
+    "author": "Amerikanischer Photograph um 1884",
+    "source": "https://commons.wikimedia.org/wiki/File:Amerikanischer_Photograph_um_1884_-_Fifth_Avenue_und_Broadway_an_der_23rd_Street_(Zeno_Fotografie).jpg",
+    "size": [
+      2000,
+      1545
+    ]
+  },
+  "grid_towers": {
+    "file": "High voltage transmission towers and lines.jpg",
+    "licence": "CC BY 2.0",
+    "author": "Stefan Andrej Shambora (St_A_Sh)",
+    "source": "https://commons.wikimedia.org/wiki/File:High_voltage_transmission_towers_and_lines.jpg",
+    "size": [
+      1600,
+      1200
+    ]
+  },
+  "grid_tower_auburn": {
+    "file": "High voltage transmission tower and lines. Auburn WA.jpg",
+    "licence": "CC0",
+    "author": "Ron Clausen",
+    "source": "https://commons.wikimedia.org/wiki/File:High_voltage_transmission_tower_and_lines._Auburn_WA.jpg",
+    "size": [
+      1572,
+      1204
+    ]
+  },
+  "pittsburgh_furnace_1880": {
+    "file": "Isabella Furnace 1880.jpg",
+    "licence": "Public domain",
+    "author": "Unknown author",
+    "source": "https://commons.wikimedia.org/wiki/File:Isabella_Furnace_1880.jpg",
+    "size": [
+      1524,
+      1228
+    ]
+  },
+  "steel_wire_1890": {
+    "file": "1890 - American Steel and Wire Company.jpg",
+    "licence": "Public domain",
+    "author": "Undetermined photographers",
+    "source": "https://commons.wikimedia.org/wiki/File:1890_-_American_Steel_and_Wire_Company.jpg",
+    "size": [
+      1587,
+      850
+    ]
+  },
+  "steam_boiler_1880": {
+    "file": "Pine grove nev steam boiler 1880.jpg",
+    "licence": "Public domain",
+    "author": "Unknown photographer",
+    "source": "https://commons.wikimedia.org/wiki/File:Pine_grove_nev_steam_boiler_1880.jpg",
+    "size": [
+      1200,
+      1032
+    ]
+  },
+  "niagara_generators": {
+    "file": "Westinghouse Generators at Niagara Falls.jpg",
+    "licence": "Public domain",
+    "author": "Works of the Westinghouse Electric &amp; Manufacturing Company",
+    "source": "https://commons.wikimedia.org/wiki/File:Westinghouse_Generators_at_Niagara_Falls.jpg",
+    "size": [
+      804,
+      538
+    ]
+  },
+  "niagara_transformers": {
+    "file": "Transformers at Niagara Falls.jpg",
+    "licence": "Public domain",
+    "author": "Works of the Westinghouse Electric &amp; Manufacturing Company",
+    "source": "https://commons.wikimedia.org/wiki/File:Transformers_at_Niagara_Falls.jpg",
+    "size": [
+      911,
+      603
+    ]
+  },
+  "niagara_adams_ext2": {
+    "file": "Edward D. Adams Station Power Plant 120720pv.jpg",
+    "licence": "Public domain",
+    "author": "Jack Boucher",
+    "source": "https://commons.wikimedia.org/wiki/File:Edward_D._Adams_Station_Power_Plant_120720pv.jpg",
+    "size": [
+      1024,
+      743
+    ]
+  },
+  "ge_aerial_1896": {
+    "file": "General Electric Shops, Schenectady, NY, aerial view, 1896.jpg",
+    "licence": "Public domain",
+    "author": "Horace L.Arnold",
+    "source": "https://commons.wikimedia.org/wiki/File:General_Electric_Shops,_Schenectady,_NY,_aerial_view,_1896.jpg",
+    "size": [
+      2000,
+      1303
+    ]
+  },
+  "fair_elec_int_30": {
+    "file": "Interior Of Electricity Building \u2014 Official Views Of The World's Columbian Exposition \u2014 30.jpg",
+    "licence": "Public domain",
+    "author": "C. D. Arnold (1844-1927); H. D. Higinbotham",
+    "source": "https://commons.wikimedia.org/wiki/File:Interior_Of_Electricity_Building_%E2%80%94_Official_Views_Of_The_World%27s_Columbian_Exposition_%E2%80%94_30.jpg",
+    "size": [
+      2000,
+      1561
+    ]
+  },
+  "fair_dedicatory1": {
+    "file": "Dedicatory and opening ceremonies of the World's Columbian exposition - historical and descriptive (1893) (14586199140).jpg",
+    "licence": "No restrictions",
+    "author": "Internet Archive Book Images",
+    "source": "https://commons.wikimedia.org/wiki/File:Dedicatory_and_opening_ceremonies_of_the_World%27s_Columbian_exposition_-_historical_and_descriptive_(1893)_(14586199140).jpg",
+    "size": [
+      2000,
+      1387
+    ]
+  },
+  "buffalo_ellicott": {
+    "file": "Ellicott Square Building (from Pauls' Dictionary of Buffalo, Niagara Falls, Tonawanda and Vicinity).jpg",
+    "licence": "No restrictions",
+    "author": "Internet Archive Book Images",
+    "source": "https://commons.wikimedia.org/wiki/File:Ellicott_Square_Building_(from_Pauls%27_Dictionary_of_Buffalo,_Niagara_Falls,_Tonawanda_and_Vicinity).jpg",
+    "size": [
+      2000,
+      1213
+    ]
+  },
+  "modern_solar": {
+    "file": "Solar panels-6.jpg",
+    "licence": "CC0",
+    "author": "Wikideas1",
+    "source": "https://commons.wikimedia.org/wiki/File:Solar_panels-6.jpg",
+    "size": [
+      2000,
+      1500
+    ]
+  },
+  "modern_ev": {
+    "file": "Public domain image - CHAdeMO fast charger plugged into electric car.JPG",
+    "licence": "CC0",
+    "author": "Kiwiev",
+    "source": "https://commons.wikimedia.org/wiki/File:Public_domain_image_-_CHAdeMO_fast_charger_plugged_into_electric_car.JPG",
+    "size": [
+      2000,
+      1331
+    ]
+  },
+  "ev_station": {
+    "file": "Electric car charging station.jpg",
+    "licence": "CC0",
+    "author": "Fortunate4now",
+    "source": "https://commons.wikimedia.org/wiki/File:Electric_car_charging_station.jpg",
+    "size": [
+      2000,
+      1098
+    ]
+  },
+  "menlo_park_lab": {
+    "file": "Edison's Menlo Park Lab.jpg",
+    "licence": "CC0",
+    "author": "Credit Line: Public domain, courtesy AIP Emilio Segr\u00e8 Visual Archives, Physics T",
+    "source": "https://commons.wikimedia.org/wiki/File:Edison%27s_Menlo_Park_Lab.jpg",
+    "size": [
+      2000,
+      1320
+    ]
+  }
+}

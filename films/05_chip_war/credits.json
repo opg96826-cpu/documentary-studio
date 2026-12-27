@@ -1,0 +1,572 @@
+{
+ "intel_386_closeup": {
+  "file": "386 CPU Close-up.jpg",
+  "licence": "CC0",
+  "author": "Pascal",
+  "source": "https://commons.wikimedia.org/wiki/File:386_CPU_Close-up.jpg",
+  "size": [
+   1280,
+   853
+  ]
+ },
+ "lisa_su_full": {
+  "file": "AMD CEO Lisa Su 20130415.jpg",
+  "licence": "CC BY-SA 2.0",
+  "author": "AMD Global",
+  "source": "https://commons.wikimedia.org/wiki/File:AMD_CEO_Lisa_Su_20130415.jpg",
+  "size": [
+   1280,
+   1792
+  ]
+ },
+ "lisa_su_crop": {
+  "file": "AMD CEO Lisa Su 20130415 cropped.jpg",
+  "licence": "CC BY-SA 2.0",
+  "author": "AMD Global",
+  "source": "https://commons.wikimedia.org/wiki/File:AMD_CEO_Lisa_Su_20130415_cropped.jpg",
+  "size": [
+   665,
+   782
+  ]
+ },
+ "intel_founders_1978": {
+  "file": "Andy Grove Robert Noyce Gordon Moore 1978 edit.jpg",
+  "licence": "CC BY-SA 2.0",
+  "author": "Intel Free Press",
+  "source": "https://commons.wikimedia.org/wiki/File:Andy_Grove_Robert_Noyce_Gordon_Moore_1978_edit.jpg",
+  "size": [
+   990,
+   1288
+  ]
+ },
+ "transistor_inventors_1948": {
+  "file": "Bardeen Shockley Brattain 1948.JPG",
+  "licence": "Public domain",
+  "author": "AT&amp;T; photographer: Jack St. (last part of name not stamped well enough to r",
+  "source": "https://commons.wikimedia.org/wiki/File:Bardeen_Shockley_Brattain_1948.JPG",
+  "size": [
+   1280,
+   1020
+  ]
+ },
+ "andy_grove_2003": {
+  "file": "Former Intel CEO Andy Grove in 2003.jpg",
+  "licence": "CC BY-SA 2.0",
+  "author": "Intel Free Press",
+  "source": "https://commons.wikimedia.org/wiki/File:Former_Intel_CEO_Andy_Grove_in_2003.jpg",
+  "size": [
+   1024,
+   768
+  ]
+ },
+ "gordon_moore_cubicle": {
+  "file": "Former Intel CEO Gordon Moore in his cubicle.jpg",
+  "licence": "CC BY-SA 2.0",
+  "author": "Intel Free Press",
+  "source": "https://commons.wikimedia.org/wiki/File:Former_Intel_CEO_Gordon_Moore_in_his_cubicle.jpg",
+  "size": [
+   1024,
+   768
+  ]
+ },
+ "gordon_moore_penang": {
+  "file": "Gordon Moore Penang Groundbreaking.jpg",
+  "licence": "CC BY-SA 2.0",
+  "author": "Intel Free Press",
+  "source": "https://commons.wikimedia.org/wiki/File:Gordon_Moore_Penang_Groundbreaking.jpg",
+  "size": [
+   1280,
+   918
+  ]
+ },
+ "intel_8088": {
+  "file": "I8088.jpg",
+  "licence": "CC BY-SA 3.0",
+  "author": "",
+  "source": "https://commons.wikimedia.org/wiki/File:I8088.jpg",
+  "size": [
+   1020,
+   346
+  ]
+ },
+ "intel_386_pins": {
+  "file": "Intel 386-486 pins.JPG",
+  "licence": "CC BY-SA 3.0",
+  "author": "Original uploaded by Ashlyak.",
+  "source": "https://commons.wikimedia.org/wiki/File:Intel_386-486_pins.JPG",
+  "size": [
+   1280,
+   1552
+  ]
+ },
+ "intel_4004_layout": {
+  "file": "Intel 4004 Chip Layout (29983532570).jpg",
+  "licence": "CC0",
+  "author": "Wolfgang Stief from Tittmoning, Germany",
+  "source": "https://commons.wikimedia.org/wiki/File:Intel_4004_Chip_Layout_(29983532570).jpg",
+  "size": [
+   1280,
+   853
+  ]
+ },
+ "intel_4004_ad": {
+  "file": "Intel 4004 ad.jpg",
+  "licence": "Public domain",
+  "author": "Intel",
+  "source": "https://commons.wikimedia.org/wiki/File:Intel_4004_ad.jpg",
+  "size": [
+   1280,
+   830
+  ]
+ },
+ "intel_4004_board": {
+  "file": "Intel 4004 on Busicom calculator circuit board.jpg",
+  "licence": "CC BY-SA 4.0",
+  "author": "MaltaGC",
+  "source": "https://commons.wikimedia.org/wiki/File:Intel_4004_on_Busicom_calculator_circuit_board.jpg",
+  "size": [
+   1280,
+   1111
+  ]
+ },
+ "intel_4004_open": {
+  "file": "Intel 4004 open.jpg",
+  "licence": "CC BY 4.0",
+  "author": "the Science Museum",
+  "source": "https://commons.wikimedia.org/wiki/File:Intel_4004_open.jpg",
+  "size": [
+   827,
+   333
+  ]
+ },
+ "intel_486_dx": {
+  "file": "Intel 486 DX - 33.jpg",
+  "licence": "CC0",
+  "author": "Capitalistcakes",
+  "source": "https://commons.wikimedia.org/wiki/File:Intel_486_DX_-_33.jpg",
+  "size": [
+   1280,
+   894
+  ]
+ },
+ "intel_386_die": {
+  "file": "Intel 80386 DX die.JPG",
+  "licence": "CC BY 3.0",
+  "author": "Pauli Rautakorpi",
+  "source": "https://commons.wikimedia.org/wiki/File:Intel_80386_DX_die.JPG",
+  "size": [
+   1280,
+   1201
+  ]
+ },
+ "intel_ceos_group": {
+  "file": "Intel CEOs Gordon Moore Craig Barrett Andy Grove Paul Otellini (8575080529).jpg",
+  "licence": "CC BY-SA 2.0",
+  "author": "Intel Free Press",
+  "source": "https://commons.wikimedia.org/wiki/File:Intel_CEOs_Gordon_Moore_Craig_Barrett_Andy_Grove_Paul_Otellini_(8575080529).jpg",
+  "size": [
+   1024,
+   768
+  ]
+ },
+ "noyce_moore_1970": {
+  "file": "Intel CEOs Gordon Moore and Robert Noyce in 1970.jpg",
+  "licence": "CC BY-SA 2.0",
+  "author": "Intel Free Press",
+  "source": "https://commons.wikimedia.org/wiki/File:Intel_CEOs_Gordon_Moore_and_Robert_Noyce_in_1970.jpg",
+  "size": [
+   1024,
+   1029
+  ]
+ },
+ "intel_486_museum": {
+  "file": "Intel i486 in Intel Museum.jpg",
+  "licence": "CC BY-SA 4.0",
+  "author": "David290",
+  "source": "https://commons.wikimedia.org/wiki/File:Intel_i486_in_Intel_Museum.jpg",
+  "size": [
+   1280,
+   960
+  ]
+ },
+ "jensen_huang_sc18": {
+  "file": "JensenHuangSC18.jpg",
+  "licence": "CC0",
+  "author": "Raysonho @ Open Grid Scheduler / Scalable Grid Engine",
+  "source": "https://commons.wikimedia.org/wiki/File:JensenHuangSC18.jpg",
+  "size": [
+   1280,
+   848
+  ]
+ },
+ "jensen_huang_computex": {
+  "file": "Jensen Huang at Computex Taipei 20160531a.jpg",
+  "licence": "CC BY 2.0",
+  "author": "NVIDIA Taiwan",
+  "source": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_at_Computex_Taipei_20160531a.jpg",
+  "size": [
+   1280,
+   854
+  ]
+ },
+ "intel_pentium_front": {
+  "file": "Pentium Front.jpg",
+  "licence": "CC BY 3.0",
+  "author": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Pentium_Front.jpg",
+  "size": [
+   1280,
+   1266
+  ]
+ },
+ "shockley_1956": {
+  "file": "Shockley.jpg",
+  "licence": "Public domain",
+  "author": "Nobel foundation",
+  "source": "https://commons.wikimedia.org/wiki/File:Shockley.jpg",
+  "size": [
+   1280,
+   1576
+  ]
+ },
+ "shockley_lab_marker": {
+  "file": "Shockley Semiconductor Laboratory.jpg",
+  "licence": "CC BY-SA 4.0",
+  "author": "Baltakatei",
+  "source": "https://commons.wikimedia.org/wiki/File:Shockley_Semiconductor_Laboratory.jpg",
+  "size": [
+   1280,
+   960
+  ]
+ },
+ "shockley_lecture_1959": {
+  "file": "William Shockley 1959 lecture (wh478sd1288).jpg",
+  "licence": "CC BY 3.0",
+  "author": "William Shockley",
+  "source": "https://commons.wikimedia.org/wiki/File:William_Shockley_1959_lecture_(wh478sd1288).jpg",
+  "size": [
+   1280,
+   1065
+  ]
+ },
+ "amd_hq_santaclara": {
+  "file": "2485 Augustine Drive headquarters in Santa Clara, California.jpg",
+  "licence": "CC BY-SA 4.0",
+  "author": "Coolcaesar",
+  "source": "https://commons.wikimedia.org/wiki/File:2485_Augustine_Drive_headquarters_in_Santa_Clara,_California.jpg",
+  "size": [
+   1280,
+   946
+  ]
+ },
+ "wafer_486": {
+  "file": "486 Wafer.jpg",
+  "licence": "CC BY 2.0",
+  "author": "Bill Smith",
+  "source": "https://commons.wikimedia.org/wiki/File:486_Wafer.jpg",
+  "size": [
+   1280,
+   1271
+  ]
+ },
+ "intel_core_wafer": {
+  "file": "4th Generation Intel® Core™ Processor Wafer Black.jpg",
+  "licence": "CC BY-SA 2.0",
+  "author": "Intel in Deutschland",
+  "source": "https://commons.wikimedia.org/wiki/File:4th_Generation_Intel%C2%AE_Core%E2%84%A2_Processor_Wafer_Black.jpg",
+  "size": [
+   1280,
+   850
+  ]
+ },
+ "amd_opteron_top": {
+  "file": "AMD Opteron 6282 SE (OS6282YETGGGU)-top.jpg",
+  "licence": "CC BY-SA 2.0",
+  "author": "htomari",
+  "source": "https://commons.wikimedia.org/wiki/File:AMD_Opteron_6282_SE_(OS6282YETGGGU)-top.jpg",
+  "size": [
+   1280,
+   959
+  ]
+ },
+ "amd_ryzen_5800x": {
+  "file": "AMD Ryzen 7 5800X 19339.jpg",
+  "licence": "CC BY-SA 3.0",
+  "author": "Michael Wolf (Webseite)",
+  "source": "https://commons.wikimedia.org/wiki/File:AMD_Ryzen_7_5800X_19339.jpg",
+  "size": [
+   1280,
+   1242
+  ]
+ },
+ "wafer_processing": {
+  "file": "A semiconductor wafer being removed from processing equipment.jpg",
+  "licence": "CC BY 4.0",
+  "author": "YouTube — Purdue Engineering",
+  "source": "https://commons.wikimedia.org/wiki/File:A_semiconductor_wafer_being_removed_from_processing_equipment.jpg",
+  "size": [
+   1280,
+   692
+  ]
+ },
+ "amd_am386dx": {
+  "file": "Am386DX-40.jpg",
+  "licence": "GPL",
+  "author": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Am386DX-40.jpg",
+  "size": [
+   1182,
+   957
+  ]
+ },
+ "amd_386": {
+  "file": "Amd 386 processor.jpg",
+  "licence": "CC BY-SA 4.0",
+  "author": "Cosmic73",
+  "source": "https://commons.wikimedia.org/wiki/File:Amd_386_processor.jpg",
+  "size": [
+   1280,
+   854
+  ]
+ },
+ "amd_epyc_bottom": {
+  "file": "Amd epyc 7302 bottom side IMGP3344 smial wp.jpg",
+  "licence": "FAL",
+  "author": "Smial (talk)",
+  "source": "https://commons.wikimedia.org/wiki/File:Amd_epyc_7302_bottom_side_IMGP3344_smial_wp.jpg",
+  "size": [
+   1280,
+   1006
+  ]
+ },
+ "amd_hq_sunnyvale": {
+  "file": "Amdheadquarters.jpg",
+  "licence": "CC BY-SA 3.0",
+  "author": "en:User:Coolcaesar",
+  "source": "https://commons.wikimedia.org/wiki/File:Amdheadquarters.jpg",
+  "size": [
+   1280,
+   739
+  ]
+ },
+ "eu_berlaymont_2": {
+  "file": "Belgique - Bruxelles - Schuman - Berlaymont - 01.jpg",
+  "licence": "CC BY-SA 4.0",
+  "author": "EmDee",
+  "source": "https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg",
+  "size": [
+   1280,
+   715
+  ]
+ },
+ "eu_berlaymont_1": {
+  "file": "Berlaymont building european commission.jpg",
+  "licence": "CC BY-SA 2.5",
+  "author": "Nuno Nogueira",
+  "source": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_european_commission.jpg",
+  "size": [
+   1280,
+   601
+  ]
+ },
+ "amd_athlon_xp": {
+  "file": "CPU AMD Athlon 1800 XP.jpg",
+  "licence": "CC BY-SA 3.0",
+  "author": "MOS6502",
+  "source": "https://commons.wikimedia.org/wiki/File:CPU_AMD_Athlon_1800_XP.jpg",
+  "size": [
+   1024,
+   768
+  ]
+ },
+ "intel_fabs_12_32": {
+  "file": "Intel Fab 12, Fab 22, Fab 32.jpg",
+  "licence": "CC BY-SA 2.0",
+  "author": "neepster",
+  "source": "https://commons.wikimedia.org/wiki/File:Intel_Fab_12,_Fab_22,_Fab_32.jpg",
+  "size": [
+   1280,
+   960
+  ]
+ },
+ "intel_hq_sc": {
+  "file": "Intel HQ.jpg",
+  "licence": "CC BY-SA 4.0",
+  "author": "Sixflashphoto",
+  "source": "https://commons.wikimedia.org/wiki/File:Intel_HQ.jpg",
+  "size": [
+   1280,
+   915
+  ]
+ },
+ "intel_hq_2023": {
+  "file": "Intel Headquarters in 2023.jpg",
+  "licence": "CC BY-SA 4.0",
+  "author": "Coolcaesar",
+  "source": "https://commons.wikimedia.org/wiki/File:Intel_Headquarters_in_2023.jpg",
+  "size": [
+   1280,
+   855
+  ]
+ },
+ "intel_itanium2": {
+  "file": "Intel Itanium 2 (Madison).jpg",
+  "licence": "Public domain",
+  "author": "Martijn Boer",
+  "source": "https://commons.wikimedia.org/wiki/File:Intel_Itanium_2_(Madison).jpg",
+  "size": [
+   1280,
+   853
+  ]
+ },
+ "intel_pentium4": {
+  "file": "Intel Pentium 4.jpg",
+  "licence": "CC BY-SA 4.0",
+  "author": "BrandonXLF",
+  "source": "https://commons.wikimedia.org/wiki/File:Intel_Pentium_4.jpg",
+  "size": [
+   1280,
+   1147
+  ]
+ },
+ "intel_pentium_back": {
+  "file": "Intel Pentium Processor (backside) with heat sink.jpg",
+  "licence": "CC BY-SA 3.0",
+  "author": "Krzysztof Burghardt",
+  "source": "https://commons.wikimedia.org/wiki/File:Intel_Pentium_Processor_(backside)_with_heat_sink.jpg",
+  "size": [
+   1280,
+   1295
+  ]
+ },
+ "nvidia_gpu_card": {
+  "file": "NVIDIA GPU.jpg",
+  "licence": "CC BY 2.0",
+  "author": "Mickael Courtiade",
+  "source": "https://commons.wikimedia.org/wiki/File:NVIDIA_GPU.jpg",
+  "size": [
+   1280,
+   853
+  ]
+ },
+ "obama_intel_fab42": {
+  "file": "U.S. President Obama Speaks at Intel's Fab 42.jpg",
+  "licence": "CC BY-SA 2.0",
+  "author": "Nick Knupffer",
+  "source": "https://commons.wikimedia.org/wiki/File:U.S._President_Obama_Speaks_at_Intel%27s_Fab_42.jpg",
+  "size": [
+   1280,
+   1924
+  ]
+ },
+ "xilinx_sign": {
+  "file": "Xilinx Headquarters Sign - San Jose - California.jpg",
+  "licence": "CC BY 2.0",
+  "author": "Will Buckner",
+  "source": "https://commons.wikimedia.org/wiki/File:Xilinx_Headquarters_Sign_-_San_Jose_-_California.jpg",
+  "size": [
+   1280,
+   960
+  ]
+ },
+ "tsmc_fab12b": {
+  "file": "File:Building of Taiwan Semiconductor Manufacturing Fab 12B at night.jpg",
+  "licence": "CC BY 2.0",
+  "author": "曾 成訓",
+  "source": "https://commons.wikimedia.org/wiki/File%3ABuilding_of_Taiwan_Semiconductor_Manufacturing_Fab_12B_at_night.jpg",
+  "size": [
+   1280,
+   854
+  ]
+ },
+ "tsmc_fab21": {
+  "file": "File:231105-1 TSMC Fab 21 construction.jpg",
+  "licence": "CC BY-SA 4.0",
+  "author": "Hunter Trick (TrickHunter)",
+  "source": "https://commons.wikimedia.org/wiki/File%3A231105-1_TSMC_Fab_21_construction.jpg",
+  "size": [
+   1280,
+   960
+  ]
+ },
+ "tsmc_rd": {
+  "file": "File:TSMC Global R＆D Center at night.jpg",
+  "licence": "CC BY 2.0",
+  "author": "曾 成訓",
+  "source": "https://commons.wikimedia.org/wiki/File%3ATSMC_Global_R%EF%BC%86D_Center_at_night.jpg",
+  "size": [
+   1280,
+   854
+  ]
+ },
+ "wafer_12in": {
+  "file": "File:12-inch silicon wafer.jpg",
+  "licence": "CC BY-SA 3.0",
+  "author": "Peellden",
+  "source": "https://commons.wikimedia.org/wiki/File%3A12-inch_silicon_wafer.jpg",
+  "size": [
+   1280,
+   1280
+  ]
+ },
+ "wafer_color": {
+  "file": "File:Silicon Wafer 20190210.jpg",
+  "licence": "CC BY-SA 2.0",
+  "author": "Enrique Jiménez",
+  "source": "https://commons.wikimedia.org/wiki/File%3ASilicon_Wafer_20190210.jpg",
+  "size": [
+   2000,
+   1331
+  ]
+ },
+ "nasa_cleanroom": {
+  "file": "File:Clean room.jpg",
+  "licence": "Public domain",
+  "author": "Uploaded by Duk 08:45, 16 Feb 2005 (UTC)",
+  "source": "https://commons.wikimedia.org/wiki/File%3AClean_room.jpg",
+  "size": [
+   1280,
+   992
+  ]
+ },
+ "nvidia_hq": {
+  "file": "File:NVIDIA Headquarters.jpg",
+  "licence": "CC BY-SA 4.0",
+  "author": "Coolcaesar",
+  "source": "https://commons.wikimedia.org/wiki/File%3ANVIDIA_Headquarters.jpg",
+  "size": [
+   2000,
+   1223
+  ]
+ },
+ "nvidia_chip": {
+  "file": "File:Nvidia maxwell-chip.jpg",
+  "licence": "CC BY-SA 4.0",
+  "author": "Kavish555in",
+  "source": "https://commons.wikimedia.org/wiki/File%3ANvidia_maxwell-chip.jpg",
+  "size": [
+   2000,
+   1346
+  ]
+ },
+ "dc_google_tony": {
+  "file": "File:Google Datacenter - The Dalles, Oregon (17832143871).jpg",
+  "licence": "CC BY 2.0",
+  "author": "Tony Webster from Minneapolis, Minnesota, United States",
+  "source": "https://commons.wikimedia.org/wiki/File%3AGoogle_Datacenter_-_The_Dalles%2C_Oregon_%2817832143871%29.jpg",
+  "size": [
+   2000,
+   1268
+  ]
+ },
+ "dc_us_infra": {
+  "file": "File:Data center infrastructure in the United States.jpg",
+  "licence": "Public domain",
+  "author": "DOE/National Renewable Energy Laboratory (NREL)",
+  "source": "https://commons.wikimedia.org/wiki/File%3AData_center_infrastructure_in_the_United_States.jpg",
+  "size": [
+   2000,
+   1294
+  ]
+ }
+}

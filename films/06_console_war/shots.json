@@ -1,0 +1,690 @@
+{
+  "title": "THE CONSOLE WAR",
+  "voiceover": "voiceover.mp3",
+  "duration": 608.0,
+  "stamp": [
+    "KYOTO",
+    "1889"
+  ],
+  "music": {
+    "epic_from": 438.78,
+    "silence": [
+      [
+        78.2,
+        78.9
+      ],
+      [
+        201.0,
+        201.72
+      ],
+      [
+        316.2,
+        316.92
+      ],
+      [
+        438.1,
+        438.78
+      ],
+      [
+        491.1,
+        491.84
+      ]
+    ]
+  },
+  "music_db": -16,
+  "shots": [
+    {
+      "type": "desk",
+      "start": 0.0,
+      "prints": [
+        "nintendo_1889",
+        "donkey_kong_arcade",
+        "nes_set",
+        "sega_genesis_ctrl",
+        "mortal_kombat_arcade",
+        "e3_2013"
+      ],
+      "target": "sega_hq_osaki",
+      "year": {
+        "text": "1991",
+        "at": 1.1
+      },
+      "sub": "Redwood City \u00b7 Kyoto",
+      "end": 7.5
+    },
+    {
+      "type": "living",
+      "start": 7.5,
+      "in": "cut",
+      "image": "sega_hq_osaki",
+      "label": "Sega \u2014 Challenger from Behind",
+      "label_at": 8.0,
+      "zoom": 1.08,
+      "pan": 28,
+      "dark": 0.06,
+      "end": 13.08
+    },
+    {
+      "type": "postcard",
+      "start": 13.08,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "nintendo_hq_kyoto",
+          "label": "Nintendo HQ, Kyoto"
+        },
+        {
+          "img": "tom_kalinske",
+          "label": "Tom Kalinske, Sega CEO"
+        }
+      ],
+      "lines": [
+        {
+          "text": "SPRING 1991",
+          "at": 13.7
+        },
+        {
+          "text": "Ex-Mattel toy veteran",
+          "at": 15.3
+        },
+        {
+          "text": "Sent to save Sega",
+          "at": 19.6
+        }
+      ],
+      "foot": "One executive tasked with cracking a 90% monopoly",
+      "end": 29.08
+    },
+    {
+      "type": "year",
+      "start": 29.08,
+      "in": "cut",
+      "image": "nintendo_office",
+      "year": {
+        "text": "90%",
+        "at": 35.9,
+        "side": "left",
+        "info": "Nintendo's US share"
+      },
+      "foot": "Parents trusted them. Retailers feared them.",
+      "end": 48.2
+    },
+    {
+      "type": "postcard",
+      "start": 48.2,
+      "in": "blurwash",
+      "layout": "hero_center",
+      "photos": [
+        {
+          "img": "sega_genesis_ctrl",
+          "label": "Sega Genesis 16-bit"
+        },
+        {
+          "img": "miyamoto_gdc07",
+          "label": "Shigeru Miyamoto"
+        }
+      ],
+      "lines": [
+        {
+          "text": "TOKYO SHOWDOWN",
+          "at": 48.8
+        },
+        {
+          "text": "Cut the price",
+          "at": 50.8
+        },
+        {
+          "text": "Pack in Sonic free",
+          "at": 53.0
+        }
+      ],
+      "foot": "Aggressive TV ads mocking Mario to his face",
+      "end": 63.74
+    },
+    {
+      "type": "living",
+      "start": 63.74,
+      "in": "cut",
+      "image": "kyoto_street",
+      "label": "Two Years That Broke the Monopoly",
+      "label_at": 64.3,
+      "zoom": 1.08,
+      "pan": -28,
+      "dark": 0.08,
+      "end": 78.9
+    },
+    {
+      "type": "title",
+      "start": 78.9,
+      "in": "bfly",
+      "title": "THE CONSOLE WAR",
+      "sub": "Nintendo vs. Sega",
+      "at": 79.1,
+      "sub_at": 80.6,
+      "end": 86.2
+    },
+    {
+      "type": "year",
+      "start": 86.2,
+      "in": "cut",
+      "image": "nintendo_1889",
+      "year": {
+        "text": "1889",
+        "at": 91.2,
+        "side": "right",
+        "info": "Kyoto card maker"
+      },
+      "foot": "Founded by Fusajiro Yamauchi",
+      "end": 95.76
+    },
+    {
+      "type": "plates",
+      "start": 95.76,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "nintendo_hanafuda",
+          "ring_at": 96.66
+        },
+        {
+          "img": "nintendo_plate",
+          "ring_at": 97.26
+        },
+        {
+          "img": "nintendo_former_hq",
+          "ring_at": 97.86
+        }
+      ],
+      "card": {
+        "head": "NINTENDO KOPPAI",
+        "at": 96.2,
+        "lines": [
+          "Hand-painted Hanafuda cards",
+          "Kyoto family craft workshop",
+          "1949: Hiroshi Yamauchi takes over"
+        ]
+      },
+      "end": 114.14
+    },
+    {
+      "type": "postcard",
+      "start": 114.14,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "donkey_kong_arcade",
+          "label": "Donkey Kong (1981)"
+        },
+        {
+          "img": "miyamoto_2015",
+          "label": "Shigeru Miyamoto"
+        }
+      ],
+      "lines": [
+        {
+          "text": "1981 ARCADE HIT",
+          "at": 114.6
+        },
+        {
+          "text": "Barrel-throwing ape",
+          "at": 123.5
+        },
+        {
+          "text": "Jumpman becomes Mario",
+          "at": 131.6
+        }
+      ],
+      "foot": "Nintendo's breakthrough into American arcades",
+      "end": 133.52
+    },
+    {
+      "type": "year",
+      "start": 133.52,
+      "in": "cut",
+      "image": "atari_et_dig",
+      "year": {
+        "text": "1983",
+        "at": 134.1,
+        "side": "left",
+        "info": "The video game crash"
+      },
+      "foot": "Alamogordo landfill dig \u2014 rushed cartridges",
+      "end": 139.02
+    },
+    {
+      "type": "plates",
+      "start": 139.02,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "atari_2600",
+          "ring_at": 139.92
+        },
+        {
+          "img": "atari_wood",
+          "ring_at": 140.52
+        },
+        {
+          "img": "gaming_consoles",
+          "ring_at": 141.12
+        }
+      ],
+      "card": {
+        "head": "A DEAD FAD",
+        "at": 139.4,
+        "lines": [
+          "Retailers lost billions",
+          "Shelves cleared nationwide",
+          "Consoles declared finished"
+        ]
+      },
+      "end": 150.98
+    },
+    {
+      "type": "postcard",
+      "start": 150.98,
+      "in": "blurwash",
+      "layout": "hero_left",
+      "photos": [
+        {
+          "img": "nintendo_rob",
+          "label": "R.O.B. toy robot"
+        },
+        {
+          "img": "nes_set",
+          "label": "Nintendo Ent. System"
+        }
+      ],
+      "lines": [
+        {
+          "text": "1985 COMEBACK",
+          "at": 153.4
+        },
+        {
+          "text": "Sold as a toy disguise",
+          "at": 156.4
+        },
+        {
+          "text": "Ironclad lockout chip",
+          "at": 170.0
+        }
+      ],
+      "foot": "Five games per year \u00b7 two-year exclusivity",
+      "end": 186.68
+    },
+    {
+      "type": "plates",
+      "start": 186.68,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "gameboy_orig",
+          "ring_at": 187.58
+        },
+        {
+          "img": "super_gameboy",
+          "ring_at": 188.18
+        },
+        {
+          "img": "kyoto_station",
+          "ring_at": 188.78
+        }
+      ],
+      "card": {
+        "head": "BY 1989",
+        "at": 187.1,
+        "lines": [
+          "90%+ American market share",
+          "Super Mario Bros. & Zelda",
+          "Game Boy sweeps the globe"
+        ]
+      },
+      "end": 201.72
+    },
+    {
+      "type": "title",
+      "start": 201.72,
+      "in": "bfly",
+      "title": "ENTER SEGA",
+      "sub": "The 16-Bit Rebellion",
+      "at": 201.9,
+      "sub_at": 203.4,
+      "end": 206.54
+    },
+    {
+      "type": "plates",
+      "start": 206.54,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "sega_master_set",
+          "ring_at": 207.44
+        },
+        {
+          "img": "mega_drive_ja",
+          "ring_at": 208.04
+        },
+        {
+          "img": "sega_hq_1",
+          "ring_at": 208.64
+        }
+      ],
+      "card": {
+        "head": "SERVICE GAMES",
+        "at": 207.0,
+        "lines": [
+          "Founded for postwar US bases",
+          "8-bit Master System stalls",
+          "1988-89: 16-bit Genesis leaps ahead"
+        ]
+      },
+      "end": 232.74
+    },
+    {
+      "type": "postcard",
+      "start": 232.74,
+      "in": "blurwash",
+      "layout": "hero_center",
+      "photos": [
+        {
+          "img": "yuji_naka",
+          "label": "Yuji Naka (Sonic)"
+        },
+        {
+          "img": "sega_hq_4",
+          "label": "Sega Tokyo tower"
+        }
+      ],
+      "lines": [
+        {
+          "text": "GENESIS PLAYBOOK",
+          "at": 236.2
+        },
+        {
+          "text": "Target older teens",
+          "at": 242.2
+        },
+        {
+          "text": "A mascot for speed",
+          "at": 247.4
+        }
+      ],
+      "foot": "Rabbit, armadillo, bulldog \u2014 then Sonic",
+      "end": 261.78
+    },
+    {
+      "type": "year",
+      "start": 261.78,
+      "in": "cut",
+      "image": "snes_console",
+      "year": {
+        "text": "1991",
+        "at": 289.2,
+        "side": "right",
+        "info": "Genesis vs. Super NES"
+      },
+      "foot": "$149 Genesis \u00b7 Sonic packed in free",
+      "end": 286.06
+    },
+    {
+      "type": "plates",
+      "start": 286.06,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "super_famicom",
+          "ring_at": 286.96
+        },
+        {
+          "img": "miyamoto_star",
+          "ring_at": 287.56
+        }
+      ],
+      "card": {
+        "head": "GENESIS DOES...",
+        "at": 286.5,
+        "lines": [
+          "Super Nintendo arrives 1991",
+          "Frame-by-frame mall wars",
+          "Nintendo kids vs. Sega kids"
+        ]
+      },
+      "end": 316.92
+    },
+    {
+      "type": "postcard",
+      "start": 316.92,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "mortal_kombat_arcade",
+          "label": "Mortal Kombat arcade"
+        },
+        {
+          "img": "joe_lieberman",
+          "label": "Sen. Joe Lieberman"
+        }
+      ],
+      "lines": [
+        {
+          "text": "MORTAL KOMBAT",
+          "at": 319.6
+        },
+        {
+          "text": "SNES: gray sweat only",
+          "at": 338.8
+        },
+        {
+          "text": "Genesis: ABACABB blood",
+          "at": 347.0
+        }
+      ],
+      "foot": "Sept 1993: Genesis outsells SNES nearly 3 to 1",
+      "end": 360.58
+    },
+    {
+      "type": "living",
+      "start": 360.58,
+      "in": "cut",
+      "image": "us_capitol",
+      "label": "December 1993 \u2014 U.S. Senate Hearings",
+      "label_at": 361.1,
+      "zoom": 1.09,
+      "pan": 26,
+      "dark": 0.07,
+      "end": 382.64
+    },
+    {
+      "type": "year",
+      "start": 382.64,
+      "in": "cut",
+      "image": "sega_cd_32x",
+      "year": {
+        "text": "1993",
+        "at": 392.0,
+        "side": "left",
+        "info": "Sega crests 50% share"
+      },
+      "foot": "ESRB born \u00b7 cracks open inside Sega",
+      "end": 415.04
+    },
+    {
+      "type": "plates",
+      "start": 415.04,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "sega_genesis_32x",
+          "ring_at": 415.94
+        },
+        {
+          "img": "sega_saturn",
+          "ring_at": 416.54
+        }
+      ],
+      "card": {
+        "head": "HARDWARE CHAOS",
+        "at": 415.5,
+        "lines": [
+          "Tokyo vs. America civil war",
+          "Sega CD & 32X mushroom",
+          "Developers burn out"
+        ]
+      },
+      "end": 438.78
+    },
+    {
+      "type": "title",
+      "start": 438.78,
+      "in": "bfly",
+      "title": "MAY 1995",
+      "sub": "The First E3 Show",
+      "at": 439.0,
+      "sub_at": 440.4,
+      "end": 443.4
+    },
+    {
+      "type": "living",
+      "start": 443.4,
+      "in": "cut",
+      "image": "e3_2013",
+      "label": "Sega Drops Saturn Early: $399",
+      "label_at": 444.0,
+      "zoom": 1.1,
+      "pan": -28,
+      "dark": 0.08,
+      "end": 457.58
+    },
+    {
+      "type": "postcard",
+      "start": 457.58,
+      "in": "blurwash",
+      "layout": "hero_center",
+      "photos": [
+        {
+          "img": "psone_set",
+          "label": "Sony PlayStation"
+        },
+        {
+          "img": "dreamcast_saturn",
+          "label": "Saturn & Dreamcast"
+        }
+      ],
+      "lines": [
+        {
+          "text": "RETAILER REVOLT",
+          "at": 458.0
+        },
+        {
+          "text": "KB Toys cut out",
+          "at": 459.4
+        },
+        {
+          "text": "Sony: '$299' mic drop",
+          "at": 487.8
+        }
+      ],
+      "foot": "Dumped by Nintendo, Sony conquers gaming",
+      "end": 491.84
+    },
+    {
+      "type": "living",
+      "start": 491.84,
+      "in": "grid",
+      "image": "nintendo_ps_e3",
+      "label": "The Industry Shifts Overnight",
+      "label_at": 492.4,
+      "zoom": 1.09,
+      "pan": 26,
+      "dark": 0.07,
+      "end": 500.4
+    },
+    {
+      "type": "plates",
+      "start": 500.4,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "n64_controller",
+          "ring_at": 501.3
+        },
+        {
+          "img": "sega_dreamcast",
+          "ring_at": 501.9
+        }
+      ],
+      "card": {
+        "head": "NEXT GENERATION",
+        "at": 500.8,
+        "lines": [
+          "1996: Nintendo 64 & Mario 64",
+          "Pokemon lightning bolt",
+          "1999: Dreamcast last stand"
+        ]
+      },
+      "end": 525.84
+    },
+    {
+      "type": "year",
+      "start": 525.84,
+      "in": "cut",
+      "image": "ps2_fat",
+      "year": {
+        "text": "2001",
+        "at": 537.0,
+        "side": "right",
+        "info": "Sega exits consoles"
+      },
+      "foot": "Overwhelmed by PlayStation 2 wave",
+      "end": 544.2
+    },
+    {
+      "type": "living",
+      "start": 544.2,
+      "in": "cut",
+      "image": "sega_dreamcast_blk",
+      "label": "Sonic Appears on Nintendo Consoles",
+      "label_at": 544.8,
+      "zoom": 1.08,
+      "pan": -24,
+      "dark": 0.06,
+      "end": 555.94
+    },
+    {
+      "type": "plates",
+      "start": 555.94,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "wii_console",
+          "ring_at": 556.84
+        },
+        {
+          "img": "switch_docked",
+          "ring_at": 557.44
+        }
+      ],
+      "card": {
+        "head": "THE VERDICT",
+        "at": 556.4,
+        "lines": [
+          "Nintendo: trust & characters",
+          "Sega: speed & fearless grit",
+          "$200B global industry built"
+        ]
+      },
+      "end": 595.68
+    },
+    {
+      "type": "endcard",
+      "start": 595.68,
+      "in": "tvoff",
+      "title": "THE CONSOLE WAR",
+      "sub": "Nintendo vs. Sega \u00b7 Kyoto, Tokyo & Redwood City",
+      "end": 608.0
+    }
+  ]
+}

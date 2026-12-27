@@ -1,0 +1,149 @@
+In October of 2014, a dying semiconductor company handed the keys to a quiet engineer with an MIT doctorate and a reputation for fixing impossible problems.
+
+Her name was Lisa Su.
+
+The company was AMD — Advanced Micro Devices. By every measure on Wall Street, it was finished. Its stock hovered near two dollars a share. Its debt was crushing. Its flagship chips ran hot, fell behind, and lost billions of dollars. Inside data centers, its market share had collapsed to nearly zero.
+
+Standing over the wreckage was the undisputed empire of the microprocessor: Intel. Ten times bigger, armed with the most advanced factories on Earth, collecting more than ninety percent of the profit in personal computer and server chips.
+
+Industry analysts didn't ask if AMD would beat Intel. They asked how many months it had left to survive.
+
+Yet within eight years, AMD would execute one of the greatest comebacks in the history of modern capitalism — shattering Intel's manufacturing lead, seizing data-center share, and briefly surpassing its arch-rival in total market value.
+
+This is the story of the fifty-year knife fight that built the modern computing world.
+
+This is the Chip War: Intel versus AMD.
+
+To understand how these two bitter enemies began, you have to travel back to 1957 — to a small, unassuming lab in Mountain View, California, called Fairchild Semiconductor.
+
+Fairchild was the Big Bang of Silicon Valley. Founded by eight brilliant scientists who rebelled against their Nobel Prize-winning boss William Shockley, it invented the practical integrated circuit — the microchip. And over the next decade, almost every great semiconductor company in America would sprout from Fairchild's hallways.
+
+Two of Fairchild's top minds were Robert Noyce, the charismatic co-inventor of the microchip, and Gordon Moore — the quiet chemist whose famous 1965 observation, Moore's Law, predicted that the number of transistors on a chip would double roughly every two years.
+
+In 1968, Noyce and Moore walked out of Fairchild and founded a new company: Integrated Electronics. They shortened it to Intel. Right beside them, as their very first hire, stood a fierce Hungarian immigrant with a chemical engineering PhD named Andy Grove.
+
+Less than a year later, in May of 1969, another Fairchild veteran made his own exit. His name was Jerry Sanders.
+
+If Noyce and Moore were calm, disciplined scientists, Sanders was pure Hollywood salesmanship. He drove Rolls-Royces, wore silk suits, and lived by a slogan that became AMD's DNA: "People first — products and profits will follow."
+
+He named his startup Advanced Micro Devices — AMD.
+
+From the very beginning, the two companies represented two sharply different souls of Silicon Valley. Intel was the engineer's fortress — obsessed with process perfection, factory yield, and paranoia. AMD was the scrappy challenger — living on grit, swagger, and a refusal to die.
+
+In the 1970s, Intel changed human civilization twice: first with memory chips, and then, in 1971, with the Intel 4004 — the world's first commercial microprocessor. Suddenly, an entire computer's brain could sit on a single tiny sliver of silicon.
+
+AMD survived by reverse-engineering and second-sourcing other companies' designs. Jerry Sanders famously boasted: "Real men have fabs" — insisting that a true chipmaker had to own its own factories, just like Intel.
+
+Then, in 1981, an unexpected decision by IBM accidentally tied Intel and AMD together in chains.
+
+IBM was racing to launch its very first personal computer — the IBM PC. It chose Intel's 8088 microprocessor as the brain of the machine. But IBM had a strict rule: it refused to depend on a single supplier for a mission-critical part. If Intel's factory caught fire or missed a shipment, IBM's PC line would grind to a halt.
+
+IBM forced Intel to license its chip architecture to a second source.
+
+In 1982, Intel reluctantly signed a ten-year technology-exchange agreement with the rival down the road in Sunnyvale: AMD.
+
+For Jerry Sanders, it was the golden ticket. Every time IBM sold a PC, Intel made money — and AMD had a legal path to manufacture compatible x86 chips.
+
+Intel hated the arrangement almost immediately.
+
+By the mid-1980s, memory chips had become a brutal commodity war with Japanese manufacturers. In one of the boldest pivots in business history, Andy Grove and Gordon Moore abandoned memory altogether and bet the entire company on microprocessors.
+
+They created the 386 — the chip that would dominate the next era of personal computing. And this time, Intel slammed the door shut. It refused to hand AMD the 386 design, declaring that the days of second-sourcing were over.
+
+What followed was a bitter, decade-long war in courtrooms and cleanrooms.
+
+AMD didn't wait for a judge's permission. Its engineers tore down Intel's 386 under microscopes, reverse-engineered the logic, and shipped their own faster, cheaper Am386 in 1991.
+
+Customers loved it. And Intel launched one of the most brilliant marketing campaigns in corporate history to crush the threat: "Intel Inside."
+
+Suddenly, consumers didn't just buy a beige box from Compaq or Dell. They looked for the little blue sticker on the corner — turning an invisible piece of silicon into a household brand worth billions.
+
+Under CEO Andy Grove — author of the iconic book *Only the Paranoid Survive* — Intel became an unstoppable juggernaut. Every eighteen to twenty-four months, Intel's fabs shrank transistors, raised clock speeds, and left competitors gasping for air.
+
+By the late 1990s, Intel's Pentium ruled the world.
+
+Yet AMD refused to stay down. In 1996, it bought a tiny Texas chip design house called NexGen, bringing aboard a wave of relentless architects. In 1999, AMD dropped a bombshell: the Athlon.
+
+In March of 2000, AMD beat Intel to one of the most symbolic milestones in computing history — launching the very first consumer processor to smash through the one-gigahertz barrier.
+
+Three years later, AMD delivered an even deadlier blow.
+
+As computing shifted from 32-bit to 64-bit memory addressing, Intel spent billions pushing a radical, completely new architecture called Itanium — hoping to make old x86 software obsolete. Customers hated it because it broke backward compatibility with existing Windows programs.
+
+AMD saw the opening and struck straight at the heart of the market. It engineered **AMD64** — extending the familiar x86 instruction set to 64 bits so old software and new 64-bit applications could run side by side without friction.
+
+It was a masterstroke. In 2003, AMD launched its Opteron server chip using AMD64. Microsoft endorsed it. Enterprise data centers lined up to buy it.
+
+In one of the most humiliating reversals in tech history, Intel was forced to abandon its Itanium dream for mainstream servers and license *its own rival's* 64-bit standard. Today, nearly every Windows PC and cloud server on Earth still runs on the architecture AMD invented.
+
+By 2005, AMD was beating Intel in performance, efficiency, and innovation. It seemed like the underdog had finally won.
+
+Then came the backlash — and a string of catastrophic mistakes.
+
+Unable to beat AMD's Opteron on pure engineering, Intel unleashed its massive balance sheet. Regulators in Europe and the United States later uncovered that Intel had paid billions of dollars in secret rebates and marketing funds to major computer makers — including Dell, HP, Acer, and Lenovo — on the condition that they buy almost all their chips from Intel and delay or cancel AMD systems.
+
+In 2009, the European Commission slammed Intel with a record **1.06 billion euro** antitrust fine. Months later, Intel paid AMD **1.25 billion dollars** to settle lawsuits.
+
+It was a vindication on paper. Yet on the battlefield, the damage was already done.
+
+And AMD made its own wounds far worse.
+
+In 2006, AMD spent 5.4 billion dollars to buy graphics-card maker ATI — loading itself with crushing debt right before the 2008 global financial crisis. Then came a disastrous manufacturing transition, delayed chips, and in 2011, an ambitious processor architecture called **Bulldozer** that underperformed so badly it became a punchline across the industry.
+
+Meanwhile, Intel fired back with its legendary Core architecture — faster, cooler, and unstoppable.
+
+Buried in debt, AMD took the most painful step in its history. In 2009, it spun off its own manufacturing plants to form GlobalFoundries — abandoning Jerry Sanders's sacred mantra that real men have fabs. From now on, AMD was strictly a "fabless" designer, forced to rely on outside foundries to build its chips.
+
+By 2014, Intel controlled more than ninety percent of the server market and nearly eighty percent of PCs. AMD's stock collapsed below two dollars. Even veteran engineers wondered if the company should liquidate.
+
+That was the exact moment Lisa Su stepped into the CEO chair.
+
+Su didn't make loud speeches. She didn't chase flashy side quests. She made one brutal, disciplined diagnosis: AMD could not outspend Intel, and it could not fight on ten fronts at once. It had to bet the entire company on **one single architecture** — high-performance computing — and build a chip so undeniable that no rebate or marketing sticker could hide it.
+
+Deep inside AMD's labs, a legendary chip architect named **Jim Keller** and his engineering team went back to a completely blank sheet of paper.
+
+The project was codenamed **Zen**.
+
+At the same time, Su made another game-changing decision: instead of trying to manufacture one massive, fragile piece of silicon like Intel always had, AMD embraced a modular philosophy called **chiplets**.
+
+By slicing a giant processor into smaller, simpler silicon tiles connected by high-speed bridges, AMD could manufacture far more working chips per wafer, slash costs, and scale effortlessly from a laptop chip to a sixty-four-core data center monster.
+
+And crucially, AMD put its manufacturing future in the hands of a silent powerhouse in Taiwan: **TSMC**.
+
+In March of 2017, AMD launched **Ryzen**.
+
+Overnight, the performance gap vanished. AMD delivered twice as many cores for half the price. Gamers, creators, and hardware reviewers erupted. Months later, AMD brought Zen to the data center with **EPYC** — taking aim straight at Intel's most lucrative cash cow.
+
+And right when AMD hit its stride, Intel stumbled into the worst manufacturing crisis of its fifty-year history.
+
+After decades of flawless clockwork execution, Intel's giant internal fabs got stuck trying to shrink transistors down to ten nanometers. Deadlines slipped from 2016 to 2017, then 2018, then 2019, then 2020.
+
+Every single year Intel stayed frozen on older silicon, TSMC propelled AMD forward to seven nanometers, then five nanometers, then three.
+
+The hunter had become the hunted.
+
+By 2020, the unthinkable began happening across the entire technology industry.
+
+Apple announced it was dumping Intel processors altogether to design its own Mac silicon — ending a fifteen-year partnership. Cloud giants like Amazon, Microsoft, and Google raced to buy AMD's EPYC server chips because they ran faster workloads while burning far less electricity.
+
+In 2022, AMD closed a monumental forty-nine-billion-dollar acquisition of Xilinx — cementing its place in specialized data-center silicon. Months later, for the first time since the two companies were born out of Fairchild Semiconductor more than fifty years earlier, **AMD's market value surpassed Intel's**.
+
+The two-dollar company left for dead in 2014 had overtaken the empire of Moore, Noyce, and Grove.
+
+Yet in the Chip War, victory is never permanent.
+
+While Intel and AMD spent half a century fighting over the CPU — the general-purpose brain of a computer — a massive new revolution swept across Silicon Valley: **artificial intelligence**.
+
+Training giant AI models didn't favor traditional CPUs. It favored massively parallel graphics processors — the very GPUs built by **Nvidia**, the company that took the trillion-dollar crown while both old rivals watched.
+
+Today, Intel is fighting for survival again — pouring tens of billions of dollars into new factories in the United States and Europe, trying to transform itself into a contract foundry that builds chips for the rest of the world.
+
+AMD is fighting on two fronts: pressing its advantage against Intel in PCs and cloud servers while racing to challenge Nvidia in AI accelerators with its Instinct chips.
+
+Step back from fifty years of lawsuits, cleanroom espionage, rebates, and silicon triumphs, and the story of Intel versus AMD leaves behind one timeless lesson.
+
+Every empire believes its moat is permanent. Intel thought its factories and market share made it untouchable. AMD proved that when you combine focused leadership, radical architecture, and a partner like TSMC, even a company staring down bankruptcy can rewrite the rules of physics and capitalism.
+
+Two companies born from the exact same halls of Fairchild Semiconductor in the late 1960s.
+
+Fifty years later, the Chip War is still being fought — one nanometer at a time.
