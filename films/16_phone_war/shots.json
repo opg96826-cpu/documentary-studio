@@ -1,0 +1,334 @@
+{
+  "duration": 810.0,
+  "audio": "voiceover.mp3",
+  "shots": [
+    {
+      "type": "desk",
+      "start": 0.0,
+      "prints": [
+        "steve_jobs_iphone",
+        "iphone_macworld",
+        "nokia_3310",
+        "blackberry_curve",
+        "apple_park_aerial",
+        "samsung_android"
+      ],
+      "target": "steve_jobs_iphone",
+      "year": {
+        "text": "2007",
+        "at": 1.1
+      },
+      "sub": "San Francisco \u00b7 Waterloo \u00b7 Espoo"
+    },
+    {
+      "type": "living",
+      "start": 6.5,
+      "in": "cut",
+      "image": "steve_jobs_iphone",
+      "label": "January 9, 2007 \u2014 Macworld Keynote",
+      "label_at": 7.0,
+      "zoom": 1.08,
+      "pan": 22,
+      "dark": 0.08
+    },
+    {
+      "type": "postcard",
+      "start": 52.0,
+      "in": "blurwash",
+      "layout": "hero_left",
+      "photos": [
+        {
+          "img": "mike_lazaridis",
+          "label": "Mike Lazaridis, RIM"
+        },
+        {
+          "img": "nokia_3310",
+          "label": "Nokia 3310 icon"
+        }
+      ],
+      "lines": [
+        {
+          "text": "RIM: 'It's a toy'",
+          "at": 54.5
+        },
+        {
+          "text": "Nokia: 40% share",
+          "at": 74.0
+        },
+        {
+          "text": "Both crushed in 5 yrs",
+          "at": 96.0
+        }
+      ],
+      "foot": "Hardware kings laugh off multi-touch glass"
+    },
+    {
+      "type": "title",
+      "start": 118.0,
+      "in": "bfly",
+      "title": "THE PHONE WAR",
+      "sub": "iPhone  vs.  BlackBerry & Nokia",
+      "at": 118.2,
+      "sub_at": 120.5
+    },
+    {
+      "type": "living",
+      "start": 132.0,
+      "in": "cut",
+      "image": "nokia_3310",
+      "label": "Nokia \u2014 1 Million Phones Sold Every Day",
+      "label_at": 132.6,
+      "zoom": 1.08,
+      "pan": 24,
+      "dark": 0.08
+    },
+    {
+      "type": "postcard",
+      "start": 155.0,
+      "in": "blurwash",
+      "layout": "hero_center",
+      "photos": [
+        {
+          "img": "nokia_n95_open",
+          "label": "Nokia N95 flagship"
+        },
+        {
+          "img": "nokia_n95_keys",
+          "label": "N95 media slider"
+        }
+      ],
+      "lines": [
+        {
+          "text": "1865: rubber & paper",
+          "at": 156.0
+        },
+        {
+          "text": "1990s GSM pivot",
+          "at": 159.5
+        },
+        {
+          "text": "2006: global titan",
+          "at": 186.2
+        }
+      ],
+      "foot": "Finland's undisputed mobile superpower"
+    },
+    {
+      "type": "year",
+      "start": 203.0,
+      "in": "cut",
+      "image": "blackberry_curve",
+      "year": {
+        "text": "1999",
+        "at": 215.0,
+        "side": "right",
+        "info": "BlackBerry invents push email"
+      },
+      "foot": "Wall Street & Capitol Hill's 'CrackBerry'"
+    },
+    {
+      "type": "title",
+      "start": 274.0,
+      "in": "bfly",
+      "title": "PROJECT PURPLE",
+      "sub": "Apple Cannibalizes the iPod",
+      "at": 274.2,
+      "sub_at": 276.0
+    },
+    {
+      "type": "postcard",
+      "start": 288.0,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "ipod_dock",
+          "label": "iPod classic era"
+        },
+        {
+          "img": "iphone_newton",
+          "label": "Newton & iPhone"
+        }
+      ],
+      "lines": [
+        {
+          "text": "2004 secret lab",
+          "at": 292.0
+        },
+        {
+          "text": "Glass beat clickwheel",
+          "at": 315.6
+        },
+        {
+          "text": "June 29, 2007 launch",
+          "at": 330.6
+        }
+      ],
+      "foot": "Steve Jobs breaks carrier control forever"
+    },
+    {
+      "type": "living",
+      "start": 336.0,
+      "in": "cut",
+      "image": "iphone_macworld",
+      "label": "June 29, 2007 \u2014 Original iPhone Behind Glass",
+      "label_at": 336.6,
+      "zoom": 1.08,
+      "pan": 24,
+      "dark": 0.08
+    },
+    {
+      "type": "year",
+      "start": 416.0,
+      "in": "cut",
+      "image": "iphone_2g",
+      "year": {
+        "text": "2008",
+        "at": 418.7,
+        "side": "left",
+        "info": "App Store launches \u2014 10M apps in 72h"
+      },
+      "foot": "Ecosystems replace hardware keyboards"
+    },
+    {
+      "type": "postcard",
+      "start": 455.0,
+      "in": "blurwash",
+      "layout": "hero_left",
+      "photos": [
+        {
+          "img": "blackberry_playbook",
+          "label": "BlackBerry PlayBook"
+        },
+        {
+          "img": "blackberry_playbook_2",
+          "label": "PlayBook hardware"
+        }
+      ],
+      "lines": [
+        {
+          "text": "2008 Storm flopped",
+          "at": 456.3
+        },
+        {
+          "text": "PlayBook lacked email",
+          "at": 491.0
+        },
+        {
+          "text": "2011 3-day outage",
+          "at": 547.0
+        }
+      ],
+      "foot": "Unbreakable reliability broke on live TV"
+    },
+    {
+      "type": "living",
+      "start": 504.0,
+      "in": "cut",
+      "image": "samsung_android",
+      "label": "Google Android Pivots to Full Touch",
+      "label_at": 504.6,
+      "zoom": 1.08,
+      "pan": 24,
+      "dark": 0.08
+    },
+    {
+      "type": "title",
+      "start": 620.0,
+      "in": "bfly",
+      "title": "BURNING PLATFORM",
+      "sub": "February 2011 \u2014 Nokia's Leap",
+      "at": 620.2,
+      "sub_at": 622.0
+    },
+    {
+      "type": "living",
+      "start": 632.0,
+      "in": "cut",
+      "image": "stephen_elop",
+      "label": "Stephen Elop \u2014 'The Burning Platform'",
+      "label_at": 632.6,
+      "zoom": 1.08,
+      "pan": 22,
+      "dark": 0.08
+    },
+    {
+      "type": "plates",
+      "start": 648.0,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "nokia_lumia_800",
+          "ring_at": 648.9
+        },
+        {
+          "img": "nokia_lumia_710",
+          "ring_at": 649.5
+        },
+        {
+          "img": "smartphone_museum",
+          "ring_at": 650.1
+        }
+      ],
+      "card": {
+        "head": "END OF AN ERA",
+        "at": 649.0,
+        "lines": [
+          "Windows Phone app spiral",
+          "2013: Microsoft buys Nokia",
+          "2016: RIM exits phones",
+          "QNX lives inside cars"
+        ]
+      }
+    },
+    {
+      "type": "living",
+      "start": 718.0,
+      "in": "cut",
+      "image": "apple_park_aerial",
+      "label": "Apple Park \u2014 The iOS & Android Duopoly",
+      "label_at": 718.6,
+      "zoom": 1.08,
+      "pan": 26,
+      "dark": 0.08
+    },
+    {
+      "type": "postcard",
+      "start": 742.0,
+      "in": "blurwash",
+      "layout": "hero_center",
+      "photos": [
+        {
+          "img": "apple_park_visitor",
+          "label": "Apple Park glass"
+        },
+        {
+          "img": "nokia_3310",
+          "label": "End of keypad era"
+        }
+      ],
+      "lines": [
+        {
+          "text": "8 billion pockets",
+          "at": 743.0
+        },
+        {
+          "text": "Success blinds fast",
+          "at": 772.9
+        },
+        {
+          "text": "What replaces glass?",
+          "at": 801.0
+        }
+      ],
+      "foot": "Defending yesterday loses tomorrow"
+    },
+    {
+      "type": "endcard",
+      "start": 805.5,
+      "in": "tvoff",
+      "title": "THE PHONE WAR",
+      "sub": "iPhone vs. BlackBerry & Nokia"
+    }
+  ]
+}
