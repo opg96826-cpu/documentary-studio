@@ -16,7 +16,7 @@
 | # | Slug | Title | Inspiration (YouTube Outlier) | Status | Runtime | Render Repo / Run | Drive View Link | Companion Folder |
 |---|---|---|---|---|---|---|---|---|
 | 11 | `11_camera_war` | *The Camera War: Kodak vs. Canon (And the New Disruptors)* | #1 Aetheris (`285×` subs) | `RENDERING` | `00:15:02` | `opg96826-cpu/camera-war-render` (`c6d5af2`, sound fix) | — | — |
-| 12 | `12_format_war` | *The Format War: VHS vs. Betamax* | #8 USB-C (`1M` views) | `RENDERING` | `00:15:02` | `opg96826-cpu/format-war-render` (`d6f33c5`, 28/28 imgs) | — | — |
+| 12 | `12_format_war` | *The Format War: VHS vs. Betamax* | #8 USB-C (`1M` views) | `DONE` | `00:15:02` | `opg96826-cpu/format-war-render` (`52073566559`, 52/52) | [View MP4](https://drive.google.com/file/d/1LKEQEapIpfE2hKK5HUWb3WY-trf10uRH/view) | `14Qjqw7m7dytoe1GFS2ST8onAPJBSfDgF` |
 | 13 | `13_cable_war` | *The Cable War: Pirates vs. HBO* | #5 Cable Box (`406K` in 6d) | `RENDERING` | `00:15:21` | `opg96826-cpu/cable-war-render` (`6aa185b`, 24/24 imgs) | — | — |
 | 14 | `14_sky_war` | *The Sky War: Boeing vs. Airbus (Fall of the TriJet)* | #9 TriJet (`495K` views) | `PENDING` | — | — | — | — |
 | 15 | `15_ev_war` | *The EV War: Tesla vs. BYD* | #3 BYD (`109×` subs) | `PENDING` | — | — | — | — |
