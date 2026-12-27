@@ -17,7 +17,7 @@
 |---|---|---|---|---|---|---|---|---|
 | 11 | `11_camera_war` | *The Camera War: Kodak vs. Canon (And the New Disruptors)* | #1 Aetheris (`285×` subs) | `QC+UPLOAD` | `00:15:02` | `opg96826-cpu/camera-war-render` (`52073817484`, 52/52) | — | `1QYOWnI3kZkBt89AdUy-f1qSXWp7PNHSA` |
 | 12 | `12_format_war` | *The Format War: VHS vs. Betamax* | #8 USB-C (`1M` views) | `DONE` | `00:15:02` | `opg96826-cpu/format-war-render` (`52073566559`, 52/52) | [View MP4](https://drive.google.com/file/d/1LKEQEapIpfE2hKK5HUWb3WY-trf10uRH/view) | `14Qjqw7m7dytoe1GFS2ST8onAPJBSfDgF` |
-| 13 | `13_cable_war` | *The Cable War: Pirates vs. HBO* | #5 Cable Box (`406K` in 6d) | `QC+UPLOAD` | `00:15:21` | `opg96826-cpu/cable-war-render` (`52074315832`, 52/52) | — | `1rQWteo0g7ys32SCN9t3dDlV2Rv5ENpII` |
+| 13 | `13_cable_war` | *The Cable War: Pirates vs. HBO* | #5 Cable Box (`406K` in 6d) | `DONE` | `00:15:21` | `opg96826-cpu/cable-war-render` (`52074315832`, 52/52) | [View MP4](https://drive.google.com/file/d/1Jzh753r5OJhe2hbNWxeM1HLdofo3xhqA/view) | `1rQWteo0g7ys32SCN9t3dDlV2Rv5ENpII` |
 | 14 | `14_sky_war` | *The Sky War: Boeing vs. Airbus (Fall of the TriJet)* | #9 TriJet (`495K` views) | `RENDERING` | `00:14:16` | `opg96826-cpu/sky-war-render` (`da6b808`, 24/24 imgs) | — | — |
 | 15 | `15_ev_war` | *The EV War: Tesla vs. BYD* | #3 BYD (`109×` subs) | `PENDING` | — | — | — | — |
 | 16 | `16_phone_war` | *The Phone War: iPhone vs. BlackBerry & Nokia* | #2 Xbox (`2.4M` views) | `PENDING` | — | — | — | — |
