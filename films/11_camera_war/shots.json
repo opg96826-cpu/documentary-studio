@@ -1,0 +1,411 @@
+{
+  "duration": 902.0,
+  "stamp": [
+    "ROCHESTER",
+    "1975"
+  ],
+  "epic_from": 504.0,
+  "shots": [
+    {
+      "type": "desk",
+      "start": 0.0,
+      "prints": [
+        "kodak_hq_1900",
+        "eastman_loc",
+        "kodachrome_box",
+        "canon_f1_main",
+        "sony_a7riv",
+        "dji_phantom_flight"
+      ],
+      "target": "kodak_tower_2025",
+      "year": {
+        "text": "1975",
+        "at": 1.1
+      },
+      "sub": "Rochester \u00b7 New York"
+    },
+    {
+      "type": "living",
+      "start": 6.5,
+      "in": "cut",
+      "image": "kodak_tower_2025",
+      "label": "Rochester, New York \u2014 December 1975",
+      "label_at": 7.0,
+      "zoom": 1.08,
+      "pan": 24,
+      "dark": 0.08
+    },
+    {
+      "type": "postcard",
+      "start": 19.0,
+      "in": "blurwash",
+      "layout": "hero_center",
+      "photos": [
+        {
+          "img": "kodak_dcs_pro",
+          "label": "Early Kodak digital"
+        },
+        {
+          "img": "kodak_tower_ny",
+          "label": "Kodak Tower, Rochester"
+        }
+      ],
+      "lines": [
+        {
+          "text": "First digital camera",
+          "at": 41.0
+        },
+        {
+          "text": "8 lbs, cassette tape",
+          "at": 24.0
+        },
+        {
+          "text": "Hidden in a drawer",
+          "at": 68.0
+        }
+      ],
+      "foot": "That's cute - don't tell anyone"
+    },
+    {
+      "type": "title",
+      "start": 94.0,
+      "in": "bfly",
+      "title": "THE CAMERA WAR",
+      "sub": "Kodak vs. Canon",
+      "at": 94.3,
+      "sub_at": 96.2
+    },
+    {
+      "type": "year",
+      "start": 106.0,
+      "in": "cut",
+      "image": "kodak_hq_1900",
+      "year": {
+        "text": "1888",
+        "at": 107.7,
+        "side": "left",
+        "info": "You press the button, we do the rest"
+      },
+      "foot": "George Eastman builds a photography monopoly"
+    },
+    {
+      "type": "postcard",
+      "start": 149.0,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "kodak_brownie_2a",
+          "label": "Kodak Brownie"
+        },
+        {
+          "img": "eastman_portrait",
+          "label": "George Eastman"
+        }
+      ],
+      "lines": [
+        {
+          "text": "1976: 90% US film share",
+          "at": 151.0
+        },
+        {
+          "text": "145,000 employees",
+          "at": 168.0
+        },
+        {
+          "text": "80% film profit margin",
+          "at": 174.0
+        }
+      ],
+      "foot": "The yellow-box razor-and-blades trap"
+    },
+    {
+      "type": "plates",
+      "start": 178.0,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "eastman_1917",
+          "ring_at": 178.9
+        },
+        {
+          "img": "eastman_loc",
+          "ring_at": 179.5
+        },
+        {
+          "img": "kodak_starmite",
+          "ring_at": 180.1
+        }
+      ],
+      "card": {
+        "head": "ROCHESTER FORTRESS",
+        "at": 179.0,
+        "lines": [
+          "Camera sold cheap",
+          "Film rolls printed cash",
+          "Fear of losing yesterday"
+        ]
+      }
+    },
+    {
+      "type": "year",
+      "start": 208.0,
+      "in": "cut",
+      "image": "canon_f1_main",
+      "year": {
+        "text": "1933",
+        "at": 209.8,
+        "side": "right",
+        "info": "Precision Optical Instruments \u2014 Tokyo"
+      },
+      "foot": "Pure glass, electronics, and relentless speed"
+    },
+    {
+      "type": "plates",
+      "start": 266.0,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "canon_f1_50mm",
+          "ring_at": 266.9
+        },
+        {
+          "img": "canon_f1_winder",
+          "ring_at": 267.5
+        },
+        {
+          "img": "canon_f1_speed",
+          "ring_at": 268.1
+        }
+      ],
+      "card": {
+        "head": "PROTECT THE CORE",
+        "at": 267.0,
+        "lines": [
+          "1975: Digital invented",
+          "1986: 1-megapixel sensor",
+          "1991: $20,000 DCS 100"
+        ]
+      }
+    },
+    {
+      "type": "living",
+      "start": 335.0,
+      "in": "cut",
+      "image": "canon_eos_300d",
+      "label": "1987\u20132003 \u2014 Canon EOS & Digital Rebel",
+      "label_at": 344.0,
+      "zoom": 1.08,
+      "pan": 22,
+      "dark": 0.06
+    },
+    {
+      "type": "postcard",
+      "start": 378.0,
+      "in": "blurwash",
+      "layout": "hero_center",
+      "photos": [
+        {
+          "img": "canon_eos_300d_back",
+          "label": "Digital Rebel (2003)"
+        },
+        {
+          "img": "kodachrome_box",
+          "label": "Kodachrome Film"
+        }
+      ],
+      "lines": [
+        {
+          "text": "1999: Nikon D1 ($5,000)",
+          "at": 378.4
+        },
+        {
+          "text": "2003: Rebel under $900",
+          "at": 394.2
+        },
+        {
+          "text": "Film drops 90% in 10 yrs",
+          "at": 406.5
+        }
+      ],
+      "foot": "The digital cliff arrives overnight"
+    },
+    {
+      "type": "living",
+      "start": 412.0,
+      "in": "cut",
+      "image": "kodak_digital",
+      "label": "Kodak EasyShare & The Smartphone Wave",
+      "label_at": 434.3,
+      "zoom": 1.08,
+      "pan": 22,
+      "dark": 0.08
+    },
+    {
+      "type": "year",
+      "start": 451.0,
+      "in": "cut",
+      "image": "rit_eastman",
+      "year": {
+        "text": "2012",
+        "at": 453.6,
+        "side": "left",
+        "info": "Jan 19 \u2014 Kodak files bankruptcy"
+      },
+      "foot": "Stock drops from $90 to under 40 cents"
+    },
+    {
+      "type": "postcard",
+      "start": 504.0,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "sony_a7riv",
+          "label": "Sony Alpha Mirrorless"
+        },
+        {
+          "img": "kodak_tower_2009",
+          "label": "Kodak Tower, NY"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Mirror ripped out",
+          "at": 511.5
+        },
+        {
+          "text": "Canon & Nikon hesitate",
+          "at": 521.5
+        },
+        {
+          "text": "2018: Mirrorless wins",
+          "at": 533.5
+        }
+      ],
+      "foot": "History repeats itself in Tokyo"
+    },
+    {
+      "type": "living",
+      "start": 534.0,
+      "in": "cut",
+      "image": "sony_a7riv_sensor",
+      "label": "Sony Alpha Full-Frame Sensor Revolution",
+      "label_at": 535.0,
+      "zoom": 1.08,
+      "pan": 22,
+      "dark": 0.08
+    },
+    {
+      "type": "plates",
+      "start": 556.0,
+      "in": "grid",
+      "plates": [
+        {
+          "img": "dji_phantom_3",
+          "ring_at": 556.9
+        },
+        {
+          "img": "dji_phantom_action",
+          "ring_at": 557.5
+        },
+        {
+          "img": "sony_a6300",
+          "ring_at": 558.1
+        }
+      ],
+      "card": {
+        "head": "SHENZHEN DISRUPTORS",
+        "at": 557.5,
+        "lines": [
+          "2006: DJI flying cameras",
+          "70%+ global drone share",
+          "Insta360 & budget glass"
+        ]
+      }
+    },
+    {
+      "type": "living",
+      "start": 595.0,
+      "in": "cut",
+      "image": "dji_phantom_flight",
+      "label": "DJI \u2014 Aerial Cinema in a Backpack",
+      "label_at": 600.0,
+      "zoom": 1.08,
+      "pan": 20,
+      "dark": 0.06
+    },
+    {
+      "type": "year",
+      "start": 670.0,
+      "in": "cut",
+      "image": "kodachrome_super8",
+      "year": {
+        "text": "1981",
+        "at": 682.4,
+        "side": "right",
+        "info": "Sony Mavica & the 10-year warning"
+      },
+      "foot": "Rochester leans harder into silver-halide film"
+    },
+    {
+      "type": "plates",
+      "start": 745.0,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "kodak_brownie_2a",
+          "ring_at": 745.9
+        },
+        {
+          "img": "sony_a7rm3",
+          "ring_at": 746.5
+        },
+        {
+          "img": "kodak_tower_ny",
+          "ring_at": 747.1
+        }
+      ],
+      "card": {
+        "head": "2001: OFOTO MISSED",
+        "at": 746.5,
+        "lines": [
+          "Bought 3 yrs before Facebook",
+          "Turned into a print shop",
+          "Instagram sells for $1B"
+        ]
+      }
+    },
+    {
+      "type": "living",
+      "start": 793.0,
+      "in": "cut",
+      "image": "sony_a7rm3",
+      "label": "Fujifilm Pivots \u2014 While Film Collapses 90%",
+      "label_at": 794.0,
+      "zoom": 1.08,
+      "pan": 22,
+      "dark": 0.06
+    },
+    {
+      "type": "year",
+      "start": 836.0,
+      "in": "cut",
+      "image": "canon_f1_50mm",
+      "year": {
+        "text": "2008",
+        "at": 838.5,
+        "side": "left",
+        "info": "EOS 5D Mark II \u2014 Cinema in a DSLR"
+      },
+      "foot": "The wall between photo & video dies forever"
+    },
+    {
+      "type": "endcard",
+      "start": 894.5,
+      "in": "tvoff",
+      "title": "THE CAMERA WAR",
+      "sub": "Chemistry \u00b7 Glass \u00b7 Silicon \u00b7 Code"
+    }
+  ]
+}

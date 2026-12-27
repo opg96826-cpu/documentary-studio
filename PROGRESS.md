@@ -15,7 +15,7 @@
 
 | # | Slug | Title | Inspiration (YouTube Outlier) | Status | Runtime | Render Repo / Run | Drive View Link | Companion Folder |
 |---|---|---|---|---|---|---|---|---|
-| 11 | `11_camera_war` | *The Camera War: Kodak vs. Canon (And the New Disruptors)* | #1 Aetheris (`285×` subs) | `SCRIPT` | — | — | — | — |
+| 11 | `11_camera_war` | *The Camera War: Kodak vs. Canon (And the New Disruptors)* | #1 Aetheris (`285×` subs) | `RENDERING` | `00:15:02` | `opg96826-cpu/camera-war-render` | — | — |
 | 12 | `12_format_war` | *The Format War: VHS vs. Betamax* | #8 USB-C (`1M` views) | `PENDING` | — | — | — | — |
 | 13 | `13_cable_war` | *The Cable War: Pirates vs. HBO* | #5 Cable Box (`406K` in 6d) | `PENDING` | — | — | — | — |
 | 14 | `14_sky_war` | *The Sky War: Boeing vs. Airbus (Fall of the TriJet)* | #9 TriJet (`495K` views) | `PENDING` | — | — | — | — |
