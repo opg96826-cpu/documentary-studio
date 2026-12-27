@@ -1,0 +1,327 @@
+{
+  "duration": 832.0,
+  "audio": "voiceover.mp3",
+  "shots": [
+    {
+      "type": "desk",
+      "start": 0.0,
+      "prints": [
+        "elon_musk",
+        "tesla_roadster_sd",
+        "tesla_model_3",
+        "byd_seal",
+        "byd_hq",
+        "shenzhen_skyline"
+      ],
+      "target": "elon_musk",
+      "year": {
+        "text": "2011",
+        "at": 1.1
+      },
+      "sub": "California \u00b7 Shenzhen"
+    },
+    {
+      "type": "living",
+      "start": 6.5,
+      "in": "cut",
+      "image": "elon_musk",
+      "label": "Spring 2011 \u2014 'Have You Seen Their Car?'",
+      "label_at": 7.0,
+      "zoom": 1.08,
+      "pan": 22,
+      "dark": 0.08
+    },
+    {
+      "type": "postcard",
+      "start": 38.0,
+      "in": "blurwash",
+      "layout": "hero_left",
+      "photos": [
+        {
+          "img": "byd_seal",
+          "label": "BYD Seal EV sedan"
+        },
+        {
+          "img": "byd_hq",
+          "label": "BYD HQ, Shenzhen"
+        }
+      ],
+      "lines": [
+        {
+          "text": "2023: BYD overtakes",
+          "at": 41.0
+        },
+        {
+          "text": "4M+ EVs & hybrids",
+          "at": 48.4
+        },
+        {
+          "text": "Musk warns Detroit",
+          "at": 69.4
+        }
+      ],
+      "foot": "Build Your Dreams - Shenzhen, China"
+    },
+    {
+      "type": "title",
+      "start": 98.5,
+      "in": "bfly",
+      "title": "THE EV WAR",
+      "sub": "Tesla  vs.  BYD",
+      "at": 98.7,
+      "sub_at": 101.2
+    },
+    {
+      "type": "year",
+      "start": 114.0,
+      "in": "cut",
+      "image": "tesla_roadster_2008",
+      "year": {
+        "text": "2008",
+        "at": 173.8,
+        "side": "right",
+        "info": "Tesla Roadster shocks Detroit"
+      },
+      "foot": "Founded 2003 in San Carlos, California"
+    },
+    {
+      "type": "postcard",
+      "start": 175.0,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "tesla_roadster_sd",
+          "label": "Red Tesla Roadster"
+        },
+        {
+          "img": "tesla_factory_floor",
+          "label": "Early Tesla assembly"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Laptop battery cells",
+          "at": 176.0
+        },
+        {
+          "text": "Porsche-level speed",
+          "at": 178.0
+        },
+        {
+          "text": "Christmas Eve save",
+          "at": 188.0
+        }
+      ],
+      "foot": "Hours from bankruptcy in December 2008"
+    },
+    {
+      "type": "living",
+      "start": 203.0,
+      "in": "cut",
+      "image": "shenzhen_skyline",
+      "label": "Shenzhen, China \u2014 February 1995",
+      "label_at": 203.6,
+      "zoom": 1.08,
+      "pan": 26,
+      "dark": 0.08
+    },
+    {
+      "type": "postcard",
+      "start": 235.0,
+      "in": "blurwash",
+      "layout": "hero_center",
+      "photos": [
+        {
+          "img": "wang_chuanfu",
+          "label": "Wang Chuanfu, BYD"
+        },
+        {
+          "img": "byd_dolphin",
+          "label": "BYD Dolphin EV"
+        }
+      ],
+      "lines": [
+        {
+          "text": "20 workers, $300K loan",
+          "at": 238.0
+        },
+        {
+          "text": "2003: buys automaker",
+          "at": 262.6
+        },
+        {
+          "text": "2008: Buffett $232M",
+          "at": 302.3
+        }
+      ],
+      "foot": "Charlie Munger called him Edison + Welch"
+    },
+    {
+      "type": "title",
+      "start": 334.0,
+      "in": "bfly",
+      "title": "SILICON VALLEY",
+      "sub": "Software on Four Wheels",
+      "at": 334.2,
+      "sub_at": 336.0
+    },
+    {
+      "type": "living",
+      "start": 348.0,
+      "in": "cut",
+      "image": "tesla_model_s_chassis",
+      "label": "2012 Model S \u2014 Aluminum Chassis & Software",
+      "label_at": 348.6,
+      "zoom": 1.07,
+      "pan": 24,
+      "dark": 0.08
+    },
+    {
+      "type": "postcard",
+      "start": 368.0,
+      "in": "blurwash",
+      "layout": "hero_left",
+      "photos": [
+        {
+          "img": "tesla_supercharger",
+          "label": "Tesla Supercharger"
+        },
+        {
+          "img": "tesla_model_3",
+          "label": "Tesla Model 3 sedan"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Supercharger moat",
+          "at": 369.5
+        },
+        {
+          "text": "Model 3 tent line",
+          "at": 393.8
+        },
+        {
+          "text": "2020: $1T valuation",
+          "at": 412.3
+        }
+      ],
+      "foot": "Production hell forged Tesla's scale"
+    },
+    {
+      "type": "title",
+      "start": 435.0,
+      "in": "bfly",
+      "title": "BLADE BATTERY",
+      "sub": "Shenzhen's Vertical Fortress",
+      "at": 435.2,
+      "sub_at": 437.0
+    },
+    {
+      "type": "living",
+      "start": 460.0,
+      "in": "cut",
+      "image": "shenzhen_futian",
+      "label": "Shenzhen \u2014 Cells, Chips, Motors & Ships",
+      "label_at": 460.6,
+      "zoom": 1.08,
+      "pan": 24,
+      "dark": 0.08
+    },
+    {
+      "type": "year",
+      "start": 529.0,
+      "in": "cut",
+      "image": "byd_hq",
+      "year": {
+        "text": "2020",
+        "at": 531.6,
+        "side": "left",
+        "info": "BYD reveals nail-proof Blade Battery"
+      },
+      "foot": "Cobalt-free LFP cuts cost & stops fires"
+    },
+    {
+      "type": "living",
+      "start": 628.0,
+      "in": "cut",
+      "image": "tesla_gigafactory_1",
+      "label": "Tesla Gigafactory \u2014 Scale at Lightning Speed",
+      "label_at": 628.6,
+      "zoom": 1.08,
+      "pan": 26,
+      "dark": 0.08
+    },
+    {
+      "type": "postcard",
+      "start": 645.0,
+      "in": "blurwash",
+      "layout": "hero_center",
+      "photos": [
+        {
+          "img": "tesla_gigafactory_4",
+          "label": "Gigafactory Berlin"
+        },
+        {
+          "img": "tesla_model_y",
+          "label": "Tesla Model Y SUV"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Giga Press castings",
+          "at": 653.5
+        },
+        {
+          "text": "Model Y: #1 globally",
+          "at": 714.0
+        },
+        {
+          "text": "NACS charging norm",
+          "at": 675.0
+        }
+      ],
+      "foot": "Software, AI & global factory speed"
+    },
+    {
+      "type": "plates",
+      "start": 720.0,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "byd_seagull",
+          "ring_at": 720.9
+        },
+        {
+          "img": "byd_atto3",
+          "ring_at": 721.5
+        },
+        {
+          "img": "byd_ebus",
+          "ring_at": 722.1
+        },
+        {
+          "img": "byd_seal_touring",
+          "ring_at": 722.7
+        }
+      ],
+      "card": {
+        "head": "BYD GLOBAL WAVE",
+        "at": 721.0,
+        "lines": [
+          "Sub-$15K Seagull urban EV",
+          "7,000-car ocean carriers",
+          "Electric buses worldwide",
+          "100% US tariff wall (2024)"
+        ]
+      }
+    },
+    {
+      "type": "endcard",
+      "start": 827.5,
+      "in": "tvoff",
+      "title": "THE EV WAR",
+      "sub": "Tesla vs. BYD  \u00b7  A Documentary Essay"
+    }
+  ]
+}
