@@ -1,0 +1,378 @@
+{
+  "duration": 856.0,
+  "audio": "voiceover.mp3",
+  "shots": [
+    {
+      "type": "desk",
+      "start": 0.0,
+      "prints": [
+        "dc10_american",
+        "l1011_tristar",
+        "boeing_747_panam",
+        "airbus_a300_proto",
+        "boeing_777",
+        "airbus_a380"
+      ],
+      "target": "dc10_american",
+      "year": {
+        "text": "1970",
+        "at": 1.1
+      },
+      "sub": "Southern California \u00b7 Seattle"
+    },
+    {
+      "type": "living",
+      "start": 6.5,
+      "in": "cut",
+      "image": "dc10_american",
+      "label": "McDonnell Douglas DC-10 \u2014 Long Beach, 1970",
+      "label_at": 7.0,
+      "zoom": 1.08,
+      "pan": 24,
+      "dark": 0.08
+    },
+    {
+      "type": "postcard",
+      "start": 22.0,
+      "in": "blurwash",
+      "layout": "hero_left",
+      "photos": [
+        {
+          "img": "l1011_tristar",
+          "label": "Lockheed L-1011 TriStar"
+        },
+        {
+          "img": "boeing_747_panam",
+          "label": "Pan Am Boeing 747-100"
+        }
+      ],
+      "lines": [
+        {
+          "text": "TriStar vs DC-10",
+          "at": 24.0
+        },
+        {
+          "text": "Boeing's 747 Giant",
+          "at": 33.2
+        },
+        {
+          "text": "Airbus brings two",
+          "at": 53.2
+        }
+      ],
+      "foot": "Three engines vs an upstart European twinjet"
+    },
+    {
+      "type": "title",
+      "start": 92.5,
+      "in": "bfly",
+      "title": "THE SKY WAR",
+      "sub": "Boeing  vs.  Airbus",
+      "at": 92.7,
+      "sub_at": 95.0
+    },
+    {
+      "type": "living",
+      "start": 104.0,
+      "in": "cut",
+      "image": "boeing_747_cockpit",
+      "label": "The 60-Minute Rule & Golden Jet Age",
+      "label_at": 104.6,
+      "zoom": 1.07,
+      "pan": 22,
+      "dark": 0.08
+    },
+    {
+      "type": "postcard",
+      "start": 196.0,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "md11_world",
+          "label": "McDonnell Douglas MD-11"
+        },
+        {
+          "img": "boeing_747_mojave",
+          "label": "Retired 747 in Mojave"
+        }
+      ],
+      "lines": [
+        {
+          "text": "1966 airline wishlist",
+          "at": 198.8
+        },
+        {
+          "text": "Third engine in tail",
+          "at": 206.0
+        },
+        {
+          "text": "Brutal price war",
+          "at": 232.0
+        }
+      ],
+      "foot": "Two rivals racing for the same small market"
+    },
+    {
+      "type": "title",
+      "start": 251.0,
+      "in": "bfly",
+      "title": "1971",
+      "sub": "Rolls-Royce & The TriStar Crisis",
+      "at": 251.2,
+      "sub_at": 253.0
+    },
+    {
+      "type": "year",
+      "start": 262.0,
+      "in": "cut",
+      "image": "rb211_engine",
+      "year": {
+        "text": "1971",
+        "at": 263.7,
+        "side": "right",
+        "info": "Rolls-Royce goes bankrupt on RB211"
+      },
+      "foot": "Britain nationalizes its icon to save Lockheed"
+    },
+    {
+      "type": "postcard",
+      "start": 308.0,
+      "in": "blurwash",
+      "layout": "hero_center",
+      "photos": [
+        {
+          "img": "rb211_tristar",
+          "label": "RB211 TriStar cutaway"
+        },
+        {
+          "img": "mojave_boneyard",
+          "label": "Desert jet storage"
+        }
+      ],
+      "lines": [
+        {
+          "text": "1979 Flight 191 crash",
+          "at": 311.4
+        },
+        {
+          "text": "DC-10 fleet grounded",
+          "at": 332.0
+        },
+        {
+          "text": "Only 250 TriStars",
+          "at": 362.7
+        }
+      ],
+      "foot": "Lockheed loses $2.5B and exits airliners"
+    },
+    {
+      "type": "title",
+      "start": 394.0,
+      "in": "bfly",
+      "title": "AIRBUS",
+      "sub": "Toulouse Breaks the Monopoly",
+      "at": 394.2,
+      "sub_at": 396.0
+    },
+    {
+      "type": "living",
+      "start": 406.0,
+      "in": "cut",
+      "image": "airbus_a300_proto",
+      "label": "Airbus A300 \u2014 First Twin-Engine Widebody",
+      "label_at": 406.6,
+      "zoom": 1.08,
+      "pan": 22,
+      "dark": 0.08
+    },
+    {
+      "type": "postcard",
+      "start": 448.0,
+      "in": "blurwash",
+      "layout": "hero_left",
+      "photos": [
+        {
+          "img": "airbus_a300_eastern",
+          "label": "Airbus A300 in service"
+        },
+        {
+          "img": "airbus_a300_panel",
+          "label": "Classic A300 flight deck"
+        }
+      ],
+      "lines": [
+        {
+          "text": "1977 Eastern gamble",
+          "at": 454.7
+        },
+        {
+          "text": "4 jets free, 6 months",
+          "at": 464.0
+        },
+        {
+          "text": "30% less fuel burned",
+          "at": 478.0
+        }
+      ],
+      "foot": "Frank Borman orders 23 Airbus jets"
+    },
+    {
+      "type": "year",
+      "start": 502.0,
+      "in": "cut",
+      "image": "boeing_767",
+      "year": {
+        "text": "1985",
+        "at": 528.3,
+        "side": "left",
+        "info": "ETOPS opens the oceans to twinjets"
+      },
+      "foot": "Two engines fly 3 hours from land"
+    },
+    {
+      "type": "postcard",
+      "start": 544.0,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "boeing_757",
+          "label": "Boeing 757 twinjet"
+        },
+        {
+          "img": "boeing_757_deck",
+          "label": "Boeing 757 glass cockpit"
+        }
+      ],
+      "lines": [
+        {
+          "text": "ETOPS-120 & ETOPS-180",
+          "at": 545.0
+        },
+        {
+          "text": "Third engine obsolete",
+          "at": 552.0
+        },
+        {
+          "text": "Digital 777 arrives",
+          "at": 562.6
+        }
+      ],
+      "foot": "Fly-by-wire A320 reshapes cockpits"
+    },
+    {
+      "type": "living",
+      "start": 562.0,
+      "in": "cut",
+      "image": "boeing_777",
+      "label": "1995 Boeing 777 \u2014 100% Digitally Designed",
+      "label_at": 562.6,
+      "zoom": 1.08,
+      "pan": 26,
+      "dark": 0.08
+    },
+    {
+      "type": "title",
+      "start": 640.0,
+      "in": "bfly",
+      "title": "TWO BETS",
+      "sub": "Superjumbo vs. Dreamliner",
+      "at": 640.2,
+      "sub_at": 642.0
+    },
+    {
+      "type": "living",
+      "start": 649.0,
+      "in": "cut",
+      "image": "airbus_a380",
+      "label": "Airbus A380 \u2014 The Double-Deck Superjumbo",
+      "label_at": 649.6,
+      "zoom": 1.08,
+      "pan": 24,
+      "dark": 0.08
+    },
+    {
+      "type": "postcard",
+      "start": 662.0,
+      "in": "blurwash",
+      "layout": "hero_center",
+      "photos": [
+        {
+          "img": "boeing_787",
+          "label": "Boeing 787 Dreamliner"
+        },
+        {
+          "img": "airbus_a380_cockpit",
+          "label": "Airbus A380 flight deck"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Carbon-fiber 787",
+          "at": 665.3
+        },
+        {
+          "text": "CAD harness mismatch",
+          "at": 685.8
+        },
+        {
+          "text": "2013 battery ground",
+          "at": 710.3
+        }
+      ],
+      "foot": "Point-to-point twinjets beat mega-hubs"
+    },
+    {
+      "type": "living",
+      "start": 730.0,
+      "in": "cut",
+      "image": "airbus_a350",
+      "label": "Airbus A350 \u2014 Carbon-Fiber Successor",
+      "label_at": 730.6,
+      "zoom": 1.08,
+      "pan": 24,
+      "dark": 0.08
+    },
+    {
+      "type": "plates",
+      "start": 744.0,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "airbus_a320neo",
+          "ring_at": 744.9
+        },
+        {
+          "img": "boeing_737_1960s",
+          "ring_at": 745.5
+        },
+        {
+          "img": "boeing_737_max",
+          "ring_at": 746.1
+        },
+        {
+          "img": "boeing_737_grounded",
+          "ring_at": 746.7
+        }
+      ],
+      "card": {
+        "head": "737 MAX CRISIS",
+        "at": 745.0,
+        "lines": [
+          "Airbus launches A320neo",
+          "1960s fuselage stretched",
+          "MCAS hides pitch shift",
+          "346 lives lost \u00b7 20-mo ban"
+        ]
+      }
+    },
+    {
+      "type": "endcard",
+      "start": 851.0,
+      "in": "tvoff",
+      "title": "THE SKY WAR",
+      "sub": "Boeing vs. Airbus  \u00b7  Fall of the TriJet"
+    }
+  ]
+}
