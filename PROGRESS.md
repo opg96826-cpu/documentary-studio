@@ -1,0 +1,27 @@
+# Season 2 — 10-Film Full 15-Min 4K Production Tracker
+
+> **How to resume from another account or chat:**
+> Attach `opg96826-cpu/documentary-studio` to your Antigravity Project and say:
+> *"Read `GEMINI.md` and `PROGRESS.md`, then continue generating the next unfinished Season 2 documentary one by one in ~15-min 4K Ultra HD."*
+
+## Global Settings
+- **Resolution:** 4K Ultra HD (`3840×2160`, `30 fps`, H.264 `CRF=22`, `PRESET=medium`, `OUT_4K=1`)
+- **Render Engine:** 50 parallel GitHub Actions Ubuntu runners (`templates/render-4k.yml`)
+- **Target Duration:** ~15 minutes (`~2,350–2,600` words @ `edge-tts en-US-GuyNeural --rate=+2%`)
+- **Google Drive Output:** `For muse` → `Business diary ` (`1p7P2a7Jqr-K6LeLGweMtRkaPs0nVH_Ea`)
+
+## Status Legend
+`PENDING` · `SCRIPT` · `VO+WHISPER` · `IMAGES` · `SHOTS` · `RENDERING` · `QC+UPLOAD` · `DONE`
+
+| # | Slug | Title | Inspiration (YouTube Outlier) | Status | Runtime | Render Repo / Run | Drive View Link | Companion Folder |
+|---|---|---|---|---|---|---|---|---|
+| 11 | `11_camera_war` | *The Camera War: Kodak vs. Canon (And the New Disruptors)* | #1 Aetheris (`285×` subs) | `SCRIPT` | — | — | — | — |
+| 12 | `12_format_war` | *The Format War: VHS vs. Betamax* | #8 USB-C (`1M` views) | `PENDING` | — | — | — | — |
+| 13 | `13_cable_war` | *The Cable War: Pirates vs. HBO* | #5 Cable Box (`406K` in 6d) | `PENDING` | — | — | — | — |
+| 14 | `14_sky_war` | *The Sky War: Boeing vs. Airbus (Fall of the TriJet)* | #9 TriJet (`495K` views) | `PENDING` | — | — | — | — |
+| 15 | `15_ev_war` | *The EV War: Tesla vs. BYD* | #3 BYD (`109×` subs) | `PENDING` | — | — | — | — |
+| 16 | `16_phone_war` | *The Phone War: iPhone vs. BlackBerry & Nokia* | #2 Xbox (`2.4M` views) | `PENDING` | — | — | — | — |
+| 17 | `17_industrial_war` | *The Industrial War: How GE's Empire Collapsed From Within* | #10 METTLE (`318K` views) | `PENDING` | — | — | — | — |
+| 18 | `18_railgun_race` | *The Railgun Race: U.S. Navy vs. Japan* | #7 Railgun (`447K` in 11d) | `PENDING` | — | — | — | — |
+| 19 | `19_studio_war` | *The Studio War: The Rise, Fall & Rebirth of Hollywood* | #6 Hollywood (`282K` views) | `PENDING` | — | — | — | — |
+| 20 | `20_consulting_empire` | *The Consulting Empire: How McKinsey Conquered Corporate America* | #4 Invisible Game (`3.6M`) | `PENDING` | — | — | — | — |
