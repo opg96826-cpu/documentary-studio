@@ -150,25 +150,47 @@ cr = np.zeros(N)
 for i in rng.integers(0, N, int(DUR * 9)): cr[i] += rng.choice([-1, 1]) * rng.uniform(0.2, 1)
 sfx += hp(cr, 1500) * 0.05
 
-ir_n = int(1.8 * SR); ir = rng.normal(0, 1, ir_n) * np.exp(-np.arange(ir_n) / SR * 3.2); ir /= np.sqrt(np.sum(ir ** 2))
-music = 0.75 * music + 0.35 * fftconvolve(music, ir)[:N]
-sfx = 0.8 * sfx + 0.25 * fftconvolve(sfx, ir)[:N]
+def oa_reverb(sig, ir, blk=44100 * 30):
+    out = np.zeros(len(sig), np.float32)
+    ir_l = len(ir)
+    for p in range(0, len(sig), blk):
+        seg = sig[p:p + blk]
+        conv = fftconvolve(seg, ir).astype(np.float32)
+        end = min(len(sig), p + len(conv))
+        out[p:end] += conv[:end - p]
+    return out
+
+ir_n = int(1.8 * SR); ir = (rng.normal(0, 1, ir_n) * np.exp(-np.arange(ir_n) / SR * 3.2)).astype(np.float32); ir /= np.sqrt(np.sum(ir ** 2))
+music = music.astype(np.float32)
+sfx = sfx.astype(np.float32)
+music = 0.75 * music + 0.35 * oa_reverb(music, ir)
+sfx = 0.8 * sfx + 0.25 * oa_reverb(sfx, ir)
 
 # ------------------------------------------------ duck + mix
 vo_path = os.path.join(PROJ, cfg.get("voiceover", "voiceover.mp3"))
 vo = np.frombuffer(subprocess.run([FF, "-v", "error", "-i", vo_path, "-t", str(DUR), "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"],
-                                  capture_output=True, check=True).stdout, np.float32).astype(np.float64)
+                                  capture_output=True, check=True).stdout, np.float32)
 vo = np.pad(vo, (0, max(0, N - len(vo))))[:N]
-e = np.sqrt(np.maximum(lp(vo ** 2, 8), 0)); e = np.clip(e / (np.percentile(e, 95) + 1e-9), 0, 1)
-kk = int(0.12 * SR); e = np.convolve(e, np.ones(kk) / kk, "same")
-duck = 10 ** (-13 * np.clip(e * 1.6, 0, 1) / 20)
-def norm(x, peak): return x / (np.max(np.abs(x)) + 1e-9) * peak
-mdb = 10 ** (cfg.get("music_db", 0) / 20)
-bed = norm(music, 0.35) * mdb * duck + norm(sfx, 0.55) * (0.55 + 0.45 * duck)
-mix = np.nan_to_num((vo + bed) * np.clip((DUR - T) / 0.4, 0, 1))
-st = np.stack([mix, mix], 1); w = norm(music, 0.35) * duck * 0.04; st[:, 0] += w; st[:, 1] -= w
-wav = os.path.join(PROJ, "_mix.f32"); st.astype(np.float32).tofile(wav)
-subprocess.run([FF, "-v", "error", "-y", "-i", sys.argv[2], "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", wav,
-                "-filter:a", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:v", "libx264", "-preset", "medium", "-crf", "22", "-pix_fmt", "yuv420p",
-                "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", "-movflags", "+faststart", sys.argv[3]], check=True)
+e = np.sqrt(np.maximum(lp(vo.astype(np.float64) ** 2, 8), 0)).astype(np.float32)
+e = np.clip(e / (np.percentile(e, 95) + 1e-9), 0, 1)
+kk = int(0.12 * SR); e = np.convolve(e, np.ones(kk, np.float32) / kk, "same")
+duck = (10 ** (-13 * np.clip(e * 1.6, 0, 1) / 20)).astype(np.float32)
+def norm(x, peak): return x / (np.max(np.abs(x)) + 1e-9) * np.float32(peak)
+mdb = np.float32(10 ** (cfg.get("music_db", 0) / 20))
+mn = norm(music, 0.35)
+bed = mn * mdb * duck + norm(sfx, 0.55) * (0.55 + 0.45 * duck)
+fade_tail = np.clip((DUR - T) / 0.4, 0, 1).astype(np.float32)
+mix = np.nan_to_num((vo + bed) * fade_tail)
+w = mn * duck * np.float32(0.04)
+st = np.empty((N, 2), np.float32)
+st[:, 0] = mix + w; st[:, 1] = mix - w
+wav = os.path.join(PROJ, "_mix.f32"); st.tofile(wav)
+if sys.argv[2] == "--audio-only":
+    subprocess.run([FF, "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", wav,
+                    "-filter:a", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", sys.argv[3]], check=True)
+else:
+    subprocess.run([FF, "-v", "error", "-y", "-i", sys.argv[2], "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", wav,
+                    "-filter:a", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:v", "copy",
+                    "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", "-movflags", "+faststart", sys.argv[3]], check=True)
 os.remove(wav); print("wrote", sys.argv[3])
+
