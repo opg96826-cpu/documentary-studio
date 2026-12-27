@@ -1,0 +1,476 @@
+{
+  "duration": 921.0,
+  "width": 3840,
+  "height": 2160,
+  "fps": 30,
+  "shots": [
+    {
+      "type": "desk",
+      "start": 0.0,
+      "prints": [
+        "ge_schenectady_b37",
+        "ge_570_lex",
+        "edison_1878",
+        "jack_welch",
+        "ge90_farnborough",
+        "lehman_2008"
+      ],
+      "target": "ge_schenectady_b37",
+      "year": {
+        "text": "2000",
+        "at": 1.1
+      },
+      "sub": "Schenectady \u00b7 Fairfield \u00b7 Wall Street"
+    },
+    {
+      "type": "living",
+      "start": 6.5,
+      "in": "cut",
+      "image": "ge_schenectady_b37",
+      "label": "General Electric \u2014 Peak Valuation ~$600B",
+      "label_at": 7.0,
+      "zoom": 1.08,
+      "pan": 24,
+      "dark": 0.08
+    },
+    {
+      "type": "postcard",
+      "start": 38.0,
+      "in": "blurwash",
+      "layout": "hero_left",
+      "photos": [
+        {
+          "img": "ge_570_lex",
+          "label": "570 Lexington Ave, NYC"
+        },
+        {
+          "img": "ge_570_lex_2",
+          "label": "Art Deco GE crown"
+        }
+      ],
+      "lines": [
+        {
+          "text": "2000: AAA credit king",
+          "at": 39.0
+        },
+        {
+          "text": "2018: cut from Dow",
+          "at": 51.2
+        },
+        {
+          "text": "2024: empire broken up",
+          "at": 59.8
+        }
+      ],
+      "foot": "America's industrial titan hollowed out"
+    },
+    {
+      "type": "title",
+      "start": 78.0,
+      "in": "bfly",
+      "title": "THE INDUSTRIAL WAR",
+      "sub": "How GE's Empire Collapsed From Within",
+      "at": 78.2,
+      "sub_at": 80.5
+    },
+    {
+      "type": "year",
+      "start": 90.0,
+      "in": "cut",
+      "image": "ge_schenectady_hist",
+      "year": {
+        "text": "1892",
+        "at": 93.9,
+        "side": "left",
+        "info": "J.P. Morgan merges Edison & Thomson-Houston"
+      },
+      "foot": "The birth of General Electric in Schenectady"
+    },
+    {
+      "type": "postcard",
+      "start": 112.0,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "edison_1878",
+          "label": "Thomas Edison, 1878"
+        },
+        {
+          "img": "steinmetz_1915",
+          "label": "Charles Steinmetz"
+        }
+      ],
+      "lines": [
+        {
+          "text": "1st US industrial lab",
+          "at": 118.0
+        },
+        {
+          "text": "Steinmetz tamed AC",
+          "at": 129.8
+        },
+        {
+          "text": "Built turbines & X-rays",
+          "at": 142.0
+        }
+      ],
+      "foot": "Schenectady Research Lab wired the world"
+    },
+    {
+      "type": "living",
+      "start": 146.0,
+      "in": "cut",
+      "image": "ge_monitor_top",
+      "label": "1927 Monitor Top Refrigerator \u2014 Steel & Copper",
+      "label_at": 147.9,
+      "zoom": 1.08,
+      "pan": 22,
+      "dark": 0.08
+    },
+    {
+      "type": "postcard",
+      "start": 164.0,
+      "in": "blurwash",
+      "layout": "hero_center",
+      "photos": [
+        {
+          "img": "ge_1904_fair",
+          "label": "1904 World's Fair turbine"
+        },
+        {
+          "img": "edison_schenectady",
+          "label": "Edison 1928 broadcast"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Postwar boom engine",
+          "at": 165.0
+        },
+        {
+          "text": "Real steel & metallurgy",
+          "at": 171.0
+        },
+        {
+          "text": "Touch every product",
+          "at": 177.0
+        }
+      ],
+      "foot": "Decades of compounding physical R&D"
+    },
+    {
+      "type": "title",
+      "start": 183.0,
+      "in": "bfly",
+      "title": "NEUTRON JACK",
+      "sub": "1981: Wall Street Enters the Factory",
+      "at": 183.2,
+      "sub_at": 185.5
+    },
+    {
+      "type": "living",
+      "start": 193.0,
+      "in": "cut",
+      "image": "jack_welch",
+      "label": "Jack Welch \u2014 CEO at Age 45 (1981\u20132001)",
+      "label_at": 193.8,
+      "zoom": 1.08,
+      "pan": 24,
+      "dark": 0.08
+    },
+    {
+      "type": "postcard",
+      "start": 228.0,
+      "in": "blurwash",
+      "layout": "hero_left",
+      "photos": [
+        {
+          "img": "edison_charlie_ge",
+          "label": "Edison era heritage"
+        },
+        {
+          "img": "steinmetz_portrait",
+          "label": "Engineering roots"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Be #1 or #2 globally",
+          "at": 230.0
+        },
+        {
+          "text": "Vitality curve cuts",
+          "at": 236.0
+        },
+        {
+          "text": "Nicknamed Neutron Jack",
+          "at": 243.0
+        }
+      ],
+      "foot": "From factories to quarterly earnings"
+    },
+    {
+      "type": "year",
+      "start": 258.0,
+      "in": "cut",
+      "image": "ge_schenectady_plant",
+      "year": {
+        "text": "1990",
+        "at": 268.0,
+        "side": "right",
+        "info": "GE Capital becomes a shadow bank giant"
+      },
+      "foot": "AAA rating borrowed cheap, lent high"
+    },
+    {
+      "type": "plates",
+      "start": 312.0,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "ge90_farnborough",
+          "ring_at": 312.9
+        },
+        {
+          "img": "ge_signa_mri",
+          "ring_at": 313.5
+        },
+        {
+          "img": "ge_h_gas_turbine",
+          "ring_at": 314.1
+        }
+      ],
+      "card": {
+        "head": "INDUSTRIAL TO FINANCE",
+        "at": 313.0,
+        "lines": [
+          "~40-50% of profit from finance",
+          "Beat Wall St by 1 cent",
+          "Funded on short-term paper"
+        ]
+      }
+    },
+    {
+      "type": "title",
+      "start": 352.0,
+      "in": "bfly",
+      "title": "2008 MELTDOWN",
+      "sub": "When the Commercial Paper Froze",
+      "at": 352.2,
+      "sub_at": 354.5
+    },
+    {
+      "type": "living",
+      "start": 365.0,
+      "in": "cut",
+      "image": "jeff_immelt",
+      "label": "Jeffrey Immelt \u2014 Takes Over Sept 7, 2001",
+      "label_at": 366.0,
+      "zoom": 1.08,
+      "pan": 22,
+      "dark": 0.08
+    },
+    {
+      "type": "postcard",
+      "start": 405.0,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "jeff_immelt_2009",
+          "label": "Jeffrey Immelt, 2009"
+        },
+        {
+          "img": "lehman_2008",
+          "label": "Lehman HQ, 2008"
+        }
+      ],
+      "lines": [
+        {
+          "text": "GE Capital > $600B",
+          "at": 425.0
+        },
+        {
+          "text": "Subprime & real estate",
+          "at": 440.0
+        },
+        {
+          "text": "Lehman crash freezes CP",
+          "at": 457.5
+        }
+      ],
+      "foot": "4 days in, 9/11 struck \u2014 then 2008"
+    },
+    {
+      "type": "living",
+      "start": 478.0,
+      "in": "cut",
+      "image": "occupy_wall_st",
+      "label": "2008 Crisis \u2014 Buffett $3B Lifeline & FDIC Backstop",
+      "label_at": 482.5,
+      "zoom": 1.08,
+      "pan": 26,
+      "dark": 0.08
+    },
+    {
+      "type": "year",
+      "start": 501.0,
+      "in": "cut",
+      "image": "ge_570_lex_2",
+      "year": {
+        "text": "2009",
+        "at": 503.5,
+        "side": "left",
+        "info": "Stock falls below $6; AAA rating stripped"
+      },
+      "foot": "Financial engineering hits gravity"
+    },
+    {
+      "type": "title",
+      "start": 520.0,
+      "in": "bfly",
+      "title": "THE ALSTOM TRAP",
+      "sub": "A $10B+ Bet as Gas Turbines Crashed",
+      "at": 520.2,
+      "sub_at": 522.5
+    },
+    {
+      "type": "living",
+      "start": 542.0,
+      "in": "cut",
+      "image": "ge_h_gas_turbine",
+      "label": "GE H-Class Gas Turbine \u2014 Blade Defects & Losses",
+      "label_at": 543.9,
+      "zoom": 1.08,
+      "pan": 24,
+      "dark": 0.08
+    },
+    {
+      "type": "year",
+      "start": 575.0,
+      "in": "cut",
+      "image": "ge_wind_turbine",
+      "year": {
+        "text": "2015",
+        "at": 576.4,
+        "side": "right",
+        "info": "Renewables surge undercut gas orders"
+      },
+      "foot": "Alstom deal closed as turbines crashed"
+    },
+    {
+      "type": "postcard",
+      "start": 642.0,
+      "in": "blurwash",
+      "layout": "hero_center",
+      "photos": [
+        {
+          "img": "ge_schenectady_b37",
+          "label": "GE Research Lab"
+        },
+        {
+          "img": "ge_570_lex",
+          "label": "Corporate headquarters"
+        }
+      ],
+      "lines": [
+        {
+          "text": "2018: $6.2B ins. charge",
+          "at": 668.2
+        },
+        {
+          "text": "$15B reserve shortfall",
+          "at": 674.0
+        },
+        {
+          "text": "Culture of theater",
+          "at": 690.8
+        }
+      ],
+      "foot": "Hidden liabilities detonated inside Capital"
+    },
+    {
+      "type": "title",
+      "start": 710.0,
+      "in": "bfly",
+      "title": "THE BREAKUP",
+      "sub": "First Outsider CEO in 126 Years",
+      "at": 710.2,
+      "sub_at": 712.5
+    },
+    {
+      "type": "living",
+      "start": 742.0,
+      "in": "cut",
+      "image": "ge90_detail",
+      "label": "Lean Discipline \u2014 GE Aerospace Crown Jewel",
+      "label_at": 742.8,
+      "zoom": 1.08,
+      "pan": 24,
+      "dark": 0.08
+    },
+    {
+      "type": "year",
+      "start": 812.0,
+      "in": "cut",
+      "image": "ge90_farnborough",
+      "year": {
+        "text": "2021",
+        "at": 814.2,
+        "side": "right",
+        "info": "GE announces historic three-way split"
+      },
+      "foot": "HealthCare, Vernova, and Aerospace"
+    },
+    {
+      "type": "postcard",
+      "start": 824.0,
+      "in": "blurwash",
+      "layout": "hero_left",
+      "photos": [
+        {
+          "img": "ge_signa_mri",
+          "label": "GE HealthCare MRI (2023)"
+        },
+        {
+          "img": "ge_wind_turbine",
+          "label": "GE Vernova Power (2024)"
+        }
+      ],
+      "lines": [
+        {
+          "text": "2023: HealthCare spins",
+          "at": 825.4
+        },
+        {
+          "text": "2024: Vernova spins",
+          "at": 834.2
+        },
+        {
+          "text": "Aerospace flies free",
+          "at": 846.3
+        }
+      ],
+      "foot": "Shareholder value returned by subtraction"
+    },
+    {
+      "type": "living",
+      "start": 852.0,
+      "in": "cut",
+      "image": "ge90_blades",
+      "label": "GE Aerospace \u2014 3 of Every 4 Commercial Flights",
+      "label_at": 852.8,
+      "zoom": 1.08,
+      "pan": 26,
+      "dark": 0.08
+    },
+    {
+      "type": "endcard",
+      "start": 908.0,
+      "in": "tvoff",
+      "title": "THE INDUSTRIAL WAR",
+      "sub": "Spreadsheets Never Beat Physics"
+    }
+  ]
+}
