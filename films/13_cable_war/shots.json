@@ -1,0 +1,378 @@
+{
+  "duration": 921.0,
+  "audio": "voiceover.mp3",
+  "shots": [
+    {
+      "type": "desk",
+      "start": 0.0,
+      "prints": [
+        "hbo_hq",
+        "satellite_earth_2",
+        "smpte_bars",
+        "smart_card_chip",
+        "pcb_soldering",
+        "directv_dish"
+      ],
+      "target": "hbo_hq",
+      "year": {
+        "text": "1986",
+        "at": 1.1
+      },
+      "sub": "North America \u00b7 Orbit"
+    },
+    {
+      "type": "living",
+      "start": 7.0,
+      "in": "cut",
+      "image": "hbo_hq",
+      "label": "HBO Headquarters \u2014 Pay TV's Crown Jewel",
+      "label_at": 7.5,
+      "zoom": 1.08,
+      "pan": 24,
+      "dark": 0.08
+    },
+    {
+      "type": "postcard",
+      "start": 48.0,
+      "in": "blurwash",
+      "layout": "hero_left",
+      "photos": [
+        {
+          "img": "dish_antenna_2",
+          "label": "Backyard satellite dish"
+        },
+        {
+          "img": "crt_tv_classic",
+          "label": "1980s living room CRT"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Free from the sky",
+          "at": 56.3
+        },
+        {
+          "text": "Garage code-crackers",
+          "at": 69.3
+        },
+        {
+          "text": "FBI raids & kills",
+          "at": 77.4
+        }
+      ],
+      "foot": "If it falls in your yard, who owns it?"
+    },
+    {
+      "type": "title",
+      "start": 108.5,
+      "in": "bfly",
+      "title": "THE CABLE WAR",
+      "sub": "Pirates  vs.  HBO",
+      "at": 108.7,
+      "sub_at": 111.5
+    },
+    {
+      "type": "year",
+      "start": 118.0,
+      "in": "cut",
+      "image": "coaxial_cable",
+      "year": {
+        "text": "1972",
+        "at": 122.5,
+        "side": "right",
+        "info": "HBO launches on 365 cable homes"
+      },
+      "foot": "Wilkes-Barre, Pennsylvania - November 1972"
+    },
+    {
+      "type": "living",
+      "start": 168.0,
+      "in": "cut",
+      "image": "telstar_sat",
+      "label": "September 30, 1975 \u2014 TV Escapes the Wire",
+      "label_at": 168.6,
+      "zoom": 1.07,
+      "pan": 20,
+      "dark": 0.08
+    },
+    {
+      "type": "postcard",
+      "start": 198.0,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "intelsat_early",
+          "label": "Early satellite engineers"
+        },
+        {
+          "img": "intelsat_iva",
+          "label": "INTELSAT IVA spacecraft"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Satcom 1 uplink",
+          "at": 200.0
+        },
+        {
+          "text": "Zero encryption!",
+          "at": 209.1
+        },
+        {
+          "text": "Anyone could tune in",
+          "at": 218.0
+        }
+      ],
+      "foot": "Microwave beams rained down unscrambled"
+    },
+    {
+      "type": "living",
+      "start": 228.0,
+      "in": "cut",
+      "image": "satellite_earth_2",
+      "label": "The Backyard 'Big Ugly Dish' Boom",
+      "label_at": 228.6,
+      "zoom": 1.07,
+      "pan": 24,
+      "dark": 0.08
+    },
+    {
+      "type": "postcard",
+      "start": 265.0,
+      "in": "blurwash",
+      "layout": "hero_center",
+      "photos": [
+        {
+          "img": "space_diva_dish",
+          "label": "Parabolic receiver dish"
+        },
+        {
+          "img": "rooftop_antenna",
+          "label": "Rooftop TV antennas"
+        }
+      ],
+      "lines": [
+        {
+          "text": "1.5M backyard dishes",
+          "at": 270.0
+        },
+        {
+          "text": "Rural TV freedom",
+          "at": 280.0
+        },
+        {
+          "text": "Zero monthly bills",
+          "at": 321.9
+        }
+      ],
+      "foot": "1984 Cable Act allowed unencrypted dishes"
+    },
+    {
+      "type": "year",
+      "start": 294.0,
+      "in": "cut",
+      "image": "us_capitol",
+      "year": {
+        "text": "1984",
+        "at": 295.0,
+        "side": "left",
+        "info": "Congress legalizes unencrypted dishes"
+      },
+      "foot": "Unless broadcasters scramble the signal first"
+    },
+    {
+      "type": "title",
+      "start": 336.0,
+      "in": "bfly",
+      "title": "VIDEOCIPHER II",
+      "sub": "War on the Sky \u2014 1986",
+      "at": 336.2,
+      "sub_at": 338.0
+    },
+    {
+      "type": "living",
+      "start": 352.0,
+      "in": "cut",
+      "image": "oscilloscope_tek",
+      "label": "DES Encryption \u2014 Turning Movies to Snow",
+      "label_at": 352.6,
+      "zoom": 1.07,
+      "pan": 22,
+      "dark": 0.08
+    },
+    {
+      "type": "postcard",
+      "start": 396.0,
+      "in": "blurwash",
+      "layout": "hero_left",
+      "photos": [
+        {
+          "img": "settop_box",
+          "label": "Set-top decoder hardware"
+        },
+        {
+          "img": "tv_control_room",
+          "label": "Broadcast master control"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Jan 15, 1986 midnight",
+          "at": 398.9
+        },
+        {
+          "text": "1M+ screens scrambled",
+          "at": 408.0
+        },
+        {
+          "text": "Furious dish owners",
+          "at": 416.8
+        }
+      ],
+      "foot": "HBO flips the master scramble switch"
+    },
+    {
+      "type": "title",
+      "start": 431.0,
+      "in": "bfly",
+      "title": "CAPTAIN MIDNIGHT",
+      "sub": "April 27, 1986 \u2014 Galaxy 1",
+      "at": 431.2,
+      "sub_at": 433.0
+    },
+    {
+      "type": "living",
+      "start": 452.0,
+      "in": "cut",
+      "image": "satellite_earth_1",
+      "label": "Ocala Uplink \u2014 Hijacking HBO Live",
+      "label_at": 452.6,
+      "zoom": 1.08,
+      "pan": 24,
+      "dark": 0.08
+    },
+    {
+      "type": "year",
+      "start": 473.0,
+      "in": "cut",
+      "image": "smpte_bars",
+      "year": {
+        "text": "1986",
+        "at": 474.4,
+        "side": "right",
+        "info": "4 minutes, 22 seconds over HBO"
+      },
+      "foot": "GOOD EVENING HBO - FROM CAPTAIN MIDNIGHT"
+    },
+    {
+      "type": "living",
+      "start": 512.0,
+      "in": "cut",
+      "image": "fbi_hq",
+      "label": "FCC & FBI Manhunt \u2014 The Typeface Clue",
+      "label_at": 512.6,
+      "zoom": 1.07,
+      "pan": 24,
+      "dark": 0.08
+    },
+    {
+      "type": "postcard",
+      "start": 552.0,
+      "in": "blurwash",
+      "layout": "hero_center",
+      "photos": [
+        {
+          "img": "pcb_soldering",
+          "label": "Cloning keys at the bench"
+        },
+        {
+          "img": "oscilloscope_modern",
+          "label": "Signal analysis rig"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Acid-etched chips",
+          "at": 570.0
+        },
+        {
+          "text": "Three Musketeers hack",
+          "at": 590.0
+        },
+        {
+          "text": "ECM kill switches",
+          "at": 650.6
+        }
+      ],
+      "foot": "Cloned subscriber keys unlocked the sky"
+    },
+    {
+      "type": "title",
+      "start": 693.0,
+      "in": "bfly",
+      "title": "BLACK SUNDAY II",
+      "sub": "Smart Cards & 'Game Over'",
+      "at": 693.2,
+      "sub_at": 695.0
+    },
+    {
+      "type": "living",
+      "start": 703.0,
+      "in": "cut",
+      "image": "directv_dish",
+      "label": "18-Inch Digital Dishes \u2014 DirecTV & Dish",
+      "label_at": 703.6,
+      "zoom": 1.08,
+      "pan": 22,
+      "dark": 0.08
+    },
+    {
+      "type": "plates",
+      "start": 720.0,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "smart_card_chip",
+          "ring_at": 720.9
+        },
+        {
+          "img": "dish_1000",
+          "ring_at": 721.5
+        },
+        {
+          "img": "dish_hd",
+          "ring_at": 722.1
+        }
+      ],
+      "card": {
+        "head": "SMART CARD WAR",
+        "at": 721.0,
+        "lines": [
+          "NDS plastic access cards",
+          "Dial-up IRC pirate rings",
+          "Jan 21, 2001 kill bomb",
+          "100,000+ cards: GAME OVER"
+        ]
+      }
+    },
+    {
+      "type": "living",
+      "start": 838.0,
+      "in": "cut",
+      "image": "fiber_optic",
+      "label": "Broadband Fiber \u2014 End of the Dish Era",
+      "label_at": 838.6,
+      "zoom": 1.08,
+      "pan": 24,
+      "dark": 0.08
+    },
+    {
+      "type": "endcard",
+      "start": 916.0,
+      "in": "tvoff",
+      "title": "THE CABLE WAR",
+      "sub": "Pirates vs. HBO  \u00b7  A Documentary Essay"
+    }
+  ]
+}
