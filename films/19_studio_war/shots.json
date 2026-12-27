@@ -1,0 +1,381 @@
+{
+  "duration": 827.0,
+  "width": 3840,
+  "height": 2160,
+  "fps": 30,
+  "shots": [
+    {
+      "type": "desk",
+      "start": 0.0,
+      "prints": [
+        "hollywood_sign_1923",
+        "paramount_gate_1940",
+        "wb_gate4",
+        "graumans_chinese",
+        "blockbuster_closed",
+        "hollywood_sign_modern"
+      ],
+      "target": "hollywood_sign_modern",
+      "year": {
+        "text": "1923",
+        "at": 1.1
+      },
+      "sub": "Hollywood  \u00b7  Burbank  \u00b7  Los Gatos"
+    },
+    {
+      "type": "living",
+      "start": 6.5,
+      "in": "cut",
+      "image": "hollywood_sign_modern",
+      "label": "Hollywood \u2014 A Century Built on Scarcity",
+      "label_at": 7.0,
+      "zoom": 1.08,
+      "pan": 24,
+      "dark": 0.08
+    },
+    {
+      "type": "postcard",
+      "start": 34.0,
+      "in": "blurwash",
+      "layout": "hero_left",
+      "photos": [
+        {
+          "img": "hollywood_sign_1923",
+          "label": "Hollywoodland, 1923"
+        },
+        {
+          "img": "graumans_chinese",
+          "label": "Grauman's Chinese Theatre"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Owned the tollbooths",
+          "at": 36.0
+        },
+        {
+          "text": "Then streaming hit",
+          "at": 46.0
+        },
+        {
+          "text": "2023 dual guild strike",
+          "at": 61.4
+        }
+      ],
+      "foot": "From golden-age cartel to streaming war"
+    },
+    {
+      "type": "title",
+      "start": 76.0,
+      "in": "bfly",
+      "title": "THE STUDIO WAR",
+      "sub": "The Rise, Fall & Rebirth of Hollywood",
+      "at": 76.2,
+      "sub_at": 78.5
+    },
+    {
+      "type": "year",
+      "start": 88.0,
+      "in": "cut",
+      "image": "paramount_melrose",
+      "year": {
+        "text": "1910",
+        "at": 91.4,
+        "side": "right",
+        "info": "Rebels flee Edison's East Coast patent trust"
+      },
+      "foot": "3,000 miles west to cheap land & sunshine"
+    },
+    {
+      "type": "postcard",
+      "start": 136.0,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "louis_b_mayer_1934",
+          "label": "Louis B. Mayer, MGM"
+        },
+        {
+          "img": "adolph_zukor_1922",
+          "label": "Adolph Zukor, Paramount"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Vertical integration",
+          "at": 148.0
+        },
+        {
+          "text": "7-year star contracts",
+          "at": 158.0
+        },
+        {
+          "text": "Owned theater chains",
+          "at": 168.0
+        }
+      ],
+      "foot": "The Big Five ran cinema like an assembly line"
+    },
+    {
+      "type": "living",
+      "start": 192.0,
+      "in": "cut",
+      "image": "zukor_anniv_1936",
+      "label": "Hollywood's Moguls \u2014 Adolph Zukor 1936 Anniversary",
+      "label_at": 193.0,
+      "zoom": 1.08,
+      "pan": 24,
+      "dark": 0.08
+    },
+    {
+      "type": "postcard",
+      "start": 205.0,
+      "in": "blurwash",
+      "layout": "hero_center",
+      "photos": [
+        {
+          "img": "paramount_gate_1940",
+          "label": "Paramount Gate, c.1940"
+        },
+        {
+          "img": "mgm_publicity",
+          "label": "Mayer & MGM stars"
+        }
+      ],
+      "lines": [
+        {
+          "text": "1927: The Jazz Singer",
+          "at": 206.2
+        },
+        {
+          "text": "1946: 90M tickets/wk",
+          "at": 224.3
+        },
+        {
+          "text": "Hollywood felt immortal",
+          "at": 230.0
+        }
+      ],
+      "foot": "Peak Golden Age before the Supreme Court struck"
+    },
+    {
+      "type": "year",
+      "start": 235.0,
+      "in": "cut",
+      "image": "hollywood_sign_hill",
+      "year": {
+        "text": "1948",
+        "at": 239.7,
+        "side": "left",
+        "info": "Supreme Court breaks studio theater monopoly"
+      },
+      "foot": "US v. Paramount forced studios to sell screens"
+    },
+    {
+      "type": "postcard",
+      "start": 262.0,
+      "in": "blurwash",
+      "layout": "hero_left",
+      "photos": [
+        {
+          "img": "graumans_night",
+          "label": "Movie palace at night"
+        },
+        {
+          "img": "graumans_hollywood",
+          "label": "Hollywood Blvd icon"
+        }
+      ],
+      "lines": [
+        {
+          "text": "TV exploded in homes",
+          "at": 264.0
+        },
+        {
+          "text": "Attendance cut in half",
+          "at": 267.0
+        },
+        {
+          "text": "CinemaScope fought back",
+          "at": 295.0
+        }
+      ],
+      "foot": "Television shattered the first Golden Age"
+    },
+    {
+      "type": "title",
+      "start": 332.0,
+      "in": "bfly",
+      "title": "THE BLOCKBUSTER ERA",
+      "sub": "1975: Jaws, Star Wars & Home Video",
+      "at": 332.2,
+      "sub_at": 334.5
+    },
+    {
+      "type": "living",
+      "start": 345.0,
+      "in": "cut",
+      "image": "wb_burbank_1987",
+      "label": "Warner Bros. Burbank Lot, 1987 \u2014 Blockbuster Era",
+      "label_at": 346.5,
+      "zoom": 1.08,
+      "pan": 24,
+      "dark": 0.08
+    },
+    {
+      "type": "plates",
+      "start": 396.0,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "wb_gate4",
+          "ring_at": 396.9
+        },
+        {
+          "img": "paramount_gate_modern",
+          "ring_at": 397.5
+        },
+        {
+          "img": "blockbuster_store",
+          "ring_at": 398.1
+        }
+      ],
+      "card": {
+        "head": "RELEASE WINDOW LADDER",
+        "at": 397.0,
+        "lines": [
+          "1. Exclusive theatrical run",
+          "2. Pay-per-view & cable TV",
+          "3. High-margin VHS & DVD"
+        ]
+      }
+    },
+    {
+      "type": "year",
+      "start": 428.0,
+      "in": "cut",
+      "image": "blockbuster_store",
+      "year": {
+        "text": "1984",
+        "at": 433.1,
+        "side": "right",
+        "info": "Hollywood fights VCRs \u2014 then profits wildly"
+      },
+      "foot": "Home video became the studio golden goose"
+    },
+    {
+      "type": "title",
+      "start": 462.0,
+      "in": "bfly",
+      "title": "THE STREAMING WARS",
+      "sub": "When Silicon Valley Tore Down the Gates",
+      "at": 462.2,
+      "sub_at": 464.5
+    },
+    {
+      "type": "living",
+      "start": 476.0,
+      "in": "cut",
+      "image": "blockbuster_closed",
+      "label": "Blockbuster Falls \u2014 Netflix Pivots to Streaming (2007)",
+      "label_at": 480.1,
+      "zoom": 1.08,
+      "pan": 26,
+      "dark": 0.08
+    },
+    {
+      "type": "postcard",
+      "start": 548.0,
+      "in": "blurwash",
+      "layout": "hero_center",
+      "photos": [
+        {
+          "img": "wb_gate4_alt",
+          "label": "Warner Bros. modern lot"
+        },
+        {
+          "img": "paramount_melrose",
+          "label": "Paramount Melrose Gate"
+        }
+      ],
+      "lines": [
+        {
+          "text": "2013: House of Cards",
+          "at": 549.0
+        },
+        {
+          "text": "2019: Streaming rush",
+          "at": 553.3
+        },
+        {
+          "text": "600 scripted shows/yr",
+          "at": 610.3
+        }
+      ],
+      "foot": "Disney+, HBO Max, Peacock & tech giants collide"
+    },
+    {
+      "type": "year",
+      "start": 628.0,
+      "in": "cut",
+      "image": "wb_gate4",
+      "year": {
+        "text": "2020",
+        "at": 632.6,
+        "side": "left",
+        "info": "Pandemic shuts theaters; day-and-date shock"
+      },
+      "foot": "A century of release windows vanished overnight"
+    },
+    {
+      "type": "living",
+      "start": 668.0,
+      "in": "cut",
+      "image": "paramount_gate_modern",
+      "label": "2022 Reckoning \u2014 Profit Replaces Growth at Any Cost",
+      "label_at": 669.5,
+      "zoom": 1.08,
+      "pan": 22,
+      "dark": 0.08
+    },
+    {
+      "type": "postcard",
+      "start": 718.0,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "hollywood_sign_1923",
+          "label": "1923 Hollywood roots"
+        },
+        {
+          "img": "graumans_chinese",
+          "label": "Theatrical survival"
+        }
+      ],
+      "lines": [
+        {
+          "text": "2023: dual guild strike",
+          "at": 720.1
+        },
+        {
+          "text": "Licensing returns",
+          "at": 750.9
+        },
+        {
+          "text": "Hybrid era begins",
+          "at": 777.2
+        }
+      ],
+      "foot": "Tollbooths fall \u2014 great stories endure"
+    },
+    {
+      "type": "endcard",
+      "start": 815.0,
+      "in": "tvoff",
+      "title": "THE STUDIO WAR",
+      "sub": "The Screens Change. The Hunger for Stories Never Does."
+    }
+  ]
+}

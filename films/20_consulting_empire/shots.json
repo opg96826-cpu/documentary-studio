@@ -1,0 +1,377 @@
+{
+  "duration": 794.0,
+  "width": 3840,
+  "height": 2160,
+  "fps": 30,
+  "shots": [
+    {
+      "type": "desk",
+      "start": 0.0,
+      "prints": [
+        "nyse_wall_st",
+        "uchicago_saieh",
+        "hbs_baker_modern",
+        "mckinsey_history",
+        "enron_houston",
+        "nyc_wtc_sunset"
+      ],
+      "target": "nyse_wall_st",
+      "year": {
+        "text": "1926",
+        "at": 1.1
+      },
+      "sub": "Chicago  \u00b7  New York  \u00b7  Global Boardrooms"
+    },
+    {
+      "type": "living",
+      "start": 6.5,
+      "in": "cut",
+      "image": "nyse_wall_st",
+      "label": "McKinsey & Company \u2014 The Firm Behind the CEOs",
+      "label_at": 7.0,
+      "zoom": 1.08,
+      "pan": 24,
+      "dark": 0.08
+    },
+    {
+      "type": "postcard",
+      "start": 34.0,
+      "in": "blurwash",
+      "layout": "hero_left",
+      "photos": [
+        {
+          "img": "nyse_facade",
+          "label": "New York Stock Exchange"
+        },
+        {
+          "img": "nyc_one_wtc",
+          "label": "Lower Manhattan"
+        }
+      ],
+      "lines": [
+        {
+          "text": "80%+ of global giants",
+          "at": 35.0
+        },
+        {
+          "text": "No factories or apps",
+          "at": 38.0
+        },
+        {
+          "text": "Called simply: The Firm",
+          "at": 45.0
+        }
+      ],
+      "foot": "Nearly a century shaping corporate capitalism"
+    },
+    {
+      "type": "title",
+      "start": 62.0,
+      "in": "bfly",
+      "title": "THE CONSULTING EMPIRE",
+      "sub": "How McKinsey Conquered Corporate America",
+      "at": 62.2,
+      "sub_at": 64.5
+    },
+    {
+      "type": "year",
+      "start": 72.0,
+      "in": "cut",
+      "image": "chicago_wrigley",
+      "year": {
+        "text": "1926",
+        "at": 75.2,
+        "side": "right",
+        "info": "James O. McKinsey launches management engineering"
+      },
+      "foot": "From Chicago accounting professor to boardrooms"
+    },
+    {
+      "type": "postcard",
+      "start": 112.0,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "mckinsey_history",
+          "label": "1935-39 firm lineage"
+        },
+        {
+          "img": "hbs_baker_2009",
+          "label": "Harvard Business School"
+        }
+      ],
+      "lines": [
+        {
+          "text": "1937: Bower takes over",
+          "at": 116.6
+        },
+        {
+          "text": "Cravath-style prestige",
+          "at": 136.0
+        },
+        {
+          "text": "Strict client secrecy",
+          "at": 150.0
+        }
+      ],
+      "foot": "Marvin Bower invented modern consulting"
+    },
+    {
+      "type": "living",
+      "start": 162.0,
+      "in": "cut",
+      "image": "uchicago_saieh",
+      "label": "University of Chicago \u2014 Where Quantitative Management Began",
+      "label_at": 164.0,
+      "zoom": 1.08,
+      "pan": 22,
+      "dark": 0.08
+    },
+    {
+      "type": "postcard",
+      "start": 178.0,
+      "in": "blurwash",
+      "layout": "hero_center",
+      "photos": [
+        {
+          "img": "hbs_baker_1972",
+          "label": "Baker Library, 1972"
+        },
+        {
+          "img": "nyse_1909",
+          "label": "Wall Street heritage"
+        }
+      ],
+      "lines": [
+        {
+          "text": "GE, IBM, Shell & GM",
+          "at": 181.0
+        },
+        {
+          "text": "Advised White House",
+          "at": 189.8
+        },
+        {
+          "text": "Political board cover",
+          "at": 215.0
+        }
+      ],
+      "foot": "Nobody ever got fired for hiring McKinsey"
+    },
+    {
+      "type": "title",
+      "start": 244.0,
+      "in": "bfly",
+      "title": "THE MBB TRIO",
+      "sub": "McKinsey, BCG, Bain & Shareholder Value",
+      "at": 244.2,
+      "sub_at": 246.5
+    },
+    {
+      "type": "year",
+      "start": 275.0,
+      "in": "cut",
+      "image": "chicago_att",
+      "year": {
+        "text": "1973",
+        "at": 279.4,
+        "side": "left",
+        "info": "Oil shock drives boards to strategy firms"
+      },
+      "foot": "Frameworks rewired Western manufacturing"
+    },
+    {
+      "type": "living",
+      "start": 302.0,
+      "in": "cut",
+      "image": "hbs_baker_modern",
+      "label": "1982: In Search of Excellence & The Case Interview",
+      "label_at": 303.0,
+      "zoom": 1.08,
+      "pan": 24,
+      "dark": 0.08
+    },
+    {
+      "type": "plates",
+      "start": 348.0,
+      "in": "bfly",
+      "plates": [
+        {
+          "img": "mckinsey_alpine",
+          "ring_at": 348.9
+        },
+        {
+          "img": "nyse_wall_st",
+          "ring_at": 349.5
+        },
+        {
+          "img": "chicago_wrigley",
+          "ring_at": 350.1
+        }
+      ],
+      "card": {
+        "head": "THE ALUMNI FLYWHEEL",
+        "at": 349.0,
+        "lines": [
+          "Up-or-out brutal ladder",
+          "Alumni become client CEOs",
+          "Leverage pyramid billing"
+        ]
+      }
+    },
+    {
+      "type": "postcard",
+      "start": 405.0,
+      "in": "blurwash",
+      "layout": "hero_left",
+      "photos": [
+        {
+          "img": "chicago_330_wabash",
+          "label": "Corporate towers, Chicago"
+        },
+        {
+          "img": "mckinsey_bucharest",
+          "label": "Global Firm offices"
+        }
+      ],
+      "lines": [
+        {
+          "text": "Cross-industry insights",
+          "at": 412.0
+        },
+        {
+          "text": "Minted Fortune 500 CEOs",
+          "at": 442.0
+        },
+        {
+          "text": "30,000+ staff globally",
+          "at": 458.0
+        }
+      ],
+      "foot": "The ultimate finishing school for power"
+    },
+    {
+      "type": "title",
+      "start": 465.0,
+      "in": "bfly",
+      "title": "CRACKS IN THE FACADE",
+      "sub": "Enron, Insider Trading & The Opioid Crisis",
+      "at": 465.2,
+      "sub_at": 467.5
+    },
+    {
+      "type": "year",
+      "start": 520.0,
+      "in": "cut",
+      "image": "nyc_wtc_sunset",
+      "year": {
+        "text": "2001",
+        "at": 522.0,
+        "side": "right",
+        "info": "Enron collapses after McKinsey praise"
+      },
+      "foot": "AT&T mobile miss & Swissair bankruptcy"
+    },
+    {
+      "type": "postcard",
+      "start": 560.0,
+      "in": "blurwash",
+      "layout": "wide_portrait",
+      "photos": [
+        {
+          "img": "enron_houston",
+          "label": "Enron tower, Houston"
+        },
+        {
+          "img": "sec_hq",
+          "label": "SEC Headquarters, D.C."
+        }
+      ],
+      "lines": [
+        {
+          "text": "2008 financial crisis",
+          "at": 561.8
+        },
+        {
+          "text": "2011: Gupta conviction",
+          "at": 572.2
+        },
+        {
+          "text": "South Africa scandal",
+          "at": 594.2
+        }
+      ],
+      "foot": "Commercial ambition collided with ethics"
+    },
+    {
+      "type": "living",
+      "start": 624.0,
+      "in": "cut",
+      "image": "nyse_1909",
+      "label": "The Opioid Crisis \u2014 $1.2B+ in Settlements & Probes",
+      "label_at": 627.0,
+      "zoom": 1.08,
+      "pan": 22,
+      "dark": 0.08
+    },
+    {
+      "type": "title",
+      "start": 678.0,
+      "in": "bfly",
+      "title": "ADAPT OR FADE",
+      "sub": "$15B+ Revenue Meets Artificial Intelligence",
+      "at": 678.2,
+      "sub_at": 680.5
+    },
+    {
+      "type": "living",
+      "start": 689.0,
+      "in": "cut",
+      "image": "mckinsey_alpine",
+      "label": "McKinsey Today \u2014 AI, Cloud & Operational Turnarounds",
+      "label_at": 691.6,
+      "zoom": 1.08,
+      "pan": 24,
+      "dark": 0.08
+    },
+    {
+      "type": "postcard",
+      "start": 720.0,
+      "in": "blurwash",
+      "layout": "hero_center",
+      "photos": [
+        {
+          "img": "nyc_one_wtc",
+          "label": "Global capital hub"
+        },
+        {
+          "img": "uchicago_saieh",
+          "label": "1926 Chicago roots"
+        }
+      ],
+      "lines": [
+        {
+          "text": "AI writes slide decks",
+          "at": 722.1
+        },
+        {
+          "text": "Judgment stays human",
+          "at": 759.4
+        },
+        {
+          "text": "Network + board cover",
+          "at": 765.0
+        }
+      ],
+      "foot": "Information is cheap \u2014 execution is hard"
+    },
+    {
+      "type": "endcard",
+      "start": 782.0,
+      "in": "tvoff",
+      "title": "THE CONSULTING EMPIRE",
+      "sub": "Quietly Sitting on the Mahogany Table"
+    }
+  ]
+}
